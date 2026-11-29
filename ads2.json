@@ -1838,7 +1838,7 @@
       ],
       "createdAt": 1790504007831,
       "description": "DarsUnlocker v5.8 Update\n\n🔘What's new in version 5.7:\n 🔘Requires an internet connection.\n 🔘Sure, no viruses were detected.\n 🔘You can activate your antivirus now.\n 🔘Works without disconnecting from Wi-Fi.\n 🔘The internet connection problem was solved after closing DarsUnlocker.\n 🔘It does not remove the \"host\", it is not necessary to completely uninstall.\n 🔘All expired accounts now have 30 days of validity again.\n 🔘What's new in version 5.7:\n 🔘Requires an Internet connection.\n 🔘Safe; no viruses detected.\n 🔘You can now re-enable your antivirus.\n 🔘Works without needing to disconnect from Wi-Fi.\n 🔘Fixed an issue with Internet connectivity occurring after closing DarsUnlocker.\n 🔘Does not remove the \"host\" file; a full uninstallation is not required.\n 🔘All expired accounts are now valid again for 30 days.",
-      "downloads": 764,
+      "downloads": 789,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795782985381,
@@ -2558,7 +2558,7 @@
       ],
       "createdAt": 1791199206750,
       "description": "NEW UPDATE  \nNew Loader V3.7 \nAdded Unlocktool 2026-11-23\nEnjoy",
-      "downloads": 78,
+      "downloads": 80,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795575284220,
@@ -2873,7 +2873,7 @@
       ],
       "createdAt": 1791718921174,
       "description": "TSM PRO Edition 2026 Free BY GSMXTEAM\nHow I Installed It\nThe first thing I noticed is that the tool does not come as a single installer. The setup is split across a few files. Here is the exact order I followed on my machine.\n\nI extracted the RAR file named “TSM Pro Edition Setup 2026.10.01.rar”.\nI right-clicked “TSM Pro Edition Setup 2026.10.01.exe” and chose “Run as administrator”.\nWindows Defender popped up a “Windows protected your PC” warning. I clicked “More info” and then “Run anyway” to continue.\nI followed the installer prompts until it finished.\nNext, I extracted a separate file named “TSM.rar”.\nInside that, I found “TSM.exe”. I copied it.\nI opened the install folder (on my PC it was C:\\Program Files (x86)\\TSM PRO Edition) and pasted “TSM4.exe” there, overwriting the existing file.\nI ran the copied “TSM4.exe”.\nIn the small loader window, I clicked “Run As Old”. The main TSM PRO EDITION window opened right after.\nThe Defender warning is normal for this type of tool. I did not hit any errors during the install itself.\n\nhttps://www.facebook.com/groups/gsm.x.zone",
-      "downloads": 2285,
+      "downloads": 2307,
       "folderId": "f_mqem4hgx_hjv5ht0dl",
       "isLink": false,
       "lastModified": 1792059487275,
@@ -2938,7 +2938,7 @@
       ],
       "createdAt": 1791804483999,
       "description": "KG Killer Tool v3.8.0 Cracked FreeKG Tool Features and Available Functions\n1. General Module\nThe General module contains basic device management functions for ADB, MTP, and Fastboot. These options cover device information, rebooting, factory reset, and bootloader management.\n\nRead device information through ADB.\nRead Samsung device information through MTP.\nReboot the device through ADB.\nPerform a factory reset through ADB.\nRead device information in Fastboot mode.\nReboot a device through Fastboot.\nUnlock the bootloader through Fastboot.\nLock the bootloader through Fastboot.\nEnable or disable factory reset through ADB.\nUse the second ADB factory reset method.\nUniversal FRP bypass option through ADB.\nRemove the Pixel SIM setup wizard.\nEnable DIAG mode.\nDemo removal options for Oppo, Realme, and OnePlus.\n2. Samsung Module\nThe Samsung module contains several groups for Knox Guard, MDM, FRP, general device functions, and Odin flashing. The available methods cover different Android versions and connection modes, so the correct selection matters.\n\nKnox Guard\nSamsung KG Android 14 through ADB mode.\nKG removal for Android 13 with all patches.\nSamsung KG 07-23 through ADB mode.\nKG removal for Android 14 with all security patches, marked as broken.\nKG removal through the latest listed DNS method.\nKG removal for Android 15 and Android 16 with the latest listed patch.\nSet KG Active 01 by IMEI for Indian devices only.\nSamsung MDM\nRemove MDM lock through ADB.\nDisable Samsung Knox through ADB.\nRemove PayJoy lock.\nRemove Samsung Knox using the new listed method.\nSamsung FRP\nExynos FRP with CPU and device selection, including listed Exynos 1280, 1380, and 1480 processors.\nRemove FRP through Odin mode.\nSamsung Android 16 FRP through MTP.\nSamsung Android 16 FRP through the second ADB method.\nErase Samsung FRP using the new ADB method.\nSamsung Functions\nRemove Samsung account through ADB mode.\nEnable or disable updates.\nEnable OEM unlocking.\nRemove bloatware.\nChange CSC.\nEnable diagnostic mode.\nDisable the service provider.\nRemove screen lock.",
-      "downloads": 20,
+      "downloads": 21,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1791904894165,
@@ -3050,7 +3050,7 @@
       ],
       "createdAt": 1792038160766,
       "description": "Android Boot Unpacker Tool 2026 Free Download. Android Boot Unpacker Tool Free Download.",
-      "downloads": 1,
+      "downloads": 2,
       "folderId": "f_mpzhn51z_ka1g9srm4",
       "isLink": false,
       "lastModified": 1792038160766,
@@ -3269,7 +3269,7 @@
       ],
       "createdAt": 1792378589823,
       "description": "Main Features of MOBILedit Forensic ULTRA\nAdvanced Android forensic analysis\nLogical and physical data extraction\nADB extraction support\nEDL extraction supporthgjhjhj\nCloud data analysis\nDeleted data recovery\nApplication analysis system\nPhoto recognition feature\nFace matching support\nLive update packages\nPassword bypass support for supported devices\nSecurity bypass methods\nUNISOC chipset support\nEXYNOS chipset support\nMessage and call history analysis\nTimeline and chat viewer\nSIM cloning support\nPhysical dump creation\nDevice backup support\nFile system browsing\nCloud extraction options\nData decryption support\nBruteforce options for supported devices\nMalware detection features\nEasy dark theme user interface\nSupport for Samsung Galaxy Watch devices\nFast device detection\nDetailed forensic reports\nImport and export options\nRegular live updates",
-      "downloads": 1,
+      "downloads": 12,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1792378589823,
@@ -6601,7 +6601,7 @@
       ],
       "createdAt": 1792645023619,
       "description": "",
-      "downloads": 10,
+      "downloads": 12,
       "folderId": "f_mp6spbfl_unyekccyd",
       "isLink": false,
       "lastModified": 1792645023619,
@@ -7099,7 +7099,7 @@
       ],
       "createdAt": 1792648209755,
       "description": "What I Found\nThe developer has kept the information simple. Instead of saying every feature works perfectly, they mention exactly what is supported and what still has limitations. I actually prefer that because it gives a better idea of what to expect.\n\nSupports A12 and A13 devices.\nUses the usbliter8 exploit.\nSignal should remain working.\nFace ID is listed as working.\nCamera is also supported.\nUntethered bypass.\niCloud Sign-In may or may not work.\n\nInstallation Steps\nDownload the ZIP package.\nExtract the archive.\nEnter the password 123.\nOpen the extracted folder.\nRun Osiris Ramdisk.exe as Administrator.\nIf SmartScreen appears, click More Info.\nSelect Run Anyway.\n\nRegistration\n\nWebsite: http://iosnemes1s.org\nTelegram: @iosnemes1s\nTelegram: @sulegsm\nCurrent Price\n\n$5 per device during the first 24 hours.\nAfter that the price returns to $10 per device.\nThis is not a any sponsor post i have only review with all users.",
-      "downloads": 2,
+      "downloads": 3,
       "folderId": "f_mp6sunl4_or57y3gxd",
       "isLink": false,
       "lastModified": 1792648209755,
@@ -7275,7 +7275,7 @@
       ],
       "createdAt": 1792649068969,
       "description": "Ramdisk Functions: Access advanced iOS functions including boot ramdisk, factory resets, passcode backups, and Apple ID recovery.\nJailbreak Compatibility: Supports CheckRa1n and WinRa1n methods for jailbreaking iOS 11-17 versions.\nOTA Blocking: Prevent over-the-air updates to maintain device stability and bypass restrictions efficiently.\nApple ID and iCloud Features: Easily access, read, and manage Apple ID data, hidden iCloud features, and device restrictions.",
-      "downloads": 6,
+      "downloads": 9,
       "folderId": "f_mp6sunl4_or57y3gxd",
       "isLink": false,
       "lastModified": 1792649068969,
@@ -7960,7 +7960,7 @@
       ],
       "createdAt": 1792677125446,
       "description": "TSM PRO Cracked BY GsmHeroTeam \n\nYour Purchased Tools\nKeY :: TSM_FREE_BY_GSMHERO_TEAM_FB\nPassword: your Login Password Add",
-      "downloads": 973,
+      "downloads": 995,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1794993203005,
@@ -8832,7 +8832,7 @@
       ],
       "createdAt": 1792757700421,
       "description": "MRT Tool V6.0 Free 1 Year",
-      "downloads": 11,
+      "downloads": 17,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1792757700421,
@@ -8877,7 +8877,7 @@
       ],
       "createdAt": 1792757738092,
       "description": "",
-      "downloads": 0,
+      "downloads": 1,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1792757738092,
@@ -9422,7 +9422,7 @@
       ],
       "createdAt": 1792818032353,
       "description": "Unlock Tool OFFLINE BY GCT_Team.rar Setup Download",
-      "downloads": 22,
+      "downloads": 23,
       "folderId": "f_mpjncxnm_cl0wwld14",
       "isLink": false,
       "lastModified": 1792818032353,
@@ -11137,7 +11137,7 @@
       ],
       "createdAt": 1793071863868,
       "description": "FLEX Download Manager 1.0 Free Download\nFLEX Download Manager 1.0 is a fast, lightweight, open-source segmented download manager for Windows 10/11 (x64), built from scratch in C++17 using Qt 6 Widgets and the native WinHTTP networking stack.\n\nHighlights\nMulti-Connection Segmented Downloading: Splits files into dynamic byte-range segments downloaded in parallel, with persistent cross-session pause/resume support.\nBrowser Integration (Chromium MV3 Extension): Automatically intercepts downloads in Chrome, Brave, and Edge with an IDM-style Download File Info dialog and context-menu integration.\nSmart Video & Audio Grabber: In-page media download overlay supporting direct streams as well as multi-resolution video/audio extraction (1080p / 1440p / 4K) on YouTube, X/Twitter, TikTok, Instagram, Facebook, Twitch, Vimeo, Reddit, and SoundCloud powered by yt-dlp.\nQueues, Scheduler & Speed Limiter: Organize downloads by automatic file-type categories, custom categories, scheduled queues, and bandwidth limits.\nNative Dark Theme & Full Arabic/English Localization: Clean dark interface with instant switching between English (LTR) and Arabic (RTL).\nSelf-Contained Installer: Dependency-free Win32 setup (FLEX Download Manager 1.0 Setup.exe) with per-user installation, uninstaller, and guided browser extension setup.\nSystem Requirements\nOS: Windows 10 / Windows 11 (64-bit)\nBrowser (Optional): Google Chrome, Microsoft Edge, Brave, or any Chromium-based browser (v102+)",
-      "downloads": 13,
+      "downloads": 14,
       "folderId": "f_mudhijp0_6qtcol4bq",
       "isLink": false,
       "lastModified": 1793071863868,
@@ -11217,7 +11217,7 @@
       ],
       "createdAt": 1793242489978,
       "description": "ES Serial Terminal v1.0.1 Review – Hands-On Testing for TV Chipset Work",
-      "downloads": 8,
+      "downloads": 12,
       "folderId": "f_mpzhn51z_ka1g9srm4",
       "isLink": false,
       "lastModified": 1793242489978,
@@ -11396,7 +11396,7 @@
       ],
       "createdAt": 1793445648794,
       "description": "Vippro Driver Installer V1 ALL IN DRIVER \nVippro Driver Installer V1 Features\nMTK USB and serial drivers\nQualcomm HS-USB and diagnostic drivers\nSamsung USB drivers\nSpreadtrum / Unisoc drivers\nHuawei and Honor drivers\nADB Android and Fastboot drivers\nOPPO and OnePlus drivers\nVivo USB drivers\nLG and Motorola drivers\nHisense LT driver pack",
-      "downloads": 56,
+      "downloads": 60,
       "folderId": "f_mp6sdi6s_ikugxspq5",
       "isLink": false,
       "lastModified": 1793445648794,
@@ -11907,7 +11907,7 @@
       ],
       "createdAt": 1793786385174,
       "description": "UnlockTool V2026.10.15.0 Free Lifetime\nJ-Tools v2.2  (build 2026-11-07)\nHOW TO USE\n1. Extract ALL files to one folder (do not run from inside the ZIP).\n2. Right-click j-tools.exe -> Run as administrator.\n3. Wait until the status shows:  mirror: ok hosts <port>  and  net: ok.\n4. Click START to launch UnlockTool. Click STOP to close it.\n\nNOTES\n- Windows SmartScreen may warn: choose \"More info\" -> \"Run anyway\"\n  (the file is not Authenticode-signed; the launcher verifies its own signature).\n- If antivirus blocks writes to the hosts file, the launcher falls back to\n  NRPT automatically (mode auto) and remembers that choice on this PC.\n- Log file: %LOCALAPPDATA%\\JTools\\logs\\launcher.log\n- Mirror mode can be forced in j-tools.ini: mirror=auto | hosts | nrpt\n\nVERSION\n- Product / File version: 2.2.0.0\n- sha256 j-tools.exe     : 2079a987f3d18c6dbcc5efae6c0e085d664b19b743110a38f7fabecc2b73151d\n\nJ-Tools v1.2 Loader with UnlockTool 2026.11.03.0 Free Download.Software Details\nSoftware Name\tUnlockTool (via J-Tools v1.2 Loader)\nVersion\tUnlockTool-2026.11.03.0\nLoader\tJ-Tools v1.2\nLicense\tTemporary free method (license recommended for long-term use)\nSupported OS\tWindows (tested on my own PC)",
-      "downloads": 1028,
+      "downloads": 1038,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795061538494,
@@ -12024,7 +12024,7 @@
       ],
       "createdAt": 1793849093001,
       "description": "TSM Pro Edition [2026.11.22] Free.rar\nTSM-PRO EDITION v2026/11/22 FREE..\nInstructions:\n\n\n• Download the TSM-PRO EDITION tool v2026.11.22\n• Disable antivirus\n• Unzip the tool\n• I installed the TSM-PRO EDITION v2026.11.22.exe file\n• Copy the tsmloade.exe file and paste it to the path where the TSM-PRO EDITION v2026.11.22 tool was installed\n• Run the tsmloade.exe file as administrator\n• Run the Tsm pro edition 2026.11.22 shortcut on the desktop as administrator\n• Enter any username and password.\n• Enjoy the TSM-PRO EDITION v2026.11.22 tool\nTSM Pro 2026 Blackman V2 Loader Free Download . Risk own for viras.",
-      "downloads": 887,
+      "downloads": 924,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795400097735,
@@ -12302,7 +12302,7 @@
       ],
       "createdAt": 1794284430171,
       "description": "Griffin-Unlocker Latest trail version \nsignup then use it trail version\ntest everything\nshare success reports\nonce trail expired then paid 10$\n\nActivation Server : <a href=\"https://gsmserver.online\" target=\"_blank\">https://gsmserver.online</a>\nGriffin Unlocker GCT PACK Free Download.",
-      "downloads": 75,
+      "downloads": 76,
       "folderId": "f_mpjncxnm_cl0wwld14",
       "isLink": false,
       "lastModified": 1795433952903,
@@ -12631,7 +12631,7 @@
       ],
       "createdAt": 1794449683379,
       "description": "KS Tool v5.0 Free Download.\n1. Possible features of KS Tool\nBased on descriptions of KS Tool releases, the tool is associated with these Android servicing functions:\nFeature\tPurpose\nQualcomm Support\tQualcomm-based device servicing\nMTK Support\tMediaTek device servicing\nSamsung Support\tSamsung software repair\nFRP Functions\tGoogle account verification servicing\nADB Mode\tAndroid Debug Bridge operations\nFastboot Mode\tBootloader communication\nEDL Mode\tQualcomm emergency download mode\nBROM Mode\tMediaTek boot ROM communication\nFirmware Flashing\tInstall compatible stock firmware\nFactory Reset\tReset supported devices\nBootloop Repair\tRepair certain software boot problems\nDevice Information\tRead model and chipset information\n\nHow I Installed and Set Up KS Tool V5.0 on My PC\nGetting the tool up and running took a couple of extraction steps, so here is the exact process I followed on my desktop:\n\nFirst, I located the downloaded kstool v5.0.7z archive on my desktop, right-clicked it, and extracted it using 7-Zip.\nA password box popped up right away. I typed in gsmxpert (checking the “Show password” box just to avoid typos) and hit OK.\nInside the newly extracted folder, I found a second compressed file called kstool v5.zip. I right-clicked that one and extracted it with 7-Zip as well.\nExtracting the inner zip took a minute or two, and Windows Defender threw a couple of standard security alerts during the process, which I ignored.\nOnce the files were out, I opened the kstool v5 folder, scrolled down to KS Tool V5.exe, right-clicked it, and selected Run as administrator.\nA black Command Prompt window opened automatically to add the tool’s directory to my Windows Defender exclusions so files wouldn’t get deleted. I waited a few seconds for it to close on its own.\nWhen the login screen appeared, I entered kstest as the username and v5 as the password, then clicked Log In to enter the main dashboard.",
-      "downloads": 76,
+      "downloads": 83,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1794809082166,
@@ -12820,7 +12820,7 @@
       ],
       "createdAt": 1794740079613,
       "description": "HSD AIO LOADER v2 + Setup V1.0.8 J-Tools Free Download\nHSD AIO Tool V1.0.6 J-Tool Cracked  Limit Time",
-      "downloads": 200,
+      "downloads": 208,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795226745373,
@@ -12902,7 +12902,7 @@
       ],
       "createdAt": 1794821366721,
       "description": "CHAUHAN GSM ADB TOOL ROOT Free Download. ADB FRP ROOT TOOL FREE 2026 | 5 Tools in One Video | Android Root & FRP | Vivo OPPO Realme OnePlus will show you ADB FRP Root Tool and DFRoot Android App with different Android device management tools.",
-      "downloads": 645,
+      "downloads": 665,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1794821366721,
@@ -12946,7 +12946,7 @@
       ],
       "createdAt": 1794823413737,
       "description": "OpenRoot V1 Free Supported. OpenRoot V1 Free Download Supported Multi Brand 2026 . What Is New in This Version\nThe developer shared a few details that I want to pass on before I get into my testing notes. This version adds support for more Android versions and more kernel families than before.\n\nAndroid 12 through Android 16 are now supported. On the kernel side, it covers Linux 5.10.x, 5.15.x, 6.1.x, 6.6.x, 6.12.x, and 6.18.x. That is a wide range, and it means most GKI phones from recent years should work.\n\nThe tool also comes with built-in KernelSU modules for several kernel targets. The developer calls this an adaptive LKM setup. What it means in plain words is that the tool checks your phone’s kernel version and adjusts the module header to match. I saw this happen in the log when I ran it on my test phones.\n\n\nSoftware Name\tOpenRoot V1\nVersion\tV1\nDeveloper\tOpenRoot Project (Open Source)\nCredits\tDfroot and MDMFixTool (ELF method)\nSupported OS\tWindows (tested on Windows 10 and Windows 11)\nSupported Android\tAndroid 12, 13, 14, 15, and 16\nSupported Kernels\tLinux 5.10.x, 5.15.x, 6.1.x, 6.6.x, 6.12.x, 6.18.x (GKI)\nSupported Devices\tVivo, Oppo, Realme, Xiaomi, Tecno, Samsung, and other GKI phones\nLanguage\tEnglish",
-      "downloads": 112,
+      "downloads": 115,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1794823413737,
@@ -12991,7 +12991,7 @@
       ],
       "createdAt": 1794922149278,
       "description": "ADB FRP TOOL V1.2\nNew Updates Fixed All Error \n\nHow To Root \n1.Enable USB Debugging \n2.Click Temp Root \n3.No Need Do Anything \nAuto Install Apk & Auto Open App,\nJust Wait.. \nAfter Root Done \n4. Click Wipe FRP\n\nTROJAN ADB FRP v1.0.0 Temp Root Free Download TESTING Peroid.",
-      "downloads": 552,
+      "downloads": 567,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1795575758205,
@@ -13098,7 +13098,7 @@
       ],
       "createdAt": 1795061081723,
       "description": "PinoyTech Loader v4.5.0 New Update\n Instructions\n 🔘 Download the PinoyTech Loader v4.5.0.rar file\n 🔘 Unzip the file\n 🔘 Unzip PinoyTech Loader v4.5.0, copy and paste it into the folder where UnlockTool was installed, and create a shortcut on your desktop.\n 🔘‎Run PinoyTech Loader v4.5.0 as administrator\n\n Instructions\n 🔘 Download the PinoyTech Loader v4.5.0.rar file\n 🔘 Extract the file\n 🔘 Extract PinoyTech Loader v4.5.0, copy and paste it into the folder where UnlockTool is installed, and create a shortcut on your desktop\n 🔘 Run PinoyTech Loader v4.5.0 as an administrator\n\nPinoyTech Loader 4.4.4 Released 20 November 2026 \nPinoyTech Loader UnlockTool Paid Service. PinoyTech Loader V3.1.4 Alph1Tech UnlockTool \n Instructions\n 🔘 Download the PinoyTech Loader UnlockTool.rar file\n 🔘 Unzip the file\n 🔘‎Unzip UnlockTool setup and install it\n 🔘 Unzip PinoyTech Loader, copy and paste it into the folder where UnlockTool was installed, and create a shortcut on your desktop\n 🔘 Run PinoyTech Loader as administrator; it will ask you to update the loader (update it).\n 🔘 Run PinoyTech Loader again and select the free option. If it asks you to find the UnlockTool.exe file, find it and click start.\n ‎‎\n Note: To add more days to the license, simply click the button that says \"add 90 days\".",
-      "downloads": 215,
+      "downloads": 239,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1795831081858,
@@ -13108,16 +13108,16 @@
           "label": "PinoyTech Loader v4.5.0 New Update",
           "urls": [
             {
-              "url": "https://www.mediafire.com/file/fju7d44yuxp6xe4/NEW+PinoyTech+Loader+V4.5.0.rar/file",
-              "password": "Alph1Tech"
+              "password": "Alph1Tech",
+              "url": "https://www.mediafire.com/file/fju7d44yuxp6xe4/NEW+PinoyTech+Loader+V4.5.0.rar/file"
             },
             {
-              "url": "https://u.pcloud.link/publink/show?code=XZLtfWJZ9Hs05l7oxNXUVmo4Wdm3CRUGRSpk",
-              "password": "Alph1Tech"
+              "password": "Alph1Tech",
+              "url": "https://u.pcloud.link/publink/show?code=XZLtfWJZ9Hs05l7oxNXUVmo4Wdm3CRUGRSpk"
             },
             {
-              "url": "https://1024terabox.com/s/1Om7zGO2KmfjlhQw5ohFfJA",
-              "password": "Alph1Tech"
+              "password": "Alph1Tech",
+              "url": "https://1024terabox.com/s/1Om7zGO2KmfjlhQw5ohFfJA"
             }
           ]
         },
@@ -13125,8 +13125,8 @@
           "label": "PinoyTech V4.4.4 Beta.exe",
           "urls": [
             {
-              "url": "https://www.mediafire.com/file/dsalj1z8shgo820/PinoyTech+V4.4.4+Beta.rar/file",
-              "password": ""
+              "password": "",
+              "url": "https://www.mediafire.com/file/dsalj1z8shgo820/PinoyTech+V4.4.4+Beta.rar/file"
             }
           ]
         },
@@ -13134,16 +13134,16 @@
           "label": "PinoyTech Loader V4.3.0",
           "urls": [
             {
-              "url": "https://www.mediafire.com/file/yp26zq0ezghcyfv/PinoyTech+Loader+V4.3.0.rar/file",
-              "password": ""
+              "password": "",
+              "url": "https://www.mediafire.com/file/yp26zq0ezghcyfv/PinoyTech+Loader+V4.3.0.rar/file"
             },
             {
-              "url": "https://u.pcloud.link/publink/show?code=XZOz3BJZGW21WnQ5aRbfFYGM1SBzlmcsR8eV",
-              "password": ""
+              "password": "",
+              "url": "https://u.pcloud.link/publink/show?code=XZOz3BJZGW21WnQ5aRbfFYGM1SBzlmcsR8eV"
             },
             {
-              "url": "https://1024terabox.com/s/1FYKyNHHaZD75ipE0yO7wig",
-              "password": ""
+              "password": "",
+              "url": "https://1024terabox.com/s/1FYKyNHHaZD75ipE0yO7wig"
             }
           ]
         },
@@ -13151,20 +13151,20 @@
           "label": "PinoyTech Loader V3.1.4 + SETUP UnlockTool 2026.11.17",
           "urls": [
             {
-              "url": "https://www.mediafire.com/file/1d4ajclpbvxulzm/PinoyTech+Loader+UnlockTool.rar/file",
-              "password": "Alph1Tech"
+              "password": "Alph1Tech",
+              "url": "https://www.mediafire.com/file/1d4ajclpbvxulzm/PinoyTech+Loader+UnlockTool.rar/file"
             },
             {
-              "url": "https://u.pcloud.link/publink/show?code=XZ7R3BJZbxh76m5h3cLXTidngXtJTkMjHOz7",
-              "password": "Alph1Tech"
+              "password": "Alph1Tech",
+              "url": "https://u.pcloud.link/publink/show?code=XZ7R3BJZbxh76m5h3cLXTidngXtJTkMjHOz7"
             },
             {
-              "url": "https://1024terabox.com/s/1IJ1Y9hqQUNw99sTjt_wU9A",
-              "password": "Alph1Tech"
+              "password": "Alph1Tech",
+              "url": "https://1024terabox.com/s/1IJ1Y9hqQUNw99sTjt_wU9A"
             },
             {
-              "url": "https://www.mediafire.com/file/ep9u67s5pvrzz0p/UnlockTool-Setup-2026-11-17-0_BY_MOBILE_DOCTOR.rar",
-              "password": ""
+              "password": "",
+              "url": "https://www.mediafire.com/file/ep9u67s5pvrzz0p/UnlockTool-Setup-2026-11-17-0_BY_MOBILE_DOCTOR.rar"
             }
           ]
         }
@@ -13262,7 +13262,7 @@
       ],
       "createdAt": 1795147925942,
       "description": "DM-GSM Tool Free Download DM-GSM Free Download for Windows – Fast Port Catcher & Device Manager\n\nSoftware Name\tDM-GSM\nDeveloper\tAmin Ghasemizadeh\n\nSmart GSM Detection\nDuring testing, the software automatically categorized different device connection modes instead of showing generic port names.\nQualcomm EDL 9008 and Diag modes\nMTK BROM and Preloader VCOM modes\nUnisoc / SPD Boot and Diag modes\nSamsung Odin and Download modes\nAndroid ADB and Fastboot modes\nApple DFU and Recovery modes",
-      "downloads": 41,
+      "downloads": 42,
       "folderId": "f_mwogmkxz_52lmnrq87",
       "isLink": false,
       "lastModified": 1795147925942,
@@ -13307,7 +13307,7 @@
       ],
       "createdAt": 1795227486547,
       "description": "J-Tools Suite v1.0 Paid loader Free Download Setup",
-      "downloads": 49,
+      "downloads": 64,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1795690466445,
@@ -13433,7 +13433,7 @@
       "coverUrl": "",
       "createdAt": 1795277025536,
       "description": "BLACK SCREEN TOOL TROJ4N , New Otp Provider Register Required Bug Fixed  , Free Download install file . \nFile name :: otp_provider.rar",
-      "downloads": 4,
+      "downloads": 5,
       "folderId": "f_mpzhn51z_ka1g9srm4",
       "isLink": false,
       "lastModified": 1795277025536,
@@ -13643,7 +13643,7 @@
       ],
       "createdAt": 1795349791754,
       "description": "FalconMultiTool V13.0 FREE Latest Version Download .  FalconMultiTool V13.0 Features\nFalconMultiTool includes multiple sections for different mobile manufacturers. I have listed the available operations below so you can check which services are included for your device brand.\n\nXiaomi Features\nThe Xiaomi section includes MTK flashing, Qualcomm flashing, Fastboot, Mi Assistant, and Mi China services.\n\nFlash MTK\nServer DA\nCustom DA\nCustom EMI\nAuto SV5\nXiaomi Auth\nDump Preloader\nCrash Brom\nBypass Auth\nAuto Reboot\nFlash\nFlash QC\nAuto Reboot\nFlash\nFastboot\nRead Info\nFlash\nFastboot to EDL\nMI Assistant\nReset / Format (Sideload FRP + Userdata)\nXiaomi FRP (Reset FRP Only)\nMI China\nRead Info (ADB)\nTemp Root (ADB)\nReset FRP (China Devices)\nSamsung Features\nThe Samsung section contains the following service option:\n\nServices\nReset FRP\nOplus Features (Realme / OnePlus / Oppo)\nFor Oplus devices, the tool includes token decryption, one-click services, partition management, IMEI checking, and ADB or root-related operations.\n\nService\nOplus Token Decrypt\nOne Click\nCustom Sig\nUse Server Data\nAuto Reboot\nFactory Reset + FRP\nOplus Demo Remove (ADB)\nPartition Manager\nCustom DA\nCustom SIG\nUse Server Data\nRead\nWrite\nErase\nLoad\nDisconnect & Reboot Device\nIMEI Checker\nIMEI Info Query\nADB / Root Service\nRoot ADB\nTemp Root (ADB)\nTemp Root (ADB) V2\nErase FRP ADB (Root)\nRead\nWrite\nRead GPT",
-      "downloads": 68,
+      "downloads": 70,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795349791754,
@@ -13683,7 +13683,7 @@
       ],
       "createdAt": 1795429811541,
       "description": "ArcusX LOADER UnlockTool 2026.11.17 Free Download",
-      "downloads": 362,
+      "downloads": 377,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795754653416,
@@ -13828,7 +13828,7 @@
       ],
       "createdAt": 1795486843384,
       "description": "BIBO UnlockTool V3.0 Setup Free Download",
-      "downloads": 7,
+      "downloads": 8,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795486926071,
@@ -13900,7 +13900,7 @@
       ],
       "createdAt": 1795519298383,
       "description": "TMT ADB Temp Root Tool Free Download",
-      "downloads": 50,
+      "downloads": 61,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1795519298383,
@@ -13985,7 +13985,7 @@
       ],
       "createdAt": 1795582656933,
       "description": "XTM Multi Tool Vivo Root FRP v1.0.0 XTM Multi Tool Vivo Special Edition v1.0.0 Latest Version Download\n\n🔥 XTM Multi Tool Vivo Special Edition v1.0.0 Released! 📱\n\nA new multi-function tool for Vivo mobile servicing is available.\n\n🛠 Main Features:\n\n✅ 5 Different Vivo Root Methods\n✅ RootMyVivo Exploit\n✅ GhostLock App\n✅ OpenRoot Engine\n✅ KernelSU Support\n✅ DFRoot Legacy\n✅ Vivo ADB / MTP Mode\n✅ Vivo Fastboot Mode\n✅ Read Vivo Device Info\n✅ Live Terminal Logs\n✅ Vivo FRP Service Section\n📌 Version: v1.0.0\nXTM Multi Tool Vivo Features\nVivo ADB / MTP Mode: The tool includes a dedicated section for working with Vivo devices through ADB and MTP connections.\nVivo Fastboot Mode: Switch to Fastboot mode to access the available Fastboot functions.\nMultiple Root Methods: Five different root exploit methods are available in the selection menu.\nRootMyVivo: Includes the RootMyVivo method based on the zenyxx-xd v1.4.3 Vivo Exploit.\nGhostLock App: Includes the GhostLock App method, identified as YuKong ADB-2026-43499.\nOpenRoot Engine: Uses the OpenRoot Engine with hexo141 Multi-Exploit.\nKernelSU: Includes the KSU Superuser Manager method.\nDFRoot Legacy: Provides a legacy DFRoot method labelled Auto Temp Root.\nStart Vivo Root: A dedicated button starts the selected root method.\nRead Vivo Info: Includes an option to read Vivo device information through ADB or Fastboot.\nFRP Section: A separate Vivo FRP lock operation is available in the interface for authorized device servicing.\nLive Logs: The right-side terminal displays operation messages and status information.\nVivo Engine: Displays the engine initialization and security protocol status.\nADB Daemon: Shows the ADB daemon connection status and local port information.\nFastboot Interface: Displays the Fastboot interface status.",
-      "downloads": 64,
+      "downloads": 79,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1795582687276,
@@ -14105,6 +14105,50 @@
       "published": true,
       "size": "13.8 MB",
       "unrarPassword": ""
+    },
+    "f_mx1cwyoj_se9vcxveg": {
+      "name": "S-ToolProSU TempRoot FREE",
+      "folderId": "f_mppi1zug_2vn0yyef1",
+      "size": "2MB",
+      "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzVQINfA7N8O5m94QMy2To3YTPlVAwKPZMB9GoWfYyjZq9uoE0PMfA8U3jMEx0rCmtGKMXHIhvJeVKOgjWJrzsBTUQECtucyhyW3OjNZK2nY9L08H4csrZ3kG2fqJIw0jymRLOdBzC-fym65VXMv_9nq5puiHokjGwaEPEkCuE_enK0gv5eXIuaNNTOY_p/w640-h562/S-ToolProSU%20TempRoot%20FREE.png",
+      "covers": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzVQINfA7N8O5m94QMy2To3YTPlVAwKPZMB9GoWfYyjZq9uoE0PMfA8U3jMEx0rCmtGKMXHIhvJeVKOgjWJrzsBTUQECtucyhyW3OjNZK2nY9L08H4csrZ3kG2fqJIw0jymRLOdBzC-fym65VXMv_9nq5puiHokjGwaEPEkCuE_enK0gv5eXIuaNNTOY_p/w640-h562/S-ToolProSU%20TempRoot%20FREE.png"
+      ],
+      "password": "",
+      "unrarPassword": "",
+      "loginUsername": "",
+      "loginPassword": "",
+      "publishUrl": "s-toolprosu-temproot-free",
+      "description": "S-ToolProSU TempRoot FREE\nHow to Use S-ToolProSU TempRoot\nOpen the stpSU app. It will show “NOT ROOTED” if the device does not have root access.\nGo back to your home screen.\nOpen the stpSU Launcher app.\nTap the “Start Exploit” button.\nWait until the process finishes and the message “Exploit success – Device rooted” appears.\nReturn to your home screen.\nOpen the stpSU app again. It should now display “ROOTED”.\nCredits\nExploit PoC: lsposed & diabl0w\nSELinux Kernel Modules: polygraphene\nXFRM Socket Method: combeng6th\nKernel-Assisted Superuser: tiann",
+      "downloads": 0,
+      "link": "https://drive.icloud.com/shared/0941j8wHDZ2DtBnC0Jd_3GtQA",
+      "isLink": false,
+      "published": true,
+      "links": [
+        {
+          "label": "S-ToolProSU TempRoot APK",
+          "urls": [
+            {
+              "url": "https://drive.icloud.com/shared/0941j8wHDZ2DtBnC0Jd_3GtQA",
+              "password": ""
+            },
+            {
+              "url": "https://www.mediafire.com/file/7b2mqgt4ygyd5tb/stpSU-APK.zip/file",
+              "password": ""
+            },
+            {
+              "url": "https://u.pcloud.link/publink/show?code=XZcusWJZ3mHB2MfOFsbmgUPP5oKWoQhpNzby",
+              "password": ""
+            },
+            {
+              "url": "https://1024terabox.com/s/10QRkn2AG-hV0__nt4ZWQ1Q",
+              "password": ""
+            }
+          ]
+        }
+      ],
+      "createdAt": 1795927586707,
+      "lastModified": 1795927586707
     }
   },
   "images": {
@@ -14167,7 +14211,7 @@
   },
   "_meta": {
     "label": "",
-    "createdAt": "2026-11-28T01:59:36.565Z",
+    "createdAt": "2026-11-29T04:46:55.329Z",
     "version": "2.0",
     "sections": 4
   }
