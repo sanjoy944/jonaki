@@ -14268,7 +14268,7 @@
       ],
       "createdAt": 1796034897606,
       "description": "DirtyFrag-vr v1.16-vr.2.APK Temp Root VIVO MTK. \nHow I Installed DirtyFrag-vr and Ran My First Test\nGetting this tool ready did not take long, and I was glad to see it does not require Shizuku. There is just one rule you should know before starting.\n\nDirtyFrag no longer keeps ksud inside its own APK file. Instead, it pulls the libksud.so file directly from the SU manager app you install, so you must pick a manager that includes it.\n\nFirst, I downloaded the DirtyFrag-vr APK from the official releases page and installed it normally on the phone.\nNext, I installed a compatible SU manager. You can choose KernelSU, KernelSU-Next, KowSU, or BakaSU (which used to be called ReSukiSU). If you are using a Samsung phone, you must install diabl0w’s KernelSU.\nI opened DirtyFrag-vr, selected my manager inside the SU Manager card, and tapped Run exploit.\nThe progress bar stayed at 0 percent for a bit, which made it look frozen at first. I waited without tapping again because the run window takes up to 70 seconds while the background daemon finishes.\nWhat I Found While Testing the New Vivo and MTK Tools\nAfter getting inside the app and checking every setting, it became clear why this fork exists. It keeps everything from DirtyFrag v1.16 and adds a dedicated set of tools built for tricky devices.\n\nTurning Off Vivo’s vr.ko Anti-Root Module\nVivo phones include a vendor module named vr.ko that watches process exits and shuts down KernelSU managers. Inside DirtyFrag-vr, I tested the Vr disarm (W1c) option, which clears the probe that vr.ko registers on the sys_exit tracepoint.\n\nBecause the memory offset changes depending on your kernel, the app uses BTF auto-resolve. It reads /sys/kernel/btf/vmlinux in small chunks during the run and figures out the offset by itself, so you do not have to know your KMI.\n\nIf something does not match, the app refuses to gamble with your phone. It stops safely and shows W1c FAILED – tracepoint/offset mismatch, vr intact so you never end up stuck in a broken state.",
-      "downloads": 6,
+      "downloads": 8,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1796034897606,
@@ -14302,23 +14302,17 @@
       "unrarPassword": ""
     },
     "f_mx3a28ir_bmrkw57dp": {
-      "name": "XRY Mobile Forensics Tool (CR@KED)",
-      "folderId": "f_mpajwfy2_5pvx4efm9",
-      "size": "7.328 GB",
       "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie2rzCLOr5lb8BvZAgX1MvAZ7XWK4kir3kAw5teWeDYHLq8MFT6qGbY-Zf75S1uYPyLnjp-XPeqYXBkFnWzr7xfv9F3pLVW7LFFmVaBwQnaMs4k4pfvzFC6vsg3ARX_Ynb46ZvFJLUC_zNo7eouE1x-gzUE3rkWXhvjV9d2ATvFm5PitHXNUSBUn_JH5g0/w640-h358/XRY%20Mobile%20Forensics%20Tool%20(Setup+Cra%23ck).jpg",
       "covers": [
         "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie2rzCLOr5lb8BvZAgX1MvAZ7XWK4kir3kAw5teWeDYHLq8MFT6qGbY-Zf75S1uYPyLnjp-XPeqYXBkFnWzr7xfv9F3pLVW7LFFmVaBwQnaMs4k4pfvzFC6vsg3ARX_Ynb46ZvFJLUC_zNo7eouE1x-gzUE3rkWXhvjV9d2ATvFm5PitHXNUSBUn_JH5g0/w640-h358/XRY%20Mobile%20Forensics%20Tool%20(Setup+Cra%23ck).jpg"
       ],
-      "password": "",
-      "unrarPassword": "",
-      "loginUsername": "",
-      "loginPassword": "",
-      "publishUrl": "xry-mobile-forensics-tool-crked",
-      "description": "XRY Mobile Forensics Tool (CR@KED) Setup + CrAAK Download NOW.",
+      "createdAt": 1796043726243,
+      "description": "XRY Mobile Forensics Tool (CR@KED) Setup + CrAAK Download NOW.\nComplete XRY Mobile Forensics Tool (with Installation Guide)\nXRY is a specialized digital forensics software solution used for extracting, decoding, and analyzing data from mobile devices, smartphones, and GPS systems.\nBelow are the download links for the complete software package, which includes a video tutorial demonstrating the installation process, as well as a separate link for the activation files:",
       "downloads": 0,
-      "link": "https://www.mediafire.com/file/zlofzb7mis5c07j/xry.zip/file",
+      "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
-      "published": true,
+      "lastModified": 1796044564231,
+      "link": "https://www.mediafire.com/file/zlofzb7mis5c07j/xry.zip/file",
       "links": [
         {
           "label": "XRY Mobile Forensics Tool SETUP",
@@ -14335,12 +14329,30 @@
             {
               "url": "https://www.mediafire.com/file/wr915gseqjtcckd/XRY_CRAAK.zip/file",
               "password": ""
+            },
+            {
+              "url": "https://www.mediafire.com/file/grbmi4ec7f6d591/XRY_CRAAK.zip/file",
+              "password": ""
+            },
+            {
+              "url": "https://u.pcloud.link/publink/show?code=XZANTWJZiGOxJyF1KRRH4tXHTuR2Vy6h5yAk",
+              "password": ""
+            },
+            {
+              "url": "https://1024terabox.com/s/1-a6PJW458JRGcs53kaIPiQ",
+              "password": ""
             }
           ]
         }
       ],
-      "createdAt": 1796043726243,
-      "lastModified": 1796043726243
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "XRY Mobile Forensics Tool (CR@KED)",
+      "password": "",
+      "publishUrl": "xry-mobile-forensics-tool-crked",
+      "published": true,
+      "size": "7.328 GB",
+      "unrarPassword": ""
     }
   },
   "images": {
@@ -14403,7 +14415,7 @@
   },
   "_meta": {
     "label": "",
-    "createdAt": "2026-11-30T13:02:44.359Z",
+    "createdAt": "2026-11-30T13:16:07.917Z",
     "version": "2.0",
     "sections": 4
   }
