@@ -7120,7 +7120,7 @@
       ],
       "createdAt": 1792648209755,
       "description": "What I Found\nThe developer has kept the information simple. Instead of saying every feature works perfectly, they mention exactly what is supported and what still has limitations. I actually prefer that because it gives a better idea of what to expect.\n\nSupports A12 and A13 devices.\nUses the usbliter8 exploit.\nSignal should remain working.\nFace ID is listed as working.\nCamera is also supported.\nUntethered bypass.\niCloud Sign-In may or may not work.\n\nInstallation Steps\nDownload the ZIP package.\nExtract the archive.\nEnter the password 123.\nOpen the extracted folder.\nRun Osiris Ramdisk.exe as Administrator.\nIf SmartScreen appears, click More Info.\nSelect Run Anyway.\n\nRegistration\n\nWebsite: http://iosnemes1s.org\nTelegram: @iosnemes1s\nTelegram: @sulegsm\nCurrent Price\n\n$5 per device during the first 24 hours.\nAfter that the price returns to $10 per device.\nThis is not a any sponsor post i have only review with all users.",
-      "downloads": 3,
+      "downloads": 4,
       "folderId": "f_mp6sunl4_or57y3gxd",
       "isLink": false,
       "lastModified": 1792648209755,
@@ -7981,7 +7981,7 @@
       ],
       "createdAt": 1792677125446,
       "description": "TSM PRO Cracked BY GsmHeroTeam \n\nYour Purchased Tools\nKeY :: TSM_FREE_BY_GSMHERO_TEAM_FB\nPassword: your Login Password Add",
-      "downloads": 1027,
+      "downloads": 1029,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1794993203005,
@@ -8078,7 +8078,7 @@
       ],
       "createdAt": 1792724536994,
       "description": "U FRP UNISOC Tool V1 Free Free Download.\nMy Installation Walkthrough\nDownloading was simple. I got the loader as a single EXE file. There is nothing to install. I dropped it into a new folder on my desktop and placed the original U-FRP UNISOC tool.exe right next to it.\n\nOne thing I want to point out because I hit it myself. The target tool needs its own Devices and Driver subfolders next to it. If those folders are missing, the tool opens but cannot find any device scripts. The loader looks for the target EXE in the same folder it sits in, so do not move things around after setup.\n\nDownload the loader EXE.\nCreate a new folder, for example on your Desktop.\nPlace the loader EXE inside that folder.\nCopy your U-FRP UNISOC tool.exe and its Devices and Driver folders into the same location.\nRight-click the loader and choose Run as administrator. It will also ask for admin rights on its own if you forget.\nFirst Launch And License Registration\nWhen I opened the loader, Windows asked for administrator permission. That is normal because the loader needs to modify the hosts file and install a certificate to route the tool’s login traffic.\n\nThe window that opened is small and clean. It shows a 16-character hardware ID in green. I clicked Copy Hardware ID, went to the developer’s activation page, and pasted the ID there. In a few seconds I had a license token. I pasted it into the box on the loader and clicked Register License.\n\nThe moment the token was accepted, the activation panel disappeared. A green bar at the top said LICENSE ACTIVE with the number of days left. Then the log panel below started filling up with routing steps.",
-      "downloads": 153,
+      "downloads": 155,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1792724536994,
@@ -8781,7 +8781,7 @@
       ],
       "createdAt": 1792757429016,
       "description": "",
-      "downloads": 0,
+      "downloads": 5,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1792757429016,
@@ -8853,7 +8853,7 @@
       ],
       "createdAt": 1792757700421,
       "description": "MRT Tool V6.0 Free 1 Year",
-      "downloads": 17,
+      "downloads": 18,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1792757700421,
@@ -8898,7 +8898,7 @@
       ],
       "createdAt": 1792757738092,
       "description": "",
-      "downloads": 2,
+      "downloads": 3,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1792757738092,
@@ -9903,7 +9903,7 @@
       ],
       "createdAt": 1792837482553,
       "description": "Android Utility Tool V200 SamFRP Android 16",
-      "downloads": 10,
+      "downloads": 11,
       "folderId": "f_mp6slktt_m1jmxog5l",
       "isLink": false,
       "lastModified": 1792837482553,
@@ -11417,7 +11417,7 @@
       ],
       "createdAt": 1793445648794,
       "description": "Vippro Driver Installer V1 ALL IN DRIVER \nVippro Driver Installer V1 Features\nMTK USB and serial drivers\nQualcomm HS-USB and diagnostic drivers\nSamsung USB drivers\nSpreadtrum / Unisoc drivers\nHuawei and Honor drivers\nADB Android and Fastboot drivers\nOPPO and OnePlus drivers\nVivo USB drivers\nLG and Motorola drivers\nHisense LT driver pack",
-      "downloads": 60,
+      "downloads": 61,
       "folderId": "f_mp6sdi6s_ikugxspq5",
       "isLink": false,
       "lastModified": 1793445648794,
@@ -11663,7 +11663,7 @@
       ],
       "createdAt": 1793624654972,
       "description": "Shelby Recovery Tool v3.0.1.0 Download for Windows\n🚀 Shelby Recovery Tool V3.0.1.0 Released!\n\n🛠 Shelby Recovery Tool is an open-source Windows utility for MediaTek device flashing and recovery. It supports Preloader and BROM modes and uses the Antumbra backend for flashing operations.\n\n🔥 Features:\n\n✅ MediaTek Preloader & BROM support\n✅ Scatter firmware loading\n✅ Firmware flashing and partition management\n✅ Custom Download Agent selection\n✅ ADB & Fastboot integration\n✅ Device information and connection detection\n✅ Operation logs and process control\n✅ Portable Windows application\n\n⚠️ Note: The tool is still under development. Some devices may not connect properly, and certain functions may not work as expected. Use the correct firmware for your device and back up important data before flashing.\n\n💻 Platform: Windows\n📌 Version: V3.0.1.0\n👨‍💻 Developer: Shelby\n🔓 Status: Open Source",
-      "downloads": 88,
+      "downloads": 95,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1793681364852,
@@ -12045,7 +12045,7 @@
       ],
       "createdAt": 1793849093001,
       "description": "TSM Pro Edition [2026.11.22] Free.rar\nTSM-PRO EDITION v2026/11/22 FREE..\nInstructions:\n\n\n• Download the TSM-PRO EDITION tool v2026.11.22\n• Disable antivirus\n• Unzip the tool\n• I installed the TSM-PRO EDITION v2026.11.22.exe file\n• Copy the tsmloade.exe file and paste it to the path where the TSM-PRO EDITION v2026.11.22 tool was installed\n• Run the tsmloade.exe file as administrator\n• Run the Tsm pro edition 2026.11.22 shortcut on the desktop as administrator\n• Enter any username and password.\n• Enjoy the TSM-PRO EDITION v2026.11.22 tool\nTSM Pro 2026 Blackman V2 Loader Free Download . Risk own for viras.",
-      "downloads": 992,
+      "downloads": 1011,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795400097735,
@@ -12923,7 +12923,7 @@
       ],
       "createdAt": 1794821366721,
       "description": "CHAUHAN GSM ADB TOOL ROOT Free Download. ADB FRP ROOT TOOL FREE 2026 | 5 Tools in One Video | Android Root & FRP | Vivo OPPO Realme OnePlus will show you ADB FRP Root Tool and DFRoot Android App with different Android device management tools.",
-      "downloads": 688,
+      "downloads": 694,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1794821366721,
@@ -13013,7 +13013,7 @@
       ],
       "createdAt": 1794922149278,
       "description": "New Updates V1.3\nAdded Multi Kernal Root\nAdded Wipe Frp ( No Root )\nADB FRP TOOL V1.2\nNew Updates Fixed All Error \n\nHow To Root \n1.Enable USB Debugging \n2.Click Temp Root \n3.No Need Do Anything \nAuto Install Apk & Auto Open App,\nJust Wait.. \nAfter Root Done \n4. Click Wipe FRP\n\nTROJAN ADB FRP v1.0.0 Temp Root Free Download TESTING Peroid.",
-      "downloads": 581,
+      "downloads": 585,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1795959325802,
@@ -13305,7 +13305,7 @@
       ],
       "createdAt": 1795147925942,
       "description": "DM-GSM Tool Free Download DM-GSM Free Download for Windows – Fast Port Catcher & Device Manager\n\nSoftware Name\tDM-GSM\nDeveloper\tAmin Ghasemizadeh\n\nSmart GSM Detection\nDuring testing, the software automatically categorized different device connection modes instead of showing generic port names.\nQualcomm EDL 9008 and Diag modes\nMTK BROM and Preloader VCOM modes\nUnisoc / SPD Boot and Diag modes\nSamsung Odin and Download modes\nAndroid ADB and Fastboot modes\nApple DFU and Recovery modes",
-      "downloads": 54,
+      "downloads": 55,
       "folderId": "f_mwogmkxz_52lmnrq87",
       "isLink": false,
       "lastModified": 1795147925942,
@@ -13726,7 +13726,7 @@
       ],
       "createdAt": 1795429811541,
       "description": "ArcusX LOADER UnlockTool 2026.11.17 Free Download",
-      "downloads": 390,
+      "downloads": 392,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795754653416,
@@ -14156,7 +14156,7 @@
       ],
       "createdAt": 1795927586707,
       "description": "S-ToolProSU TempRoot FREE\nHow to Use S-ToolProSU TempRoot\nOpen the stpSU app. It will show “NOT ROOTED” if the device does not have root access.\nGo back to your home screen.\nOpen the stpSU Launcher app.\nTap the “Start Exploit” button.\nWait until the process finishes and the message “Exploit success – Device rooted” appears.\nReturn to your home screen.\nOpen the stpSU app again. It should now display “ROOTED”.\nCredits\nExploit PoC: lsposed & diabl0w\nSELinux Kernel Modules: polygraphene\nXFRM Socket Method: combeng6th\nKernel-Assisted Superuser: tiann",
-      "downloads": 62,
+      "downloads": 65,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1795927586707,
@@ -14200,7 +14200,7 @@
       ],
       "createdAt": 1796004888656,
       "description": "Download XTM Tool Qualcomm v2.2 [New Edition]\nDownload XTM Tool Qualcomm v1.8\n\nFeatures\nQualcomm EDL (9008) Operations: Read GPT, Factory Reset, Reset FRP, Mi Cloud Reset, EFS Backup, EFS Restore, EFS Wipe / Reset, Reboot System, Set Slot _a Active, Set Slot _b Active, Power Off Device, Reboot EDL, and Partition Manager (Backup / Erase / Select All / Deselect).\nFirmware Flasher: Load RawProgram XML / ROM Directory, Partition Selection (Select All / Deselect All), Flash Checked ROM, and Auto Reboot After Flash.\nFastboot Service Operations: Scan Fastboot, GetVar Info, Reboot to EDL (9008), Reboot System, and OEM Unlock.\nADB & Recovery Operations: Scan ADB, ADB Reboot EDL, Mi Recovery Wipe, and Mi Recovery FRP.\nGeneral & Utility Features: COM Port Scanner, Storage Type Selection (eMMC / UFS), Brand & Model Selector, Custom Loader MBN Support, Auto Cloud Loader Mode, Cloud & Account Management, Multiple Theme Skins, Built-in Update Checker & Bug Reporter, and Live Operation Logs & Stop Process Control.",
-      "downloads": 23,
+      "downloads": 24,
       "folderId": "f_mqdrga34_wfiqp3gsz",
       "isLink": false,
       "lastModified": 1796004888656,
@@ -14289,7 +14289,7 @@
       ],
       "createdAt": 1796034897606,
       "description": "DirtyFrag-vr v1.16-vr.2.APK Temp Root VIVO MTK. \nHow I Installed DirtyFrag-vr and Ran My First Test\nGetting this tool ready did not take long, and I was glad to see it does not require Shizuku. There is just one rule you should know before starting.\n\nDirtyFrag no longer keeps ksud inside its own APK file. Instead, it pulls the libksud.so file directly from the SU manager app you install, so you must pick a manager that includes it.\n\nFirst, I downloaded the DirtyFrag-vr APK from the official releases page and installed it normally on the phone.\nNext, I installed a compatible SU manager. You can choose KernelSU, KernelSU-Next, KowSU, or BakaSU (which used to be called ReSukiSU). If you are using a Samsung phone, you must install diabl0w’s KernelSU.\nI opened DirtyFrag-vr, selected my manager inside the SU Manager card, and tapped Run exploit.\nThe progress bar stayed at 0 percent for a bit, which made it look frozen at first. I waited without tapping again because the run window takes up to 70 seconds while the background daemon finishes.\nWhat I Found While Testing the New Vivo and MTK Tools\nAfter getting inside the app and checking every setting, it became clear why this fork exists. It keeps everything from DirtyFrag v1.16 and adds a dedicated set of tools built for tricky devices.\n\nTurning Off Vivo’s vr.ko Anti-Root Module\nVivo phones include a vendor module named vr.ko that watches process exits and shuts down KernelSU managers. Inside DirtyFrag-vr, I tested the Vr disarm (W1c) option, which clears the probe that vr.ko registers on the sys_exit tracepoint.\n\nBecause the memory offset changes depending on your kernel, the app uses BTF auto-resolve. It reads /sys/kernel/btf/vmlinux in small chunks during the run and figures out the offset by itself, so you do not have to know your KMI.\n\nIf something does not match, the app refuses to gamble with your phone. It stops safely and shows W1c FAILED – tracepoint/offset mismatch, vr intact so you never end up stuck in a broken state.",
-      "downloads": 12,
+      "downloads": 23,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1796034897606,
@@ -14329,10 +14329,10 @@
       ],
       "createdAt": 1796043726243,
       "description": "XRY Mobile Forensics Tool (CR@KED) Setup + CrAAK Download NOW.\nComplete XRY Mobile Forensics Tool (with Installation Guide)\nXRY is a specialized digital forensics software solution used for extracting, decoding, and analyzing data from mobile devices, smartphones, and GPS systems.\nBelow are the download links for the complete software package, which includes a video tutorial demonstrating the installation process, as well as a separate link for the activation files:",
-      "downloads": 30,
+      "downloads": 43,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
-      "lastModified": 1796044564231,
+      "lastModified": 1796118893386,
       "link": "https://www.mediafire.com/file/zlofzb7mis5c07j/xry.zip/file",
       "links": [
         {
@@ -14341,6 +14341,10 @@
             {
               "password": "",
               "url": "https://www.mediafire.com/file/zlofzb7mis5c07j/xry.zip/file"
+            },
+            {
+              "password": "",
+              "url": "https://mega.nz/file/enJAEZxA#NnGjQzl8r_H3WdBJjTFUJNaHfPuUGmqkGoCSK9ItP0g"
             }
           ]
         },
@@ -14382,7 +14386,7 @@
       ],
       "createdAt": 1796097389722,
       "description": "CVE-2026-43284 Temp Root + FRP Removal APK File Download. \nCVE-2026-43284 Temp Root + FRP Removal is an Android utility package that combines temporary root access with an FRP removal app. It includes different root packages and SU managers for several Android brands.\n\nThe supplied test information reports a successful FRP reset on a Xiaomi China device with Google Basic. The package also lists support testing for Xiaomi, Samsung, Realme, OPPO, Vivo, and Honor devices.\nIncluded Applications and Packages\n1. stpRoot43284 v1.0.1\nThis package is listed for temporary root testing across Xiaomi, Samsung, Realme, OPPO, Vivo, and Honor devices. Its APK size is 451 KB.\n\n2. stpRoot43284n v1.0.1\nAn alternative root package listed for Xiaomi, Samsung, and Honor devices. The package size is 901 KB.\n\n3. stpFRP v1.0.1\nstpFRP is a utility designed for Android devices that already have root access. It supports root permission through an SU manager and is intended to perform its FRP-related operation directly inside the application. Its APK size is 122 KB.\n\n4. KernelSU Samsung v2.2\nA dedicated KernelSU package for Samsung devices. The included package size is 7.3 MB.\n\n5. KernelSU-Next v3.4.2\nAn alternative KernelSU manager included in the package. Its file size is 15.9 MB.\n\n6. KernelSU v3.3.1\nThe standard KernelSU manager is also included. The package size is 13.0 MB.\n\nGeneral Features\nFree Downloads: All listed Android applications are available as free downloads.\nSHA-256 Verification: SHA-256 hashes are provided for checking downloaded APK files.\nMultiple Brand Testing: The listed testing covers Xiaomi, Samsung, Realme, OPPO, Vivo, and Honor devices.\nDifferent Root Packages: Both stpRoot43284 and stpRoot43284n are included.\nMultiple SU Managers: KernelSU, KernelSU-Next, and a Samsung-specific KernelSU package are available.\nAndroid-Based Utility: The stpFRP application is designed to work directly on a rooted Android device.",
-      "downloads": 0,
+      "downloads": 10,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1796097389722,
@@ -14410,6 +14414,50 @@
       "published": true,
       "size": "37MB",
       "unrarPassword": ""
+    },
+    "f_mx4pqvdn_j6z3ucoet": {
+      "name": "ADB FRP TOOL GSM VARDAN",
+      "folderId": "f_mppi1zug_2vn0yyef1",
+      "size": "87.9 MB",
+      "coverUrl": "https://gsmyogesh.com/wp-content/uploads/2026/12/image-1-1024x576.png",
+      "covers": [
+        "https://gsmyogesh.com/wp-content/uploads/2026/12/image-1-1024x576.png"
+      ],
+      "password": "",
+      "unrarPassword": "",
+      "loginUsername": "",
+      "loginPassword": "",
+      "publishUrl": "adb-frp-tool-gsm-vardan",
+      "description": "GsmToolbuy .com ADB Killer FRP Tool Download – ADB, APK Install & Uninstall Features\nDevice Options and Quick Actions\nThe Device section contains several options for working with a connected Android phone. There is also a Refresh button to check the device connection status.\n\nHere are the available options I found:\n\nScreen Mirror (scrcpy): An option for mirroring the phone screen.\nPhone Screen Black (clickable): An option to turn the phone screen black while keeping it clickable.\nRun Shell: Enables the shell function from the Device tab.\nThe Quick Actions section includes different buttons for common operations:\n\nTest\nReboot\nRecovery\nBootloader\nVIVO FRP\nONEPLUS/OPPO/REALME FRP\nThere are also Close Mirror and Open Folder buttons available in this section.\n\nRun ADB Shell Commands\nThe Shell tab contains a text field where I can enter a command and click the Run button. This section is useful for running shell commands through the tool instead of opening a separate command window.\n\nThere is also a small instruction telling users to enable the Run Shell option from the Device tab before using this section.\n\nInstall APK Files\nThe Install section can detect APK files placed next to the application. It displays the available APK files in a list along with their file paths.",
+      "downloads": 0,
+      "link": "https://mega.nz/file/2pRBxSLZ#u2Bb2hfOpb-fFiRoWLwYaGjYlJ9_90YiDs6vtWjpMbU",
+      "isLink": false,
+      "published": true,
+      "links": [
+        {
+          "label": "ADB FRP TOOL GSM VARDAN .rar",
+          "urls": [
+            {
+              "url": "https://mega.nz/file/2pRBxSLZ#u2Bb2hfOpb-fFiRoWLwYaGjYlJ9_90YiDs6vtWjpMbU",
+              "password": ""
+            },
+            {
+              "url": "https://u.pcloud.link/publink/show?code=XZuydWJZ5UBS0HMtHNHohLgwoOtP3Hd21n07",
+              "password": ""
+            },
+            {
+              "url": "https://www.mediafire.com/file/vr9trr5phzfn4fy/ADB+FRP+TOOL+GSM+VARDAN.rar/file",
+              "password": ""
+            },
+            {
+              "url": "https://1024terabox.com/s/1JNP4O0fp5GpxZ1XR_Ac1mg",
+              "password": ""
+            }
+          ]
+        }
+      ],
+      "createdAt": 1796130536027,
+      "lastModified": 1796130536027
     }
   },
   "images": {
@@ -14468,11 +14516,22 @@
       "published": true,
       "sourceType": "html",
       "url": ""
+    },
+    "f_mx4o13br_v8p810ch5": {
+      "createdAt": 1796127653655,
+      "folderId": "f_mq0hk0m0_onh7lf5yf",
+      "htmlSource": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<title>stp Download Portal — Temp Root, FRP Removal &amp; Apple Nearby Recovery</title>\n<meta name=\"description\" content=\"Download Temp Root, FRP Removal and Apple Nearby Recovery tools — stpRoot43284, stpFRP, Root My Android, KernelSU builds and stpEACS.\">\n<link rel=\"icon\" href=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%234651F9'/%3E%3Ctext x='24' y='31' font-family='Arial,Helvetica,sans-serif' font-size='17' font-weight='800' fill='%23FFFFFF' text-anchor='middle' letter-spacing='-0.5'%3Estp%3C/text%3E%3C/svg%3E\">\n<style>\n:root{\n  --bg:#F5F6F8; --ink:#16181D; --ink2:#75787E; --ink3:#A6A9AF; --muted:#9CA0A8;\n  --line:#E7E8EC; --card-line:#E5E6EB; --hover:#F1F2F5;\n  --btn-bg:#F0F2FE; --btn-bg-hover:#E3E7FC; --btn-ink:#4559ED; --brand:#4651F9;\n}\n*{margin:0;padding:0;box-sizing:border-box}\nhtml{-webkit-text-size-adjust:100%}\nbody{\n  font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Inter,\"Helvetica Neue\",Arial,sans-serif;\n  background:var(--bg);color:var(--ink);min-height:100vh;display:flex;flex-direction:column;\n  font-synthesis-weight:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;\n}\n.header{position:sticky;top:0;z-index:40;border-bottom:1px solid rgba(0,0,0,.06);\n  background:rgba(245,246,248,.85);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}\n.header-in{max-width:920px;margin:0 auto;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 16px}\n.brand{display:flex;align-items:center;gap:10px}\n.brand-mark{width:32px;height:32px;border-radius:9px;background:var(--brand);color:#fff;display:flex;\n  align-items:center;justify-content:center;font-size:12px;font-weight:800;letter-spacing:-.02em;user-select:none}\n.brand-name{font-size:15px;font-weight:600;letter-spacing:-.01em}\n.tagline{font-size:12px;font-weight:500;color:var(--muted);display:none}\nmain{max-width:920px;margin:0 auto;width:100%;flex:1;padding:28px 16px 56px}\n.section{margin-bottom:36px;opacity:0;animation:rise .5s cubic-bezier(.22,1,.36,1) forwards}\n.section:last-child{margin-bottom:0}\n@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}\n.section-head{display:flex;align-items:baseline;gap:8px;margin-bottom:10px;padding:0 2px}\n.section-head h2{font-size:17px;font-weight:600;letter-spacing:-.01em}\n.count{font-size:13px;font-weight:400;color:var(--muted)}\n.card{overflow:hidden;border-radius:16px;border:1px solid var(--card-line);background:#fff;\n  box-shadow:0 1px 2px rgba(16,18,24,.04)}\n.grid{display:grid;grid-template-columns:1fr}\n.row{position:relative;display:flex;align-items:center;gap:12px;padding:12px 14px;cursor:pointer;\n  transition:background-color .15s ease}\n.row:hover{background:var(--hover)}\n.hairline{position:absolute;left:14px;right:14px;height:1px;background:var(--line);pointer-events:none;\n  transition:opacity .15s ease}\n.hairline-top{top:0}\n.hairline-bottom{bottom:0}\n.row:hover .hairline{opacity:0}\n.icon{width:44px;height:44px;flex:none;border-radius:11px;overflow:hidden;box-shadow:0 0 0 1px rgba(0,0,0,.05)}\n.icon svg{display:block;width:100%;height:100%}\n.info{flex:1;min-width:0}\n.app-name{font-size:15px;font-weight:600;line-height:1.25;letter-spacing:-.01em;color:var(--ink);\n  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.app-desc{font-size:13px;line-height:1.4;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.app-meta{font-size:12px;line-height:1.4;color:var(--ink3)}\n.get{flex:none;border:0;border-radius:999px;background:var(--btn-bg);color:var(--btn-ink);\n  font:inherit;font-size:13px;font-weight:500;padding:7px 18px;cursor:pointer;\n  transition:background-color .15s ease,transform .1s ease}\n.get:hover{background:var(--btn-bg-hover)}\n.get:active{transform:scale(.96)}\n.get:focus-visible{outline:none;box-shadow:0 0 0 2px rgba(70,81,249,.4)}\n.footer{margin-top:auto;border-top:1px solid rgba(0,0,0,.06);background:rgba(255,255,255,.6)}\n.footer-in{max-width:920px;margin:0 auto;padding:20px 16px;display:flex;flex-direction:column;align-items:center;\n  gap:4px;font-size:12px;color:var(--muted)}\n.toasts{position:fixed;right:16px;bottom:16px;z-index:100;display:flex;flex-direction:column;gap:8px;max-width:min(360px,calc(100vw - 32px))}\n.toast{background:rgba(22,24,29,.95);color:#fff;border-radius:12px;padding:10px 14px;font-size:13px;\n  box-shadow:0 8px 24px rgba(16,18,24,.25);animation:toast-in .25s cubic-bezier(.22,1,.36,1)}\n.toast b{display:block;font-weight:600;font-size:13px}\n.toast span{display:block;color:rgba(255,255,255,.72);font-size:12px;margin-top:2px}\n@keyframes toast-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n.toast.out{opacity:0;transform:translateY(6px);transition:all .25s ease}\n@media (min-width:640px){\n  .header-in,.footer-in{padding-left:24px;padding-right:24px}\n  .row{padding-left:16px;padding-right:16px}\n  .hairline{left:16px;right:16px}\n  main{padding-top:36px}\n  .tagline{display:block}\n  .footer-in{flex-direction:row;justify-content:space-between}\n}\n@media (min-width:768px){\n  .grid.two{grid-template-columns:1fr 1fr;column-gap:24px}\n  .grid.two .hairline-bottom{display:none}\n}\n@media (prefers-reduced-motion:reduce){\n  .section{animation:none;opacity:1}\n}\n</style>\n</head>\n<body>\n<header class=\"header\">\n  <div class=\"header-in\">\n    <div class=\"brand\">\n      <span class=\"brand-mark\">stp</span>\n      <span class=\"brand-name\">Download Portal</span>\n    </div>\n    <p class=\"tagline\">Temp Root · FRP Removal · Apple Nearby Recovery</p>\n  </div>\n</header>\n\n<main>\n  <div id=\"sections\"></div>\n</main>\n\n<footer class=\"footer\">\n  <div class=\"footer-in\">\n    <p>stp Download Portal</p>\n    <p id=\"tools-count\">10 tools available</p>\n  </div>\n</footer>\n\n<div class=\"toasts\" id=\"toasts\" aria-live=\"polite\"></div>\n\n<script>\n\nconst ICONS = {\"stp-root\": \"<rect width=\\\"48\\\" height=\\\"48\\\" rx=\\\"11\\\" fill=\\\"#4651F9\\\"/><path d=\\\"M9.5 9 H38.5 V23.3 C38.5 31.6 33.4 37.9 24 41.2 C14.6 37.9 9.5 31.6 9.5 23.3 Z\\\" fill=\\\"none\\\" stroke=\\\"#FFFFFF\\\" stroke-width=\\\"1.6\\\"/><path d=\\\"M17.5 17.7 A6.5 6.5 0 0 1 30.5 17.7 Z\\\" fill=\\\"#FFFFFF\\\"/><path d=\\\"M19.8 12.74 L18.1 9.9\\\" stroke=\\\"#FFFFFF\\\" stroke-width=\\\"1.4\\\" stroke-linecap=\\\"round\\\"/><path d=\\\"M28.2 12.74 L29.9 9.9\\\" stroke=\\\"#FFFFFF\\\" stroke-width=\\\"1.4\\\" stroke-linecap=\\\"round\\\"/><circle cx=\\\"21.6\\\" cy=\\\"15.2\\\" r=\\\"1\\\" fill=\\\"#4651F9\\\"/><circle cx=\\\"26.4\\\" cy=\\\"15.2\\\" r=\\\"1\\\" fill=\\\"#4651F9\\\"/><text x=\\\"19\\\" y=\\\"28.3\\\" font-size=\\\"12\\\" font-weight=\\\"800\\\" fill=\\\"#FFFFFF\\\" text-anchor=\\\"middle\\\" letter-spacing=\\\"-0.2\\\">stp</text><rect x=\\\"27.9\\\" y=\\\"22.4\\\" width=\\\"10.6\\\" height=\\\"7.2\\\" rx=\\\"2.1\\\" fill=\\\"none\\\" stroke=\\\"#FFFFFF\\\" stroke-width=\\\"1.15\\\"/><text x=\\\"33.2\\\" y=\\\"27.9\\\" font-size=\\\"5\\\" font-weight=\\\"700\\\" fill=\\\"#FFFFFF\\\" text-anchor=\\\"middle\\\">Root</text><text x=\\\"24\\\" y=\\\"34.6\\\" font-size=\\\"4.2\\\" font-weight=\\\"600\\\" fill=\\\"#FFFFFF\\\" text-anchor=\\\"middle\\\" letter-spacing=\\\"1\\\" opacity=\\\"0.92\\\">LAUNCHER</text><path d=\\\"M24 36.4 C25.3 37.9 25.3 39.6 24 40.9 C22.7 39.6 22.7 37.9 24 36.4 Z\\\" fill=\\\"#FFFFFF\\\"/>\", \"stp-frp\": \"<rect width=\\\"48\\\" height=\\\"48\\\" rx=\\\"11\\\" fill=\\\"#29B861\\\"/><path d=\\\"M9.5 9 H38.5 V23.3 C38.5 31.6 33.4 37.9 24 41.2 C14.6 37.9 9.5 31.6 9.5 23.3 Z\\\" fill=\\\"none\\\" stroke=\\\"#FFFFFF\\\" stroke-width=\\\"1.6\\\"/><path d=\\\"M17.5 17.7 A6.5 6.5 0 0 1 30.5 17.7 Z\\\" fill=\\\"#FFFFFF\\\"/><path d=\\\"M19.8 12.74 L18.1 9.9\\\" stroke=\\\"#FFFFFF\\\" stroke-width=\\\"1.4\\\" stroke-linecap=\\\"round\\\"/><path d=\\\"M28.2 12.74 L29.9 9.9\\\" stroke=\\\"#FFFFFF\\\" stroke-width=\\\"1.4\\\" stroke-linecap=\\\"round\\\"/><circle cx=\\\"21.6\\\" cy=\\\"15.2\\\" r=\\\"1\\\" fill=\\\"#29B861\\\"/><circle cx=\\\"26.4\\\" cy=\\\"15.2\\\" r=\\\"1\\\" fill=\\\"#29B861\\\"/><text x=\\\"19\\\" y=\\\"28.3\\\" font-size=\\\"12\\\" font-weight=\\\"800\\\" fill=\\\"#FFFFFF\\\" text-anchor=\\\"middle\\\" letter-spacing=\\\"-0.2\\\">stp</text><rect x=\\\"27.9\\\" y=\\\"22.4\\\" width=\\\"10.6\\\" height=\\\"7.2\\\" rx=\\\"2.1\\\" fill=\\\"none\\\" stroke=\\\"#FFFFFF\\\" stroke-width=\\\"1.15\\\"/><text x=\\\"33.2\\\" y=\\\"27.9\\\" font-size=\\\"5\\\" font-weight=\\\"700\\\" fill=\\\"#FFFFFF\\\" text-anchor=\\\"middle\\\">FRP</text><text x=\\\"24\\\" y=\\\"35.4\\\" font-size=\\\"4.2\\\" font-weight=\\\"600\\\" fill=\\\"#FFFFFF\\\" text-anchor=\\\"middle\\\" letter-spacing=\\\"1\\\" opacity=\\\"0.92\\\">RESET TOOL</text>\", \"root-my-android\": \"<defs><radialGradient id=\\\"rma-bg\\\" cx=\\\"50%\\\" cy=\\\"40%\\\" r=\\\"78%\\\"><stop offset=\\\"0%\\\" stop-color=\\\"#0B1A38\\\"/><stop offset=\\\"100%\\\" stop-color=\\\"#040C1C\\\"/></radialGradient><linearGradient id=\\\"rma-shield\\\" x1=\\\"0\\\" y1=\\\"0\\\" x2=\\\"0\\\" y2=\\\"1\\\"><stop offset=\\\"0%\\\" stop-color=\\\"#0B3678\\\"/><stop offset=\\\"55%\\\" stop-color=\\\"#072B66\\\"/><stop offset=\\\"100%\\\" stop-color=\\\"#041A44\\\"/></linearGradient><linearGradient id=\\\"rma-stroke\\\" x1=\\\"0\\\" y1=\\\"0\\\" x2=\\\"0\\\" y2=\\\"1\\\"><stop offset=\\\"0%\\\" stop-color=\\\"#7FD0FF\\\"/><stop offset=\\\"45%\\\" stop-color=\\\"#3E9BF0\\\"/><stop offset=\\\"100%\\\" stop-color=\\\"#1B62D8\\\"/></linearGradient><linearGradient id=\\\"rma-bolt\\\" x1=\\\"0\\\" y1=\\\"0\\\" x2=\\\"0\\\" y2=\\\"1\\\"><stop offset=\\\"0%\\\" stop-color=\\\"#FFFFFF\\\"/><stop offset=\\\"55%\\\" stop-color=\\\"#BFE7FF\\\"/><stop offset=\\\"100%\\\" stop-color=\\\"#4FA8F5\\\"/></linearGradient><filter id=\\\"rma-glow\\\" x=\\\"-60%\\\" y=\\\"-60%\\\" width=\\\"220%\\\" height=\\\"220%\\\"><feGaussianBlur stdDeviation=\\\"1.5\\\" result=\\\"b\\\"/><feMerge><feMergeNode in=\\\"b\\\"/><feMergeNode in=\\\"SourceGraphic\\\"/></feMerge></filter></defs><rect width=\\\"48\\\" height=\\\"48\\\" rx=\\\"11\\\" fill=\\\"url(#rma-bg)\\\"/><path d=\\\"M10.5 10 H37.5 V23 C37.5 30.8 32.8 36.6 24 39.8 C15.2 36.6 10.5 30.8 10.5 23 Z\\\" fill=\\\"none\\\" stroke=\\\"#2E86E8\\\" stroke-width=\\\"3.2\\\" opacity=\\\"0.5\\\" filter=\\\"url(#rma-glow)\\\"/><path d=\\\"M10.5 10 H37.5 V23 C37.5 30.8 32.8 36.6 24 39.8 C15.2 36.6 10.5 30.8 10.5 23 Z\\\" fill=\\\"url(#rma-shield)\\\" stroke=\\\"url(#rma-stroke)\\\" stroke-width=\\\"1.4\\\" filter=\\\"url(#rma-glow)\\\"/><g stroke=\\\"#4FA0E8\\\" stroke-width=\\\"0.9\\\" stroke-linecap=\\\"round\\\"><path d=\\\"M19.4 13.9 L18.1 11.4\\\"/><path d=\\\"M28.6 13.9 L29.9 11.4\\\"/></g><path d=\\\"M18.3 20.4 A5.7 5.7 0 0 1 29.7 20.4 Z\\\" fill=\\\"#0A2350\\\" stroke=\\\"#3E8FDE\\\" stroke-width=\\\"0.9\\\"/><circle cx=\\\"21.4\\\" cy=\\\"17.4\\\" r=\\\"0.95\\\" fill=\\\"#04122E\\\"/><circle cx=\\\"26.6\\\" cy=\\\"17.4\\\" r=\\\"0.95\\\" fill=\\\"#04122E\\\"/><g fill=\\\"#0A2350\\\" stroke=\\\"#3E8FDE\\\" stroke-width=\\\"0.8\\\"><rect x=\\\"14.6\\\" y=\\\"23.4\\\" width=\\\"3.4\\\" height=\\\"8.6\\\" rx=\\\"1.6\\\"/><rect x=\\\"30\\\" y=\\\"23.4\\\" width=\\\"3.4\\\" height=\\\"8.6\\\" rx=\\\"1.6\\\"/><path d=\\\"M17.6 24.2 H30.4 V30.4 A4.6 4.6 0 0 1 25.8 35 H22.2 A4.6 4.6 0 0 1 17.6 30.4 Z\\\"/></g><path d=\\\"M26 20.2 L19.9 28.6 H23.5 L22 34.6 L28.9 25.9 H25.2 Z\\\" fill=\\\"url(#rma-bolt)\\\" stroke=\\\"#2E86E8\\\" stroke-width=\\\"0.5\\\" filter=\\\"url(#rma-glow)\\\"/>\", \"adb-enabler\": \"<rect width=\\\"48\\\" height=\\\"48\\\" rx=\\\"11\\\" fill=\\\"#4651F9\\\"/><path d=\\\"M24 33.5 V11.8\\\" stroke=\\\"#FFFFFF\\\" stroke-width=\\\"1.8\\\" stroke-linecap=\\\"round\\\"/><path d=\\\"M24 7.6 L20.9 12.6 H27.1 Z\\\" fill=\\\"#FFFFFF\\\"/><path d=\\\"M24 28.2 L15.9 21.6\\\" stroke=\\\"#FFFFFF\\\" stroke-width=\\\"1.8\\\" stroke-linecap=\\\"round\\\"/><circle cx=\\\"13.9\\\" cy=\\\"20.1\\\" r=\\\"2.3\\\" fill=\\\"#FFFFFF\\\"/><path d=\\\"M24 28.2 L32.1 21.6\\\" stroke=\\\"#FFFFFF\\\" stroke-width=\\\"1.8\\\" stroke-linecap=\\\"round\\\"/><rect x=\\\"31\\\" y=\\\"16.6\\\" width=\\\"4.9\\\" height=\\\"4.9\\\" fill=\\\"#FFFFFF\\\"/><text x=\\\"24\\\" y=\\\"43.6\\\" font-size=\\\"7\\\" font-weight=\\\"700\\\" fill=\\\"#FFFFFF\\\" text-anchor=\\\"middle\\\" letter-spacing=\\\"1.4\\\">ADB</text>\", \"kernelsu-samsung\": \"<rect width=\\\"48\\\" height=\\\"48\\\" rx=\\\"11\\\" fill=\\\"#EEF5F0\\\"/><g fill=\\\"#46A271\\\"><path d=\\\"M16.4 13.2 L13.8 8.8\\\" stroke=\\\"#46A271\\\" stroke-width=\\\"2.4\\\" stroke-linecap=\\\"round\\\"/><path d=\\\"M31.6 13.2 L34.2 8.8\\\" stroke=\\\"#46A271\\\" stroke-width=\\\"2.4\\\" stroke-linecap=\\\"round\\\"/><path d=\\\"M13 21.2 A11 11 0 0 1 35 21.2 Z\\\"/><rect x=\\\"9.6\\\" y=\\\"21.8\\\" width=\\\"3.6\\\" height=\\\"9.6\\\" rx=\\\"1.8\\\"/><rect x=\\\"34.8\\\" y=\\\"21.8\\\" width=\\\"3.6\\\" height=\\\"9.6\\\" rx=\\\"1.8\\\"/><path d=\\\"M14.8 23.4 H33.2 V33.8 A3.2 3.2 0 0 1 30 37 H18 A3.2 3.2 0 0 1 14.8 33.8 Z\\\"/><rect x=\\\"18.2\\\" y=\\\"35.6\\\" width=\\\"3.8\\\" height=\\\"5.6\\\" rx=\\\"1.7\\\"/><rect x=\\\"26\\\" y=\\\"35.6\\\" width=\\\"3.8\\\" height=\\\"5.6\\\" rx=\\\"1.7\\\"/></g><circle cx=\\\"18.6\\\" cy=\\\"16.4\\\" r=\\\"1.35\\\" fill=\\\"#EEF5F0\\\"/><circle cx=\\\"29.4\\\" cy=\\\"16.4\\\" r=\\\"1.35\\\" fill=\\\"#EEF5F0\\\"/>\", \"kernelsu-next\": \"<rect width=\\\"48\\\" height=\\\"48\\\" rx=\\\"11\\\" fill=\\\"#F1F2F5\\\"/><circle cx=\\\"24\\\" cy=\\\"24\\\" r=\\\"15.5\\\" fill=\\\"#FFFFFF\\\"/><circle cx=\\\"24\\\" cy=\\\"24\\\" r=\\\"12.75\\\" fill=\\\"none\\\" stroke=\\\"#0A0A0C\\\" stroke-width=\\\"0.9\\\"/><path d=\\\"M24 11.25 A12.75 12.75 0 0 1 24 36.75 A6.375 6.375 0 0 1 24 24 A6.375 6.375 0 0 0 24 11.25 Z\\\" fill=\\\"#0A0A0C\\\"/><circle cx=\\\"24\\\" cy=\\\"17.625\\\" r=\\\"2.1\\\" fill=\\\"#0A0A0C\\\"/><circle cx=\\\"24\\\" cy=\\\"30.375\\\" r=\\\"2.1\\\" fill=\\\"#FFFFFF\\\"/>\", \"kernelsu\": \"<rect width=\\\"48\\\" height=\\\"48\\\" rx=\\\"11\\\" fill=\\\"#FFFFFF\\\"/><rect x=\\\"9\\\" y=\\\"9\\\" width=\\\"30\\\" height=\\\"30\\\" fill=\\\"#050507\\\"/><rect x=\\\"25.5\\\" y=\\\"10.5\\\" width=\\\"12\\\" height=\\\"12\\\" fill=\\\"#FFFFFF\\\"/><rect x=\\\"10.5\\\" y=\\\"25.5\\\" width=\\\"12\\\" height=\\\"12\\\" fill=\\\"#FFFFFF\\\"/>\", \"stp-eacs\": \"<rect width=\\\"48\\\" height=\\\"48\\\" rx=\\\"11\\\" fill=\\\"#4651F9\\\"/><path d=\\\"M32.74 16.32 A9.3 9.3 0 1 1 27.18 10.76\\\" fill=\\\"none\\\" stroke=\\\"#FFFFFF\\\" stroke-width=\\\"1.7\\\" stroke-linecap=\\\"round\\\"/><path d=\\\"M30.16 11.84 L26.43 12.83 L27.93 8.69 Z\\\" fill=\\\"#FFFFFF\\\"/><rect x=\\\"20.3\\\" y=\\\"13.6\\\" width=\\\"7.4\\\" height=\\\"11.6\\\" rx=\\\"1.7\\\" fill=\\\"none\\\" stroke=\\\"#FFFFFF\\\" stroke-width=\\\"1.25\\\"/><g transform=\\\"translate(21.0 15.9) scale(0.26)\\\"><path d=\\\"M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.58.12 2.78.75 3.55 1.91-3.28 1.97-2.5 6.3.77 7.51-.63 1.66-1.45 3.3-2.97 3.59zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z\\\" fill=\\\"#FFFFFF\\\"/></g><text x=\\\"16.8\\\" y=\\\"36.2\\\" font-size=\\\"12\\\" font-weight=\\\"800\\\" fill=\\\"#FFFFFF\\\" text-anchor=\\\"middle\\\" letter-spacing=\\\"-0.2\\\">stp</text><rect x=\\\"26.6\\\" y=\\\"30.6\\\" width=\\\"12.2\\\" height=\\\"7.2\\\" rx=\\\"2.2\\\" fill=\\\"none\\\" stroke=\\\"#FFFFFF\\\" stroke-width=\\\"1.15\\\"/><text x=\\\"32.7\\\" y=\\\"36\\\" font-size=\\\"5\\\" font-weight=\\\"700\\\" fill=\\\"#FFFFFF\\\" text-anchor=\\\"middle\\\" letter-spacing=\\\"0.3\\\">EACS</text>\"};\nconst APPS = {\"stproot43284\": {\"id\": \"stproot43284\", \"name\": \"stpRoot43284\", \"desc\": \"Temp Root & FRP Removal\", \"version\": \"v1.0.1\", \"size\": \"451 KB\", \"icon\": \"stp-root\", \"url\": \"https://github.com/sanjoy944/frp/raw/refs/heads/main/stpRoot43284_1.0.1.apk\"}, \"stproot43284n\": {\"id\": \"stproot43284n\", \"name\": \"stpRoot43284n\", \"desc\": \"Temp Root & FRP Removal\", \"version\": \"v1.0.1\", \"size\": \"901 KB\", \"icon\": \"stp-root\", \"url\": \"https://github.com/sanjoy944/frp/raw/refs/heads/main/stpRoot43284n_1.0.1.apk\"}, \"stproot43499\": {\"id\": \"stproot43499\", \"name\": \"stpRoot43499\", \"desc\": \"Temp Root & FRP Removal\", \"version\": \"v1.0.1\", \"size\": \"4.1 MB\", \"icon\": \"stp-root\", \"url\": \"https://github.com/sanjoy944/frp/raw/refs/heads/main/stpRoot43499_1.0.1.apk\"}, \"stpfrp\": {\"id\": \"stpfrp\", \"name\": \"stpFRP\", \"desc\": \"Temp Root & FRP Removal\", \"version\": \"v1.0.1\", \"size\": \"122 KB\", \"icon\": \"stp-frp\", \"url\": \"https://github.com/sanjoy944/frp/raw/refs/heads/main/stpFRP_1.0.1.apk\"}, \"root-my-android\": {\"id\": \"root-my-android\", \"name\": \"Root My Android\", \"desc\": \"Temp Root & FRP Removal\", \"version\": \"v1.0.0\", \"size\": \"6.4 MB\", \"icon\": \"root-my-android\", \"url\": \"https://github.com/sanjoy944/frp/raw/refs/heads/main/RootMyAndroid_v1.0.0.apk\"}, \"adbenabler-new\": {\"id\": \"adbenabler-new\", \"name\": \"AdbEnablerNew\", \"desc\": \"Temp Root & FRP Removal\", \"version\": \"\", \"size\": \"64.2 MB\", \"icon\": \"adb-enabler\", \"url\": \"https://www.mediafire.com/file/5kdpkzddi05jxv8/AdbEnablerNew.apk/file\"}, \"kernelsu-samsung\": {\"id\": \"kernelsu-samsung\", \"name\": \"KernelSU_samsung\", \"desc\": \"Temp Root & FRP Removal\", \"version\": \"v2.2\", \"size\": \"7.3 MB\", \"icon\": \"kernelsu-samsung\", \"url\": \"https://github.com/sanjoy944/frp/raw/refs/heads/main/KernelSU_samsung-v2.2.apk\"}, \"kernelsu-next\": {\"id\": \"kernelsu-next\", \"name\": \"KernelSU-Next\", \"desc\": \"Temp Root & FRP Removal\", \"version\": \"v3.4.2\", \"size\": \"15.9 MB\", \"icon\": \"kernelsu-next\", \"url\": \"https://github.com/sanjoy944/frp/raw/refs/heads/main/KernelSU_Next_v3.4.2.apk\"}, \"kernelsu\": {\"id\": \"kernelsu\", \"name\": \"KernelSU\", \"desc\": \"Temp Root & FRP Removal\", \"version\": \"v3.3.1\", \"size\": \"13.0 MB\", \"icon\": \"kernelsu\", \"url\": \"https://github.com/sanjoy944/frp/raw/refs/heads/main/KernelSU_v3.3.1.apk\"}, \"stpeacs\": {\"id\": \"stpeacs\", \"name\": \"stpEACS\", \"desc\": \"Apple Nearby Recovery EACS\", \"version\": \"v1.0.3\", \"size\": \"123 KB\", \"icon\": \"stp-eacs\", \"url\": \"https://github.com/sanjoy944/frp/raw/refs/heads/main/stpEACS_1.0.3.apk\"}};\nconst SECTIONS = [{\"id\": \"temp-root-frp-removal\", \"title\": \"Temp Root & FRP Removal\", \"apps\": [\"stproot43284\", \"stproot43284n\", \"stproot43499\", \"stpfrp\", \"root-my-android\", \"adbenabler-new\", \"kernelsu-samsung\", \"kernelsu-next\", \"kernelsu\"]}, {\"id\": \"apple-nearby-recovery-eacs\", \"title\": \"Apple Nearby Recovery EACS\", \"apps\": [\"stpeacs\"]}];\n\nconst svg = (icon) => '<svg viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\">' + ICONS[icon] + '</svg>';\n\nfunction render(){\n  const root = document.getElementById('sections');\n  SECTIONS.forEach((sec, si) => {\n    const section = document.createElement('section');\n    section.className = 'section';\n    section.setAttribute('aria-label', sec.title);\n    section.style.animationDelay = (si * 90) + 'ms';\n\n    const head = document.createElement('div');\n    head.className = 'section-head';\n    const h2 = document.createElement('h2'); h2.textContent = sec.title;\n    const span = document.createElement('span'); span.className = 'count';\n    span.textContent = sec.apps.length + (sec.apps.length === 1 ? ' app' : ' apps');\n    head.appendChild(h2); head.appendChild(span);\n\n    const card = document.createElement('div'); card.className = 'card';\n    const grid = document.createElement('div');\n    grid.className = 'grid' + (sec.apps.length > 1 ? ' two' : '');\n\n    sec.apps.forEach((id, index) => {\n      const app = APPS[id];\n      const count = sec.apps.length;\n      const isLast = index === count - 1;\n      const isLastRowDesktop = count > 1 && index >= count - 2;\n\n      const row = document.createElement('div');\n      row.className = 'row';\n      row.setAttribute('role', 'button');\n      row.setAttribute('tabindex', '0');\n\n      if (index > 0) row.insertAdjacentHTML('beforeend', '<div class=\"hairline hairline-top\" aria-hidden=\"true\"></div>');\n      if (!isLast && isLastRowDesktop) row.insertAdjacentHTML('beforeend', '<div class=\"hairline hairline-bottom\" aria-hidden=\"true\"></div>');\n\n      row.insertAdjacentHTML('beforeend', '<div class=\"icon\">' + svg(app.icon) + '</div>');\n\n      const info = document.createElement('div'); info.className = 'info';\n      const name = document.createElement('h3'); name.className = 'app-name'; name.textContent = app.name;\n      const desc = document.createElement('p'); desc.className = 'app-desc'; desc.textContent = app.desc;\n      const meta = document.createElement('p'); meta.className = 'app-meta';\n      meta.textContent = [app.version, app.size].filter(Boolean).join(' · ');\n      info.appendChild(name); info.appendChild(desc); info.appendChild(meta);\n      row.appendChild(info);\n\n      const btn = document.createElement('button');\n      btn.type = 'button'; btn.className = 'get'; btn.textContent = 'Get';\n      btn.setAttribute('aria-label', 'Get ' + app.name + ' ' + app.version);\n      btn.addEventListener('click', (e) => { e.stopPropagation(); get(app); });\n      row.appendChild(btn);\n\n      row.addEventListener('click', () => get(app));\n      row.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); get(app); } });\n\n      grid.appendChild(row);\n    });\n\n    card.appendChild(grid);\n    section.appendChild(head); section.appendChild(card);\n    root.appendChild(section);\n  });\n  document.getElementById('tools-count').textContent = Object.keys(APPS).length + ' tools available';\n}\n\nfunction toast(title, description){\n  const box = document.getElementById('toasts');\n  const el = document.createElement('div');\n  el.className = 'toast';\n  const b = document.createElement('b'); b.textContent = title;\n  const s = document.createElement('span'); s.textContent = description;\n  el.appendChild(b); el.appendChild(s);\n  box.appendChild(el);\n  while (box.children.length > 3) box.removeChild(box.firstChild);\n  setTimeout(() => { el.classList.add('out'); setTimeout(() => el.remove(), 260); }, 2600);\n}\n\nfunction get(app){\n  if (!app.url){ toast(app.name, app.size + ' — download link coming soon.'); return; }\n  const direct = app.url.startsWith('/') || app.url.endsWith('.apk');\n  if (direct){\n    // Binary APK (local or cross-origin octet-stream) → real download.\n    try{\n      const a = document.createElement('a');\n      a.href = app.url;\n      a.download = app.url.split('/').pop() || (app.id + '.apk');\n      document.body.appendChild(a); a.click(); a.remove();\n      toast(('Downloading ' + app.name + ' ' + app.version).trimEnd(), app.size + ' — check your downloads.');\n    }catch(err){\n      toast(app.name, 'Download failed — please try again.');\n    }\n  } else {\n    // Landing page (e.g. MediaFire) → open in a new tab.\n    window.open(app.url, '_blank', 'noopener,noreferrer');\n    toast(('Opening ' + app.name + ' ' + app.version).trimEnd(), app.size + ' — download page opened in a new tab.');\n  }\n}\n\nrender();\n\n</script>\n</body>\n</html>",
+      "lastModified": 1796130647655,
+      "name": "Temp Root APK",
+      "publishUrl": "temp-root-apk",
+      "published": true,
+      "sourceType": "html",
+      "url": ""
     }
   },
   "_meta": {
     "label": "",
-    "createdAt": "2026-12-01T03:57:29.344Z",
+    "createdAt": "2026-12-01T13:10:53.503Z",
     "version": "2.0",
     "sections": 4
   }
