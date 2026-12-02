@@ -3234,7 +3234,7 @@
       ],
       "createdAt": 1792289746407,
       "description": "Oxygen Forensics V18.3.0.270 Update With Keygen",
-      "downloads": 124,
+      "downloads": 126,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1792289746407,
@@ -7939,7 +7939,7 @@
       ],
       "createdAt": 1792670893759,
       "description": "VoLTE VoIP Wi-Fi Tool Free Download Features VoLTE + VoIP Wi-Fi Tool\nTurn VoLTE + VoIP Wi-Fi on or off with one click\nScan for ADB devices to connect your phone\nInstall Pixel IMS and Shizuku directly from the tool\nCheck IMS status on your connected device\nApply settings based on your phone brand (Samsung, Xiaomi, Oppo, Google)\nView activity logs showing what the tool is doing\nHow to Install\nDownload the file from the link provided below.\nExtract the downloaded files using 7-Zip or WinRAR.\nOpen the extracted folder and find the file named \"volte.exe\".\nRun the \"volte.exe\" file to launch the software.\nNo activation or sign-in is needed. The main interface opens instantly.\nConnect your Android device in ADB mode.\nThe tool is now ready to use.",
-      "downloads": 6,
+      "downloads": 7,
       "folderId": "f_mp6sjxdd_c186cvizt",
       "isLink": false,
       "lastModified": 1792670893759,
@@ -8934,7 +8934,7 @@
       ],
       "createdAt": 1792757790044,
       "description": "",
-      "downloads": 0,
+      "downloads": 1,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1792757790044,
@@ -10027,7 +10027,7 @@
       ],
       "createdAt": 1792837764014,
       "description": "Muslim Odin v2.0 By Ali Hassani",
-      "downloads": 7,
+      "downloads": 8,
       "folderId": "f_mp6slktt_m1jmxog5l",
       "isLink": false,
       "lastModified": 1792837764014,
@@ -11928,7 +11928,7 @@
       ],
       "createdAt": 1793786385174,
       "description": "UnlockTool V2026.10.15.0 Free Lifetime\nJ-Tools v2.2  (build 2026-11-07)\nHOW TO USE\n1. Extract ALL files to one folder (do not run from inside the ZIP).\n2. Right-click j-tools.exe -> Run as administrator.\n3. Wait until the status shows:  mirror: ok hosts <port>  and  net: ok.\n4. Click START to launch UnlockTool. Click STOP to close it.\n\nNOTES\n- Windows SmartScreen may warn: choose \"More info\" -> \"Run anyway\"\n  (the file is not Authenticode-signed; the launcher verifies its own signature).\n- If antivirus blocks writes to the hosts file, the launcher falls back to\n  NRPT automatically (mode auto) and remembers that choice on this PC.\n- Log file: %LOCALAPPDATA%\\JTools\\logs\\launcher.log\n- Mirror mode can be forced in j-tools.ini: mirror=auto | hosts | nrpt\n\nVERSION\n- Product / File version: 2.2.0.0\n- sha256 j-tools.exe     : 2079a987f3d18c6dbcc5efae6c0e085d664b19b743110a38f7fabecc2b73151d\n\nJ-Tools v1.2 Loader with UnlockTool 2026.11.03.0 Free Download.Software Details\nSoftware Name\tUnlockTool (via J-Tools v1.2 Loader)\nVersion\tUnlockTool-2026.11.03.0\nLoader\tJ-Tools v1.2\nLicense\tTemporary free method (license recommended for long-term use)\nSupported OS\tWindows (tested on my own PC)",
-      "downloads": 1045,
+      "downloads": 1047,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795061538494,
@@ -12045,7 +12045,7 @@
       ],
       "createdAt": 1793849093001,
       "description": "TSM Pro Edition [2026.11.22] Free.rar\nTSM-PRO EDITION v2026/11/22 FREE..\nInstructions:\n\n\n• Download the TSM-PRO EDITION tool v2026.11.22\n• Disable antivirus\n• Unzip the tool\n• I installed the TSM-PRO EDITION v2026.11.22.exe file\n• Copy the tsmloade.exe file and paste it to the path where the TSM-PRO EDITION v2026.11.22 tool was installed\n• Run the tsmloade.exe file as administrator\n• Run the Tsm pro edition 2026.11.22 shortcut on the desktop as administrator\n• Enter any username and password.\n• Enjoy the TSM-PRO EDITION v2026.11.22 tool\nTSM Pro 2026 Blackman V2 Loader Free Download . Risk own for viras.",
-      "downloads": 1033,
+      "downloads": 1046,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795400097735,
@@ -13943,7 +13943,7 @@
       ],
       "createdAt": 1795519298383,
       "description": "TMT ADB Temp Root Tool Free Download",
-      "downloads": 63,
+      "downloads": 65,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1795519298383,
@@ -14249,7 +14249,7 @@
       ],
       "createdAt": 1796034309375,
       "description": "DirtyFrag v1.18 Temp Root Samsung Official Tool\nDirtyFrag v1.18 Review: How I Got Temporary Root on Samsung Without Unlocking \nAPK APPS\nHow I Installed and Tested DirtyFrag\nSetting up DirtyFrag was pretty quick, and I liked that it does not ask for Shizuku to work. However, there is one important thing I noticed right away during setup.\n\nSince version 1.10, DirtyFrag no longer carries its own ksud file inside the app. Instead, it grabs the libksud.so file straight from the root manager app you install. If your manager app does not include that file, root will not work.\n\nHere is the exact process I followed to get it running:\n\nFirst, I downloaded the DirtyFrag APK from the official releases page and installed it normally.\nNext, I installed a supported SU manager app. On Samsung phones, you must use diabl0w’s KernelSU. If you are testing on another Android brand, you can use regular KernelSU, KernelSU-Next, KowSU, or BakaSU (which used to be called ReSukiSU).\nI opened DirtyFrag, picked my installed manager inside the SU Manager card, and tapped Run exploit.\nAt first, the progress bar sat at 0 percent and looked stuck. I did not tap it again because the app needs up to 70 seconds to finish working in the background. After waiting patiently, it completed the run.\nFeatures I Tested Inside the App\nOnce the app was up and running, I spent some time clicking through the menus. The design feels very familiar if you use Samsung phones because it follows a clean One UI style. Here are the tools that actually helped me during testing.",
-      "downloads": 4,
+      "downloads": 6,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1796034429875,
@@ -14289,7 +14289,7 @@
       ],
       "createdAt": 1796034897606,
       "description": "DirtyFrag-vr v1.16-vr.2.APK Temp Root VIVO MTK. \nHow I Installed DirtyFrag-vr and Ran My First Test\nGetting this tool ready did not take long, and I was glad to see it does not require Shizuku. There is just one rule you should know before starting.\n\nDirtyFrag no longer keeps ksud inside its own APK file. Instead, it pulls the libksud.so file directly from the SU manager app you install, so you must pick a manager that includes it.\n\nFirst, I downloaded the DirtyFrag-vr APK from the official releases page and installed it normally on the phone.\nNext, I installed a compatible SU manager. You can choose KernelSU, KernelSU-Next, KowSU, or BakaSU (which used to be called ReSukiSU). If you are using a Samsung phone, you must install diabl0w’s KernelSU.\nI opened DirtyFrag-vr, selected my manager inside the SU Manager card, and tapped Run exploit.\nThe progress bar stayed at 0 percent for a bit, which made it look frozen at first. I waited without tapping again because the run window takes up to 70 seconds while the background daemon finishes.\nWhat I Found While Testing the New Vivo and MTK Tools\nAfter getting inside the app and checking every setting, it became clear why this fork exists. It keeps everything from DirtyFrag v1.16 and adds a dedicated set of tools built for tricky devices.\n\nTurning Off Vivo’s vr.ko Anti-Root Module\nVivo phones include a vendor module named vr.ko that watches process exits and shuts down KernelSU managers. Inside DirtyFrag-vr, I tested the Vr disarm (W1c) option, which clears the probe that vr.ko registers on the sys_exit tracepoint.\n\nBecause the memory offset changes depending on your kernel, the app uses BTF auto-resolve. It reads /sys/kernel/btf/vmlinux in small chunks during the run and figures out the offset by itself, so you do not have to know your KMI.\n\nIf something does not match, the app refuses to gamble with your phone. It stops safely and shows W1c FAILED – tracepoint/offset mismatch, vr intact so you never end up stuck in a broken state.",
-      "downloads": 23,
+      "downloads": 25,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1796034897606,
@@ -14329,7 +14329,7 @@
       ],
       "createdAt": 1796043726243,
       "description": "XRY Mobile Forensics Tool (CR@KED) Setup + CrAAK Download NOW.\nComplete XRY Mobile Forensics Tool (with Installation Guide)\nXRY is a specialized digital forensics software solution used for extracting, decoding, and analyzing data from mobile devices, smartphones, and GPS systems.\nBelow are the download links for the complete software package, which includes a video tutorial demonstrating the installation process, as well as a separate link for the activation files:",
-      "downloads": 45,
+      "downloads": 48,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1796118893386,
@@ -14422,7 +14422,7 @@
       ],
       "createdAt": 1796130536027,
       "description": "GsmToolbuy .com ADB Killer FRP Tool Download – ADB, APK Install & Uninstall Features\nDevice Options and Quick Actions\nThe Device section contains several options for working with a connected Android phone. There is also a Refresh button to check the device connection status.\n\nHere are the available options I found:\n\nScreen Mirror (scrcpy): An option for mirroring the phone screen.\nPhone Screen Black (clickable): An option to turn the phone screen black while keeping it clickable.\nRun Shell: Enables the shell function from the Device tab.\nThe Quick Actions section includes different buttons for common operations:\n\nTest\nReboot\nRecovery\nBootloader\nVIVO FRP\nONEPLUS/OPPO/REALME FRP\nThere are also Close Mirror and Open Folder buttons available in this section.\n\nRun ADB Shell Commands\nThe Shell tab contains a text field where I can enter a command and click the Run button. This section is useful for running shell commands through the tool instead of opening a separate command window.\n\nThere is also a small instruction telling users to enable the Run Shell option from the Device tab before using this section.\n\nInstall APK Files\nThe Install section can detect APK files placed next to the application. It displays the available APK files in a list along with their file paths.",
-      "downloads": 10,
+      "downloads": 12,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1796130536027,
@@ -14496,48 +14496,136 @@
       "unrarPassword": ""
     },
     "f_mx5k3dgs_8mo7zl6pa": {
-      "name": "DFRoot ADB Tool v1.5.5 Free",
-      "folderId": "f_mppi1zug_2vn0yyef1",
-      "size": "17.2 MB",
       "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_6_BWjwwbDHGQ-M39w0XEY2RsU7ERh32_0xQRLl95DrY3s7MEkwnrUY9_oa2tXXzFHvAOd_ZgOeKhXnnpqjh6aXB1Ww9J3qKcod0OHbsGB7_byzuLdyRF1Z_DUUrV1cS_G4Ah5nINmwD1U9-QzoxdPU2-7R1sdVpl6P3CJ6klUEtnHRTOj2zrZB7AnzzJ/w640-h358/DFRoot%20ADB%20Tool%20v1.5.5%20Free.jpg",
       "covers": [
         "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_6_BWjwwbDHGQ-M39w0XEY2RsU7ERh32_0xQRLl95DrY3s7MEkwnrUY9_oa2tXXzFHvAOd_ZgOeKhXnnpqjh6aXB1Ww9J3qKcod0OHbsGB7_byzuLdyRF1Z_DUUrV1cS_G4Ah5nINmwD1U9-QzoxdPU2-7R1sdVpl6P3CJ6klUEtnHRTOj2zrZB7AnzzJ/w640-h358/DFRoot%20ADB%20Tool%20v1.5.5%20Free.jpg"
       ],
-      "password": "",
-      "unrarPassword": "",
-      "loginUsername": "",
-      "loginPassword": "",
-      "publishUrl": "dfroot-adb-tool-v155-free",
+      "createdAt": 1796181507820,
       "description": "DFRoot ADB Tool v1.5.5 Latest Version Download . \nDFRoot ADB Tool v1.5.5 Features\nADB Protocol: The software uses the ADB protocol to communicate with connected Android devices.\nMulti-Chipset Support: It includes options for MediaTek, Qualcomm and Unisoc / Spreadtrum platforms.\nMediaTek / Qualcomm FRP: Provides an FRP operation option for supported MediaTek and Qualcomm devices.\nUnisoc / Spreadtrum FRP: Includes a separate FRP option for Unisoc and Spreadtrum platforms.\nErase FRP: Includes an option to erase the FRP partition using the /by-name/frp path.\nErase Persist: Allows users to select the Persist partition erasing operation using /by-name/persist.\nErase Backup / Vivo ID: Includes a dedicated option related to backup and Vivo ID operations.\nGalaxy Mode: Provides an Erase Persistent option under Galaxy Mode.\nAuto Reboot: Includes an Auto Reboot checkbox that can be selected before starting an operation.\nVivo VIP Mode: A separate Vivo VIP Mode option is available in the main interface.\nCheck Device: Users can check the connected Android device before starting the selected operation.\nStart DFRoot: The main button is used to start the selected DFRoot operation.\nScrcpy Screen Mirroring: Includes a Show Screen option with a built-in area for displaying the connected phone screen.\nDevice Manager: Provides direct access to Windows Device Manager.\nADB Tools: The Options menu includes commands to kill the ADB server, open Command Prompt and reboot the connected device.\nOther Utilities: Includes Notepad, Open Playstore, Open Setting, Open Scrcpy, Uninstall Root App and Close Tools options.",
-      "downloads": 0,
-      "link": "https://mega.nz/file/bxA3USKT#HerUfdt8TJJGGYYMISN6ld3BfPQLMzgxOzJ58LWXaUQ",
+      "downloads": 16,
+      "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
-      "published": true,
+      "lastModified": 1796181507820,
+      "link": "https://mega.nz/file/bxA3USKT#HerUfdt8TJJGGYYMISN6ld3BfPQLMzgxOzJ58LWXaUQ",
       "links": [
         {
           "label": "DFRoot ADB Tool v1.5.5 Free",
           "urls": [
             {
-              "url": "https://mega.nz/file/bxA3USKT#HerUfdt8TJJGGYYMISN6ld3BfPQLMzgxOzJ58LWXaUQ",
+              "password": "",
+              "url": "https://mega.nz/file/bxA3USKT#HerUfdt8TJJGGYYMISN6ld3BfPQLMzgxOzJ58LWXaUQ"
+            },
+            {
+              "password": "",
+              "url": "https://u.pcloud.link/publink/show?code=XZQVXsJZdVTtcVHFhB4r6GKOeUCLnywte3GX"
+            },
+            {
+              "password": "",
+              "url": "https://www.mediafire.com/file/vp0fasc65vfebpq/DFRootAdb+Tool_V1.5.5.zip/file"
+            },
+            {
+              "password": "",
+              "url": "https://1024terabox.com/s/1GKUdL8j35RHkFlDJe1aBFA"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "DFRoot ADB Tool v1.5.5 Free",
+      "password": "",
+      "publishUrl": "dfroot-adb-tool-v155-free",
+      "published": true,
+      "size": "17.2 MB",
+      "unrarPassword": ""
+    },
+    "f_mx5pbe1f_eydb3g8ym": {
+      "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT12spvRvCupDTtQGdpV2yCpymv33gkqC3r7eiSc9611xdhBIxTIvg3oDXn6SSoUNjtIRrpKYaPqMLR8Gvq8VZbP9xay6eAslLys3mHa68HcneStGkj5V9iy7w7FV3b5mHFvPihp-pXnZrjGG87dqF4LaKpm0AMqabyjmguBYtNrjkXkWlrmDglzjJX5LI/w640-h358/GSM%20ORO%20KG%20Tool%20v6.3.2026%20FREE.jpg",
+      "covers": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT12spvRvCupDTtQGdpV2yCpymv33gkqC3r7eiSc9611xdhBIxTIvg3oDXn6SSoUNjtIRrpKYaPqMLR8Gvq8VZbP9xay6eAslLys3mHa68HcneStGkj5V9iy7w7FV3b5mHFvPihp-pXnZrjGG87dqF4LaKpm0AMqabyjmguBYtNrjkXkWlrmDglzjJX5LI/w640-h358/GSM%20ORO%20KG%20Tool%20v6.3.2026%20FREE.jpg"
+      ],
+      "createdAt": 1796190279891,
+      "description": "GSM ORO KG Tool v6.3.2026 FREE GSM ORO KG Tool v6.3.2026 – Latest Version Download .\n\nHow to Install GSM ORO KG Tool v6.3.2026\nThe installation process is simple. Follow these steps to open the program on your Windows PC.\n\nFirst, download the GSM ORO KG Tool files from the download link provided below.\nExtract the downloaded files using WinRAR or 7-Zip.\nOpen the extracted folder named “GSM ORO KG TOOL”.\nFind the file named “GSM ORO KG TOOL.exe”.\nRight-click the EXE file and select “Run as administrator”.\nWait for the login window to open.\nEnter the following login details:Username: GSMYOGESHPassword: GSMYOGESH\nClick the Login button.\nOnce logged in, the program will open, and you can start using the available options.\nGSM ORO KG Tool v6.3.2026 – Full Features\nThe program has separate tabs for different mobile platforms. Here is the complete list of available options.\n\n1. Samsung\nDownload Mode\n\nDetect Device\nRead Info\nAdvanced Info\nFRP Erase (New)\nFRP Erase (Old-1)\nFRP Erase (Old-2)\nFactory Reset\nFix Softbrick\nMTP\n\nRead Info\nEnable ADB\nSamsung FRP Remove Android 16 [2025]\nSam KGBypass 2025\nFactory Reset\nEnter Download Mode\nSamsung MTP Format\nExynos – Odin Mode FRP Remove\n\nEnable ADB\nAuto-Bypass\nRemove FRP\nMDM\n\nSamsung KG Locked to Active 2025\nRemove MDM New Sec 2025 Android 14-16\nRemove MDM By App 2025\nKG Bypass All OS 2026\nRemove MDM Android\nKG Active to Official All\nKG Locked to Active\nKG2025 DNS Method 1\nSamsung KG Active OS\nKG Broken Bypass 1\nKG Broken Bypass 2\nSamsung KG Bypass OS 14\nKG Bypass OS 12-13-14\nKG Broken Bypass 3\nMDM Relock Fix\nKnox Bypass Old\nMTK – Download Mode Engine\n\nReset FRP MTK (Download Mode)\nRead Info (Download Mode)\nReboot Normal\nKG – App Key Generator\n\nGenerate KG App Key (2 Credits)\nCopy Key\n2. Spreadtrum\nMDM / ADB\n\nSync Device\nNew Security 2025\nNew Security 2024 Method 1\nTecno New Security Method 2\nRemove Plugin / Scorpio Method\nAll Blackscreen Remove MDM Remotely\nAll Blackscreen Remove MDM Method 1\nBlack MDM Remove Method 2\nTecno MDM Relock Fix\nDelete | Uninstall | Security Plugin\nFix Google Play Install\nAndroid 15 Auto Restart Fix\nFix SMS Navigation\nDisable Factory Reset\nFix DNS (NiceUnlocker)\nRestore DNS (Default / Off)\nSPD Service",
+      "downloads": 0,
+      "folderId": "f_mpcgjkt0_nqa98ro9k",
+      "isLink": false,
+      "lastModified": 1796190279892,
+      "link": "https://www.mediafire.com/file/mfx6f1dhrbdgyil/GSM+ORO+KG+TOOL_by_gsmsanjoy.rar/file",
+      "links": [
+        {
+          "label": "GSM ORO KG Tool v6.3.2026 FREE",
+          "urls": [
+            {
+              "password": "",
+              "url": "https://www.mediafire.com/file/mfx6f1dhrbdgyil/GSM+ORO+KG+TOOL_by_gsmsanjoy.rar/file"
+            },
+            {
+              "password": "",
+              "url": "https://u.pcloud.link/publink/show?code=XZAYXsJZik3dJEiHb1BVKHAV5i2R0HWa3Wky"
+            },
+            {
+              "password": "",
+              "url": "https://1024terabox.com/s/1rKV96mFyYZj8iQ8w6vc5NA"
+            },
+            {
+              "password": "",
+              "url": "https://mega.nz/file/O5gxFDpZ#zvuQh5gq3lwp1smawCs3-SpU8_Zn5Q2wqGoMFZlB_S8"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "GSM ORO KG Tool v6.3.2026 FREE",
+      "password": "",
+      "publishUrl": "gsm-oro-kg-tool-v632026-free",
+      "published": true,
+      "size": "226.9 MB",
+      "unrarPassword": ""
+    },
+    "f_mx5pqe9t_rzvl47koj": {
+      "name": "FlashRoot+Loader Tool",
+      "folderId": "f_mpajwfy2_5pvx4efm9",
+      "size": "76.9 MB",
+      "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg0jpRFTQ98YF7s1SXfJ5pbe333w0cG1KjBIeZHz4AZOijA0NciFwY3qqHv96NbiuY_7NyC7vS0DrWY08Zga-bcrgbNm5nF_D7FqzVpy2juiFOt_QJRibbfTtdadY3TRJQ31KjXzg_7SHtzM2elVOQP2Z5ulCtYwnHYDgdF4gwltFQJx0WGeZsrab_FzE5/w640-h358/FlashRoot+Loader%20Tool%20FREEs.jpg",
+      "covers": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg0jpRFTQ98YF7s1SXfJ5pbe333w0cG1KjBIeZHz4AZOijA0NciFwY3qqHv96NbiuY_7NyC7vS0DrWY08Zga-bcrgbNm5nF_D7FqzVpy2juiFOt_QJRibbfTtdadY3TRJQ31KjXzg_7SHtzM2elVOQP2Z5ulCtYwnHYDgdF4gwltFQJx0WGeZsrab_FzE5/w640-h358/FlashRoot+Loader%20Tool%20FREEs.jpg"
+      ],
+      "password": "",
+      "unrarPassword": "",
+      "loginUsername": "",
+      "loginPassword": "",
+      "publishUrl": "flashrootloader-tool",
+      "description": "FlashRoot+Loader Tool Free. FlashRoot Tool for Windows Free Download Tested and Working 100%  FRP Partition Backup, Wipe, and Restore\nUnder the Partition / FRP section, the workflow is split into clear steps so you do not overwrite anything blindly.\n\nBackup: Locates the device’s frp block, reads it using root access, and saves a .img or .bin file to the PC inside the bin/FRP_Data folder.\nWipe: Lets you pick your saved FRP backup image, automatically creates a .bak safety copy of the original, and zeroes out the selected image file on your PC.\nRestore: Pushes the image back to the phone and writes it to the frp partition.\nTemp Clean: Uninstalls the temporary root app from the phone and deletes leftover temp image files from /data/local/tmp/.\nFor safety, the tool blocks any backup, wipe, or restore operation if the partition file is larger than 16 MB.\n\nBuilt-In Screen Mirroring and Power\nI also tested the Screen Mirror (Scrcpy) button. Instead of opening a separate floating window, it docks the phone’s live screen right inside a side panel on the right of the tool.\n\nYou can click Hide Mirror Box whenever you want more space for the logs. At the bottom of the sidebar, there is a Reboot System button to restart the connected phone and a Clear Log button to wipe the console screen.\n\nHow to Install and Use FlashRoot Tool\nStep 1 — Run the Tool as Administrator\nOpen the folder containing Loader.exe\nRight-click the file\nSelect “Run as administrator”\nClick Yes when Windows asks for permission\nA small dark panel titled FLASHROOT will open.\n\n⚠️ If you just double-click, the tool will ask for Admin automatically — but right-clicking is the cleaner way.\n\nStep 2 — Copy Your Hardware ID\nOn the activation screen:\n\nClick the COPY HARDWARE ID button\nYour unique ID (like A1B2C3D4E5F60718) is now copied to your clipboard\n🔒 This ID is unique to your PC. You’ll need it in the next step.\n\nStep 3 — Get Your Activation Key\nClick GET ACTIVATION KEY\nYour browser will open the activation page\nPaste your Hardware ID where asked\nComplete the steps on the page\nCopy the license token you receive\nStep 4 — Register Your License\nPaste the token into the “Paste license token” box\nClick REGISTER LICENSE\n✅ Success → the panel shows ACTIVE · N DAYS\n❌ Failed → the box says “Invalid license token” or “Token expired” — re-copy the full token and try again\n\nStep 5 — Done! It Runs Automatically\nOnce activated, everything happens on its own:\n\n✅ Status shows ACTIVE\n✅ Progress bar fills as it sets up\n✅ The target app launches by itself\n✅ Login happens automatically — nothing to type\n⚠️ Important: Keep the FLASHROOT window open while using the tool. Closing it will stop the target application.",
+      "downloads": 0,
+      "link": "https://u.pcloud.link/publink/show?code=XZImXsJZgokFoSes7hLK9bO4xPm4v03SxtWX",
+      "isLink": false,
+      "published": true,
+      "links": [
+        {
+          "label": "FlashRoot+Loader",
+          "urls": [
+            {
+              "url": "https://u.pcloud.link/publink/show?code=XZImXsJZgokFoSes7hLK9bO4xPm4v03SxtWX",
               "password": ""
             },
             {
-              "url": "https://u.pcloud.link/publink/show?code=XZQVXsJZdVTtcVHFhB4r6GKOeUCLnywte3GX",
+              "url": "https://www.mediafire.com/file/7iah4r887zah03d/FlashRootTool+GSMSANJOY.COM.rar/file",
               "password": ""
             },
             {
-              "url": "https://www.mediafire.com/file/vp0fasc65vfebpq/DFRootAdb+Tool_V1.5.5.zip/file",
+              "url": "https://1024terabox.com/s/1L0XD4h3aotWjoZBkG-j5Ig",
               "password": ""
             },
             {
-              "url": "https://1024terabox.com/s/1GKUdL8j35RHkFlDJe1aBFA",
+              "url": "https://mega.nz/file/G8oQABCY#e5x7vNMfPeJwDwnYoX7zey1Wdz2N_h3U2-RRIbpJOBs",
               "password": ""
             }
           ]
         }
       ],
-      "createdAt": 1796181507820,
-      "lastModified": 1796181507820
+      "createdAt": 1796190980033,
+      "lastModified": 1796190980033
     }
   },
   "images": {
@@ -14611,7 +14699,7 @@
   },
   "_meta": {
     "label": "",
-    "createdAt": "2026-12-02T03:18:42.482Z",
+    "createdAt": "2026-12-02T05:57:09.266Z",
     "version": "2.0",
     "sections": 4
   }
