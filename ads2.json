@@ -15007,6 +15007,50 @@
       "published": true,
       "size": "18.8MB",
       "unrarPassword": ""
+    },
+    "f_mxd88qj1_x3f85mzcr": {
+      "name": "USB Detector By GSMSANJOY",
+      "folderId": "f_mp6sdi6s_ikugxspq5",
+      "size": "160 KB",
+      "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyy8sePtgH6GFKlcql6f8FqPp1veOO1Ut6tZ_8mPen3e19h6X6T4KLL-FlgRNI6BgC2-czjcz8UGQZG6ZJhVxWp5OoTqBhBRtBvScv4nbM19IDvMYt3BGNYfAbp3YMCgVMt10yF5IR57-s-NRiVtwmfxwbhq6ul6gX1r0Y3_OgJk0sdJBs_n2wqHilWp5A/w640-h358/USB%20Detector%20Tools%20By%20GSMSANJOY.jpg",
+      "covers": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyy8sePtgH6GFKlcql6f8FqPp1veOO1Ut6tZ_8mPen3e19h6X6T4KLL-FlgRNI6BgC2-czjcz8UGQZG6ZJhVxWp5OoTqBhBRtBvScv4nbM19IDvMYt3BGNYfAbp3YMCgVMt10yF5IR57-s-NRiVtwmfxwbhq6ul6gX1r0Y3_OgJk0sdJBs_n2wqHilWp5A/w640-h358/USB%20Detector%20Tools%20By%20GSMSANJOY.jpg"
+      ],
+      "password": "",
+      "unrarPassword": "",
+      "loginUsername": "",
+      "loginPassword": "",
+      "publishUrl": "usb-detector-by-gsmsanjoy",
+      "description": "USB Detector By GSMSANJOY \n==============================================================\n  USB DETECTOR BY GSMSANJOY  -  v1.0.0\n  USB / COM Port / Phone / SD Card / Pen Drive Detector\n  Website: https://www.gsmsanjoy.com\n  Support: https://t.me/dayactivation\n==============================================================\n\nWHAT IT DOES\n------------\n- Detects USB devices INSTANTLY when plugged in or removed:\n    * COM ports          (shows the port number: COM2, COM4, COM5...)\n    * Phone devices      (Android / iPhone / MTP / ADB)\n    * Pen drives & SD cards (with drive letter and volume label)\n    * USB storage devices (card readers etc.)\n- Shows a mini popup at the bottom-right of the desktop (next to\n  the clock / system tray):\n    * GREEN popup  = device CONNECTED\n    * RED popup    = device DISCONNECTED\n- Popup automatically closes after 10 seconds (or click it).\n- Runs silently in the background (system tray) and starts\n  automatically with Windows.\n- Dashboard with live device list and full activity log.\n- The tray icon tooltip shows how many devices are connected.\n\nINSTALL (RECOMMENDED)\n---------------------\n1. Double-click  \"Install USB Detector.bat\"\n2. Done. The program starts immediately, starts with Windows,\n   and appears in \"Apps & Features\" (with an uninstaller).\n   Our website opens after install.\n\nPORTABLE RUN (NO INSTALL)\n-------------------------\n- Double-click  \"Start USB Detector (portable).bat\"\n  (it still enables start-with-windows; use the Dashboard\n   checkbox to turn that off).\n\nUNINSTALL\n---------\n- Double-click  \"Uninstall USB Detector.bat\"\n  or use Windows Settings - Apps - USB Detector BY GSMSANJOY.\n- The website opens after uninstall.\n\nACTIVATION / LICENSE (HWID SYSTEM)\n----------------------------------\n* 30-DAY FREE TRIAL starts automatically on first run.\n* After the trial you need a license key (valid 1 year per PC):\n\n  1. Open the software - Dashboard - press  [Copy HWID]\n  2. Open the License Generator page (website-pages/\n     license-generator.html - the owner/activation page),\n     paste the HWID and press  Generate.\n  3. A 1-year key is created:  USB1Y-YYYYMMDD-XXXXXXXXXXXXXXXX\n  4. Copy the key, open  Dashboard - [Activate License]  (or\n     [Renew License] when expired), paste and press Activate Now.\n\n* License status is shown at the top of the Dashboard:\n    GREEN  = licensed (with expiry date)\n    ORANGE = free trial (days left)\n    RED    = expired - renew to keep popups working\n* Buttons in the software open:\n    https://www.gsmsanjoy.com/?tool=USB-Detector-activation\n    https://t.me/dayactivation\n* When the license expires, device popups pause until you renew\n  (the log keeps working).\n\nFILES IN THIS PACKAGE\n---------------------\n  USB-Detector-BY-GSMSANJOY.exe          the program (32-bit, runs on\n                                         Windows 7 / 8 / 8.1 / 10 / 11,\n                                         both 32-bit and 64-bit)\n  Install USB Detector.bat               full installer\n  Start USB Detector (portable).bat      portable start\n  Uninstall USB Detector.bat             uninstaller\n  website-pages/license-generator.html   HWID -> key generator (owner)\n  website-pages/license-activation.html  customer activation guide\n  CHECKSUMS-SHA256.txt                   SHA-256 of every file\n  README.txt                             this file\n\nUPLOAD TO YOUR WEBSITE\n----------------------\nUpload  website-pages/license-generator.html  and\nwebsite-pages/license-activation.html  to your hosting (for example\nto  https://www.gsmsanjoy.com/usb-detector/ ). They are single\nself-contained files - no PHP or database needed. Keep the\ngenerator page private (only you should issue keys).\n\nSHA-256 CHECKSUMS (verify the files)\n------------------------------------\nWindows:\n  certutil -hashfile \"USB-Detector-BY-GSMSANJOY.exe\" SHA256\nCompare with CHECKSUMS-SHA256.txt.\n\nNOTES / TROUBLESHOOTING\n-----------------------\n- SmartScreen: if Windows shows \"Windows protected your PC\",\n  press  More info - Run anyway  (the exe is unsigned).\n- Antivirus false positives are possible for unsigned tools -\n  add the folder to the exclusion list if needed.\n- Device detection needs no driver; it reads the Windows device\n  database directly (WMI-free, dependency-free).\n- \"SD Card\" vs \"Pen Drive\" naming is best-effort: card readers\n  that report SD/MMC in their hardware name are shown as SD Card.\n- The app data (activity log) is stored at:\n    %APPDATA%\\GSMSANJOY\\USB Detector\\activity.log\n- License/trial state is stored in the registry at:\n    HKEY_CURRENT_USER\\Software\\GSMSANJOY\\USB Detector\n\n(C) GSMSANJOY - https://www.gsmsanjoy.com",
+      "downloads": 0,
+      "link": "https://github.com/sanjoy944/frp/raw/refs/heads/main/USB%20Detector%20By%20GSMSANJOY.zip",
+      "isLink": false,
+      "published": true,
+      "links": [
+        {
+          "label": "USB DETECTOR BY GSMSANJOY  -  v1.0.0",
+          "urls": [
+            {
+              "url": "https://github.com/sanjoy944/frp/raw/refs/heads/main/USB%20Detector%20By%20GSMSANJOY.zip",
+              "password": ""
+            },
+            {
+              "url": "https://u.pcloud.link/publink/show?code=XZmFhDJZMRpbP15W8gz3DsQqdakd4zbx5L0k",
+              "password": ""
+            },
+            {
+              "url": "https://www.mediafire.com/file/crmvdi80wtk2eak/USB+Detector+By+GSMSANJOY.zip/file",
+              "password": ""
+            },
+            {
+              "url": "https://1024terabox.com/s/18kz3JefpyNNFUHbKR6V2mQ",
+              "password": ""
+            }
+          ]
+        }
+      ],
+      "createdAt": 1796645332045,
+      "lastModified": 1796645332045
     }
   },
   "images": {
@@ -15091,7 +15135,7 @@
   },
   "_meta": {
     "label": "",
-    "createdAt": "2026-12-07T11:58:59.448Z",
+    "createdAt": "2026-12-07T12:09:37.604Z",
     "version": "2.0",
     "sections": 4
   }
