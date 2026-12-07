@@ -1847,7 +1847,7 @@
       ],
       "createdAt": 1790504007831,
       "description": "DarsUnlocker v5.8.2 Update\n\n🔘What's new in version 5.7:\n 🔘Requires an internet connection.\n 🔘Sure, no viruses were detected.\n 🔘You can activate your antivirus now.\n 🔘Works without disconnecting from Wi-Fi.\n 🔘The internet connection problem was solved after closing DarsUnlocker.\n 🔘It does not remove the \"host\", it is not necessary to completely uninstall.\n 🔘All expired accounts now have 30 days of validity again.\n 🔘What's new in version 5.7:\n 🔘Requires an Internet connection.\n 🔘Safe; no viruses detected.\n 🔘You can now re-enable your antivirus.\n 🔘Works without needing to disconnect from Wi-Fi.\n 🔘Fixed an issue with Internet connectivity occurring after closing DarsUnlocker.\n 🔘Does not remove the \"host\" file; a full uninstallation is not required.\n 🔘All expired accounts are now valid again for 30 days.",
-      "downloads": 932,
+      "downloads": 946,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1796353530006,
@@ -2937,7 +2937,7 @@
       ],
       "createdAt": 1791718921174,
       "description": "TSM PRO Edition 2026 Free BY GSMXTEAM\nHow I Installed It\nThe first thing I noticed is that the tool does not come as a single installer. The setup is split across a few files. Here is the exact order I followed on my machine.\n\nI extracted the RAR file named “TSM Pro Edition Setup 2026.10.01.rar”.\nI right-clicked “TSM Pro Edition Setup 2026.10.01.exe” and chose “Run as administrator”.\nWindows Defender popped up a “Windows protected your PC” warning. I clicked “More info” and then “Run anyway” to continue.\nI followed the installer prompts until it finished.\nNext, I extracted a separate file named “TSM.rar”.\nInside that, I found “TSM.exe”. I copied it.\nI opened the install folder (on my PC it was C:\\Program Files (x86)\\TSM PRO Edition) and pasted “TSM4.exe” there, overwriting the existing file.\nI ran the copied “TSM4.exe”.\nIn the small loader window, I clicked “Run As Old”. The main TSM PRO EDITION window opened right after.\nThe Defender warning is normal for this type of tool. I did not hit any errors during the install itself.\n\nhttps://www.facebook.com/groups/gsm.x.zone",
-      "downloads": 2370,
+      "downloads": 2373,
       "folderId": "f_mqem4hgx_hjv5ht0dl",
       "isLink": false,
       "lastModified": 1792059487275,
@@ -4213,7 +4213,7 @@
       ],
       "createdAt": 1792383730195,
       "description": "ON FIRE TOOL v2.9 Free Cra#CK Download\nON FIRE TOOL v2.9 Features\nON FIRE TOOL includes different sections for Android servicing and device management. Below is the list of the operations mentioned for this version.\n\nADB Services & Management\nRead Device Info – Check Model, Serial Number, IMEI, OS Version, Country Code, Operator MCC/MNC, and Lock Status.\nTransfer File ADB – Transfer files through ADB.\nInstall APK ADB – Install APK files using ADB.\nDelete Virus APK / Read Packages – Read installed packages and delete virus APK.\nPackage Manager PRO – Scan, search, filter risky or user apps, and uninstall packages.\nFRP ADB Mode (12-14) Generic.\nFRP Google Account OS 16.\nEnable ADB 2026 With QR / Quick Share.\nInstall Apps Store.\nMi & Xiaomi Operations\nDisabled Mi Account.\nErase Persist (Xiaomi Mi Account).\nErase FRP + Userdata + Persist Xiaomi (Full Clean).\nXiaomi / Honor / Huawei – Delete Google Play + Aurora.\nIT Xiaomi / Honor / Huawei – Full Bypass + TestDPC.\nSamsung Operations\nDisabled CID Manager Samsung.\nKG Locked Bypass OS 14-15 DNS iDevice.\nKG Locked All Patch OS 14 (Latest Patches).\nKG Locked Bypass OS 13-14 Active KG.\nKG Locked Bypass OS 12-14 Locked.\nCreate DNS KG LOCKED (Samsung Knox Guard Bypass).\nMotorola Operations\nMotorola Fastboot Flash Tool – Model Selection, Download ROM, Load XML, Custom Partition Flashing, and Auto Flash.\nFastboot Utilities – Getvar All, Erase Data, and Reboot.\nMotorola MDM Bypass.\nMotorola Carrier MDM Remove.\nGenerate DNS OEM GRIS – MDM MOTOROLA WHITE SCREEN.\nGenerate DNS MOTOROLA MDM (All Versions).\nMediaTek (MTK) & Chipset Operations\nErase Userdata (Factory Reset).\nErase FRP + Userdata.\nMTK Security Bypass.\nSPD Device Plugin Remove-Bypass.\nInfinix / Tecno Security Plugin Remove.\nMDM & Carrier Bypass\nMDM_Bypass_SecPlugin.\nMDM Bypass Kiosko & ATT.\nClaro / Telcel Carrier MDM Removal.\nUniversal MDM Remover.\nBlack Screen Solution.\nPlay Store MDM Fix.\nNokia 2024 MDM Bypass.\nNokia Legacy MDM Remove.\nMDM Relock Protection.\nIT Admin Android 15 (Work Profile Method).\nRemove Payjoy (Financial Tracking Restriction Bypass).\nRemove Claro / Telcel MDM (Sitic).\nHonor / Other ATT & KIOSKO MDM Bypass.\nDNS & Network Control Manager v2.0\nPre-built DNS Generation Profiles – Samsung KG, KIOSKO/IT 2026, MDM/Claro, Motorola White Screen, and Payjoy.\nCustom DNS Profile Builder – Add custom domains using line, comma, or mixed formats.\nApply DNS directly to connected device via ADB.\nQR Anti Play Protect – Block DNS.\nBlock Factory Reset DNS Changes.\nON FIRE App & Device Control\nInstall / Uninstall ON FIRE APP – Manages Device Owner permissions.\nInstall NetPatch VPN – Firewall Network Control.\nApple / iOS Operations\nAutoremove iCloud Apple ID & Password.\nHow to Install ON FIRE TOOL v2.9 Free\nThe installation file comes in a RAR archive. First, extract the archive, then open the setup file and complete the installation. Follow the steps below.\n\nStep 1: Extract the Downloaded Archive\nFind the downloaded file named ONFIRETOOL_V2.9_Free.rar on your computer. Right-click the file and select Extract to “ONFIRETOOL_V2.9_Free”.\n\nAfter extraction, a new folder named ONFIRETOOL_V2.9_Free will appear in the same location.\nStep 2: Open the Setup Installer\nOpen the extracted folder and find the file named ONFIRETOOL.exe. Double-click this file to start the installation wizard.\n\nThe setup window titled ON FIRE TOOL 2.9 Installation will appear.\n\nStep 3: Enter the Password and Install\nClick Next on the welcome screen. When the password field appears, enter:\n\ngsmyogesh.com\n\nClick Next again. Make sure Create a Desktop icon is checked, then click Install.\n\nWait for the green progress bar to complete. The installer will show the installation progress.\n\nStep 4: Finish the Installation\nWhen the setup is complete, uncheck Visit product web site. Keep Launch ON FIRE TOOL checked and click Finish.\n\nThe setup window will close, and the ON FIRE TOOL launcher will open automatically.\n\nStep 5: Log Into ON FIRE TOOL\nWhen the Welcome to On Fire! popup appears, click OK.\n\nOn the login window, enter your account email and password. The example details provided for the login are:\n\nEmail: gsmyogesh@free.com\nPassword: gsmyogesh\nClick LOGIN after entering your details. The authorization log will verify the information and open the main dashboard.\n\nDownload ON FIRE TOOL v2.9 Free\nON FIRE TOOL v2.9 Free comes with the installation file ONFIRETOOL.exe inside the downloaded archive. Extract the RAR file and follow the installation steps given above.\n\nUse the download button below to get the software.\n\nDownload ON FIRE TOOL v2.9 Free",
-      "downloads": 9,
+      "downloads": 10,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1792383730195,
@@ -4785,7 +4785,7 @@
       ],
       "createdAt": 1792588209015,
       "description": "DFT PRO v4.2.1 Offline Cracked [Xiaomi Mediatek]\n+ Added the following models Xiaomi Preloader Auth\n- Redmi 13 (moon) - tested .\n- Redmi A3 (blue) - tested.\n- Redmi 13c (gale) - tested.",
-      "downloads": 54,
+      "downloads": 55,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1792588209015,
@@ -7785,7 +7785,7 @@
       ],
       "createdAt": 1792669153806,
       "description": "Today, we introducing SamFw FRP Tool version 6.2\n\nMain function:\n\nRemove FRP with one click\nChange CSC with one click \nRemove FRP for new security patch (Aug 2022)\nRemove FRP paid method\nRead info, Factory reset, Reset FRP\nRemove FRP with one click\n\nConnect the phone to the PC, and install the Samsung driver if you have not yet installed\nGo to emergency call then type *#0*#\nClick Remove FRP on the Tool\nClick Accept USB debugging on the phone if it appears\nThe phone will finish and reboot after removing FRP\n\nMD5 SamFwTool.exe: 80661ebbd6e36e29e245a92bbe9108b8\n\nMD5 SamFwToolSetup_v6.2.zip: 8e86f089cb48b1601ee41fb83863df06",
-      "downloads": 18,
+      "downloads": 19,
       "folderId": "f_mppfc768_ya5wj6h2f",
       "isLink": false,
       "lastModified": 1794828373319,
@@ -8024,7 +8024,7 @@
       ],
       "createdAt": 1792677125446,
       "description": "TSM PRO Cracked BY GsmHeroTeam \n\nYour Purchased Tools\nKeY :: TSM_FREE_BY_GSMHERO_TEAM_FB\nPassword: your Login Password Add",
-      "downloads": 1169,
+      "downloads": 1180,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1794993203005,
@@ -12088,7 +12088,7 @@
       ],
       "createdAt": 1793849093001,
       "description": "TSM Pro Edition [2026.11.22] Free.rar\nTSM-PRO EDITION v2026/11/22 FREE..\nInstructions:\n\n\n• Download the TSM-PRO EDITION tool v2026.11.22\n• Disable antivirus\n• Unzip the tool\n• I installed the TSM-PRO EDITION v2026.11.22.exe file\n• Copy the tsmloade.exe file and paste it to the path where the TSM-PRO EDITION v2026.11.22 tool was installed\n• Run the tsmloade.exe file as administrator\n• Run the Tsm pro edition 2026.11.22 shortcut on the desktop as administrator\n• Enter any username and password.\n• Enjoy the TSM-PRO EDITION v2026.11.22 tool\nTSM Pro 2026 Blackman V2 Loader Free Download . Risk own for viras.",
-      "downloads": 1191,
+      "downloads": 1209,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795400097735,
@@ -12885,7 +12885,7 @@
       ],
       "createdAt": 1794740079613,
       "description": "HSD AIO Tool V1.0.9 – Latest FREE\nHSD AIO LOADER v2 + Setup V1.0.8 J-Tools Free Download\nHSD AIO Tool V1.0.6 J-Tool Cracked  Limit Time",
-      "downloads": 220,
+      "downloads": 250,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1796559187569,
@@ -12895,20 +12895,20 @@
           "label": "HSD AIO Tool V1.0.9 – Latest",
           "urls": [
             {
-              "url": "https://www.mediafire.com/file/8bna76rwvtu3v5y/HSD+AIO+TOOL+V1.0.9_by_gsmsanjoy.exe/file",
-              "password": ""
+              "password": "",
+              "url": "https://www.mediafire.com/file/8bna76rwvtu3v5y/HSD+AIO+TOOL+V1.0.9_by_gsmsanjoy.exe/file"
             },
             {
-              "url": "https://u.pcloud.link/publink/show?code=XZp7YDJZbRrsA4VWqbkyv9IxY2AzlzzjgzMk",
-              "password": ""
+              "password": "",
+              "url": "https://u.pcloud.link/publink/show?code=XZp7YDJZbRrsA4VWqbkyv9IxY2AzlzzjgzMk"
             },
             {
-              "url": "https://1024terabox.com/s/1Qveh0SUXAx8yrW9x1QopQA",
-              "password": ""
+              "password": "",
+              "url": "https://1024terabox.com/s/1Qveh0SUXAx8yrW9x1QopQA"
             },
             {
-              "url": "https://mega.nz/file/qwwDiDjC#9g0Rtafxdztg3T-C4UTLnvnlN2uY_m9yhwAqFmyPhkA",
-              "password": ""
+              "password": "",
+              "url": "https://mega.nz/file/qwwDiDjC#9g0Rtafxdztg3T-C4UTLnvnlN2uY_m9yhwAqFmyPhkA"
             }
           ]
         },
@@ -12916,16 +12916,16 @@
           "label": "HSD AIO LOADER v2 + Setup V1.0.8 J-Tools",
           "urls": [
             {
-              "url": "https://u.pcloud.link/publink/show?code=XZ6K02JZd2w4eeItWk4Tj4PcNliGYSeuxjX7",
-              "password": ""
+              "password": "",
+              "url": "https://u.pcloud.link/publink/show?code=XZ6K02JZd2w4eeItWk4Tj4PcNliGYSeuxjX7"
             },
             {
-              "url": "https://www.mediafire.com/file/plbm2ut28e002i7/J-Tools+HSD+v2+Setup+by+Gsmsanjoy.com.rar/file",
-              "password": ""
+              "password": "",
+              "url": "https://www.mediafire.com/file/plbm2ut28e002i7/J-Tools+HSD+v2+Setup+by+Gsmsanjoy.com.rar/file"
             },
             {
-              "url": "https://1024terabox.com/s/1vA_bQ1tbVpD88n1zjmxGAw",
-              "password": ""
+              "password": "",
+              "url": "https://1024terabox.com/s/1vA_bQ1tbVpD88n1zjmxGAw"
             }
           ]
         },
@@ -12933,20 +12933,20 @@
           "label": "HSD AIO Tool V1.0.6 J-Tool Cracked",
           "urls": [
             {
-              "url": "https://drive.google.com/file/d/1tI3_Pxb9jekWQMbkRy9l_v_2pMowoBRU/view",
-              "password": ""
+              "password": "",
+              "url": "https://drive.google.com/file/d/1tI3_Pxb9jekWQMbkRy9l_v_2pMowoBRU/view"
             },
             {
-              "url": "https://u.pcloud.link/publink/show?code=XZTp3fJZCD637Ah9aNQFPTRBH0R660tPqABX",
-              "password": ""
+              "password": "",
+              "url": "https://u.pcloud.link/publink/show?code=XZTp3fJZCD637Ah9aNQFPTRBH0R660tPqABX"
             },
             {
-              "url": "https://www.mediafire.com/file/89uvj6ltm72q3pb/HSD+JTOOLcode54321.7z/file",
-              "password": ""
+              "password": "",
+              "url": "https://www.mediafire.com/file/89uvj6ltm72q3pb/HSD+JTOOLcode54321.7z/file"
             },
             {
-              "url": "https://1024terabox.com/s/1tm8wAE_V8f23nXJbro4GFw",
-              "password": ""
+              "password": "",
+              "url": "https://1024terabox.com/s/1tm8wAE_V8f23nXJbro4GFw"
             }
           ]
         }
@@ -12988,7 +12988,7 @@
       ],
       "createdAt": 1794821366721,
       "description": "CHAUHAN GSM ADB TOOL ROOT Free Download. ADB FRP ROOT TOOL FREE 2026 | 5 Tools in One Video | Android Root & FRP | Vivo OPPO Realme OnePlus will show you ADB FRP Root Tool and DFRoot Android App with different Android device management tools.",
-      "downloads": 751,
+      "downloads": 763,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1794821366721,
@@ -13078,7 +13078,7 @@
       ],
       "createdAt": 1794922149278,
       "description": "New Updates V1.3\nAdded Multi Kernal Root\nAdded Wipe Frp ( No Root )\nADB FRP TOOL V1.2\nNew Updates Fixed All Error \n\nHow To Root \n1.Enable USB Debugging \n2.Click Temp Root \n3.No Need Do Anything \nAuto Install Apk & Auto Open App,\nJust Wait.. \nAfter Root Done \n4. Click Wipe FRP\n\nTROJAN ADB FRP v1.0.0 Temp Root Free Download TESTING Peroid.",
-      "downloads": 600,
+      "downloads": 643,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1795959325802,
@@ -13206,7 +13206,7 @@
       ],
       "createdAt": 1795061081723,
       "description": "PinoyTech Loader v4.5.0 New Update\n Instructions\n 🔘 Download the PinoyTech Loader v4.5.0.rar file\n 🔘 Unzip the file\n 🔘 Unzip PinoyTech Loader v4.5.0, copy and paste it into the folder where UnlockTool was installed, and create a shortcut on your desktop.\n 🔘‎Run PinoyTech Loader v4.5.0 as administrator\n\n Instructions\n 🔘 Download the PinoyTech Loader v4.5.0.rar file\n 🔘 Extract the file\n 🔘 Extract PinoyTech Loader v4.5.0, copy and paste it into the folder where UnlockTool is installed, and create a shortcut on your desktop\n 🔘 Run PinoyTech Loader v4.5.0 as an administrator\n\nPinoyTech Loader 4.4.4 Released 20 November 2026 \nPinoyTech Loader UnlockTool Paid Service. PinoyTech Loader V3.1.4 Alph1Tech UnlockTool \n Instructions\n 🔘 Download the PinoyTech Loader UnlockTool.rar file\n 🔘 Unzip the file\n 🔘‎Unzip UnlockTool setup and install it\n 🔘 Unzip PinoyTech Loader, copy and paste it into the folder where UnlockTool was installed, and create a shortcut on your desktop\n 🔘 Run PinoyTech Loader as administrator; it will ask you to update the loader (update it).\n 🔘 Run PinoyTech Loader again and select the free option. If it asks you to find the UnlockTool.exe file, find it and click start.\n ‎‎\n Note: To add more days to the license, simply click the button that says \"add 90 days\".",
-      "downloads": 268,
+      "downloads": 275,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1795831081858,
@@ -13415,7 +13415,7 @@
       ],
       "createdAt": 1795227486547,
       "description": "J-Tools-Suite-Loader-v3.2.3.exe \nJ-Tools Suite v1.0 Paid loader Free Download Setup",
-      "downloads": 91,
+      "downloads": 117,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1796558118586,
@@ -14025,7 +14025,7 @@
       ],
       "createdAt": 1795519298383,
       "description": "TMT ADB Temp Root Tool Free Download",
-      "downloads": 77,
+      "downloads": 78,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1795519298383,
@@ -14110,7 +14110,7 @@
       ],
       "createdAt": 1795582656933,
       "description": "XTM Multi Tool Vivo Root FRP v1.0.0 XTM Multi Tool Vivo Special Edition v1.0.0 Latest Version Download\n\n🔥 XTM Multi Tool Vivo Special Edition v1.0.0 Released! 📱\n\nA new multi-function tool for Vivo mobile servicing is available.\n\n🛠 Main Features:\n\n✅ 5 Different Vivo Root Methods\n✅ RootMyVivo Exploit\n✅ GhostLock App\n✅ OpenRoot Engine\n✅ KernelSU Support\n✅ DFRoot Legacy\n✅ Vivo ADB / MTP Mode\n✅ Vivo Fastboot Mode\n✅ Read Vivo Device Info\n✅ Live Terminal Logs\n✅ Vivo FRP Service Section\n📌 Version: v1.0.0\nXTM Multi Tool Vivo Features\nVivo ADB / MTP Mode: The tool includes a dedicated section for working with Vivo devices through ADB and MTP connections.\nVivo Fastboot Mode: Switch to Fastboot mode to access the available Fastboot functions.\nMultiple Root Methods: Five different root exploit methods are available in the selection menu.\nRootMyVivo: Includes the RootMyVivo method based on the zenyxx-xd v1.4.3 Vivo Exploit.\nGhostLock App: Includes the GhostLock App method, identified as YuKong ADB-2026-43499.\nOpenRoot Engine: Uses the OpenRoot Engine with hexo141 Multi-Exploit.\nKernelSU: Includes the KSU Superuser Manager method.\nDFRoot Legacy: Provides a legacy DFRoot method labelled Auto Temp Root.\nStart Vivo Root: A dedicated button starts the selected root method.\nRead Vivo Info: Includes an option to read Vivo device information through ADB or Fastboot.\nFRP Section: A separate Vivo FRP lock operation is available in the interface for authorized device servicing.\nLive Logs: The right-side terminal displays operation messages and status information.\nVivo Engine: Displays the engine initialization and security protocol status.\nADB Daemon: Shows the ADB daemon connection status and local port information.\nFastboot Interface: Displays the Fastboot interface status.",
-      "downloads": 81,
+      "downloads": 83,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1795582687276,
@@ -14371,7 +14371,7 @@
       ],
       "createdAt": 1796034897606,
       "description": "DirtyFrag-vr v1.16-vr.2.APK Temp Root VIVO MTK. \nHow I Installed DirtyFrag-vr and Ran My First Test\nGetting this tool ready did not take long, and I was glad to see it does not require Shizuku. There is just one rule you should know before starting.\n\nDirtyFrag no longer keeps ksud inside its own APK file. Instead, it pulls the libksud.so file directly from the SU manager app you install, so you must pick a manager that includes it.\n\nFirst, I downloaded the DirtyFrag-vr APK from the official releases page and installed it normally on the phone.\nNext, I installed a compatible SU manager. You can choose KernelSU, KernelSU-Next, KowSU, or BakaSU (which used to be called ReSukiSU). If you are using a Samsung phone, you must install diabl0w’s KernelSU.\nI opened DirtyFrag-vr, selected my manager inside the SU Manager card, and tapped Run exploit.\nThe progress bar stayed at 0 percent for a bit, which made it look frozen at first. I waited without tapping again because the run window takes up to 70 seconds while the background daemon finishes.\nWhat I Found While Testing the New Vivo and MTK Tools\nAfter getting inside the app and checking every setting, it became clear why this fork exists. It keeps everything from DirtyFrag v1.16 and adds a dedicated set of tools built for tricky devices.\n\nTurning Off Vivo’s vr.ko Anti-Root Module\nVivo phones include a vendor module named vr.ko that watches process exits and shuts down KernelSU managers. Inside DirtyFrag-vr, I tested the Vr disarm (W1c) option, which clears the probe that vr.ko registers on the sys_exit tracepoint.\n\nBecause the memory offset changes depending on your kernel, the app uses BTF auto-resolve. It reads /sys/kernel/btf/vmlinux in small chunks during the run and figures out the offset by itself, so you do not have to know your KMI.\n\nIf something does not match, the app refuses to gamble with your phone. It stops safely and shows W1c FAILED – tracepoint/offset mismatch, vr intact so you never end up stuck in a broken state.",
-      "downloads": 29,
+      "downloads": 33,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1796034897606,
@@ -14584,7 +14584,7 @@
       ],
       "createdAt": 1796181507820,
       "description": "DFRoot ADB Tool v1.5.5 Latest Version Download . \nDFRoot ADB Tool v1.5.5 Features\nADB Protocol: The software uses the ADB protocol to communicate with connected Android devices.\nMulti-Chipset Support: It includes options for MediaTek, Qualcomm and Unisoc / Spreadtrum platforms.\nMediaTek / Qualcomm FRP: Provides an FRP operation option for supported MediaTek and Qualcomm devices.\nUnisoc / Spreadtrum FRP: Includes a separate FRP option for Unisoc and Spreadtrum platforms.\nErase FRP: Includes an option to erase the FRP partition using the /by-name/frp path.\nErase Persist: Allows users to select the Persist partition erasing operation using /by-name/persist.\nErase Backup / Vivo ID: Includes a dedicated option related to backup and Vivo ID operations.\nGalaxy Mode: Provides an Erase Persistent option under Galaxy Mode.\nAuto Reboot: Includes an Auto Reboot checkbox that can be selected before starting an operation.\nVivo VIP Mode: A separate Vivo VIP Mode option is available in the main interface.\nCheck Device: Users can check the connected Android device before starting the selected operation.\nStart DFRoot: The main button is used to start the selected DFRoot operation.\nScrcpy Screen Mirroring: Includes a Show Screen option with a built-in area for displaying the connected phone screen.\nDevice Manager: Provides direct access to Windows Device Manager.\nADB Tools: The Options menu includes commands to kill the ADB server, open Command Prompt and reboot the connected device.\nOther Utilities: Includes Notepad, Open Playstore, Open Setting, Open Scrcpy, Uninstall Root App and Close Tools options.",
-      "downloads": 43,
+      "downloads": 44,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1796181507820,
@@ -14628,7 +14628,7 @@
       ],
       "createdAt": 1796190279891,
       "description": "GSM ORO KG Tool v6.3.2026 FREE GSM ORO KG Tool v6.3.2026 – Latest Version Download .\n\nHow to Install GSM ORO KG Tool v6.3.2026\nThe installation process is simple. Follow these steps to open the program on your Windows PC.\n\nFirst, download the GSM ORO KG Tool files from the download link provided below.\nExtract the downloaded files using WinRAR or 7-Zip.\nOpen the extracted folder named “GSM ORO KG TOOL”.\nFind the file named “GSM ORO KG TOOL.exe”.\nRight-click the EXE file and select “Run as administrator”.\nWait for the login window to open.\nEnter the following login details:Username: GSMYOGESHPassword: GSMYOGESH\nClick the Login button.\nOnce logged in, the program will open, and you can start using the available options.\nGSM ORO KG Tool v6.3.2026 – Full Features\nThe program has separate tabs for different mobile platforms. Here is the complete list of available options.\n\n1. Samsung\nDownload Mode\n\nDetect Device\nRead Info\nAdvanced Info\nFRP Erase (New)\nFRP Erase (Old-1)\nFRP Erase (Old-2)\nFactory Reset\nFix Softbrick\nMTP\n\nRead Info\nEnable ADB\nSamsung FRP Remove Android 16 [2025]\nSam KGBypass 2025\nFactory Reset\nEnter Download Mode\nSamsung MTP Format\nExynos – Odin Mode FRP Remove\n\nEnable ADB\nAuto-Bypass\nRemove FRP\nMDM\n\nSamsung KG Locked to Active 2025\nRemove MDM New Sec 2025 Android 14-16\nRemove MDM By App 2025\nKG Bypass All OS 2026\nRemove MDM Android\nKG Active to Official All\nKG Locked to Active\nKG2025 DNS Method 1\nSamsung KG Active OS\nKG Broken Bypass 1\nKG Broken Bypass 2\nSamsung KG Bypass OS 14\nKG Bypass OS 12-13-14\nKG Broken Bypass 3\nMDM Relock Fix\nKnox Bypass Old\nMTK – Download Mode Engine\n\nReset FRP MTK (Download Mode)\nRead Info (Download Mode)\nReboot Normal\nKG – App Key Generator\n\nGenerate KG App Key (2 Credits)\nCopy Key\n2. Spreadtrum\nMDM / ADB\n\nSync Device\nNew Security 2025\nNew Security 2024 Method 1\nTecno New Security Method 2\nRemove Plugin / Scorpio Method\nAll Blackscreen Remove MDM Remotely\nAll Blackscreen Remove MDM Method 1\nBlack MDM Remove Method 2\nTecno MDM Relock Fix\nDelete | Uninstall | Security Plugin\nFix Google Play Install\nAndroid 15 Auto Restart Fix\nFix SMS Navigation\nDisable Factory Reset\nFix DNS (NiceUnlocker)\nRestore DNS (Default / Off)\nSPD Service",
-      "downloads": 66,
+      "downloads": 67,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1796300808439,
@@ -14889,7 +14889,7 @@
       ],
       "createdAt": 1796398841534,
       "description": "FennecAI_v1.3.0 Released  \n\nDrawing on the experiences and field records of technicians, we present version v1.3.0—offering a more stable experience, a free cloud-based AI portal, and expanded coverage for the latest mobile devices:\n\n🧠 Free Cloud-Based AI (FennecAI Cloud — Free Beta):\n✅ Ready to use immediately upon login, providing 15 free analyzes per day—no external API key required—with automatic cloud-based failover.\n✅ An upgraded field experience database (kb-v2), now featuring 40 diagnostic cards based on real-world technical issues (covering MTK, Xiaomi, Unisoc, and Samsung devices), with cloud-based updates secured via Ed25519 signatures.\n\n🛠️ Key Fixes and Improvements in v1.3.0:\n✅ Implemented automatic execution with administrator privileges (UAC) and included version metadata (1.3.0.0) to resolve the issue of the application closing silently upon login or logout.\n✅ Completely isolated the `adb.exe` log path to eliminate the \"adb.log: Permission denied\" error.\n✅ Improved scanning stability and threading for both Unisoc (Port Scan / PAC / Health Check) and Qualcomm (Health Check) engines.\n✅ Fixed the display, background, and header formatting for the Messages Inbox and alerts.\n✅ Enhanced privacy protection by automatically masking user file paths and IMEI numbers in exported logs.\n✅ Streamlined the acceptance process for trial version terms—now presented directly before login, eliminating intrusive pop-ups upon application startup.\n\nXiaomi / Redmi / POCO (دعم كامل عبر MediaTek V6 / Preloader وQualcomm EDL):\n• جيل 2024–2025 (MTK): POCO X7 Pro • POCO X7 / Redmi Note 14 Pro 5G • Redmi Note 14 5G / 4G / Pro 4G • POCO X6 Pro • Xiaomi 14T / 14T Pro • Xiaomi 13T / 13T Pro • Xiaomi 12T • Redmi 15C / 14C / POCO C75 / Redmi A3 Pro • Redmi 13 / 13C / 13C 5G • Redmi Note 13 Pro 4G / Pro+ • POCO M6 Pro / M5.\n• Qualcomm EDL 9008: POCO F6 • POCO F5 / F5 Pro • Redmi Note 11 / 10 Pro / 10C • POCO X3 Pro / M3.\n\n🔹 Samsung (هواتف ولوحيات — MTK / Qualcomm EDL / Unisoc / Odin):\n• MediaTek: Galaxy A16 • A15 (4G/5G) • A24 • A34 5G • A32 • A12 • A04 • ولوحيات Galaxy Tab S10+ / Tab S10 Ultra (Dimensity 9300+).\n• Qualcomm EDL (68 لودر Firehose): Galaxy A05s • A23 • A52 / A52s • A71 • Galaxy Tab A9+ • وسلاسل S22 / S23 / S24 / Z Fold5 (وفق رقم الحماية BIT المطابق).\n• Unisoc: Galaxy Tab A7 Lite (T509/T509N) • Galaxy A03 / A03 Core.\n• وضع Download Mode (Odin): قراءة PIT، فحص BIT لمنع موت الهاتف، وأدوات MTP/ADB وModem.\n\n🔹 Oppo / Realme / Infinix / Tecno / Itel / Huawei / Honor والأجهزة النادرة:\n• Oppo: سلسلة Reno 3 إلى Reno 11 (منها Reno 7 5G) وسلسلة A15 إلى A78.\n• Realme / Infinix / Tecno / Itel: Realme 11 5G / 12+ 5G / C33 / C51 / C53 / C67 • Infinix Note 30 / Zero 30 5G / Hot 30i / Hot 40 • Tecno Camon 20 / 20 Pro / Spark 10C / 20 • Itel S23+.",
-      "downloads": 9,
+      "downloads": 13,
       "folderId": "",
       "isLink": false,
       "lastModified": 1796398841534,
@@ -14921,7 +14921,7 @@
       ],
       "createdAt": 1796462661838,
       "description": "Samsung FRP Tool Pro V1.0.1 Latest Version Download (Tested) \nSamsung FRP Tool Pro V1.0.1 Features\nAfter opening Samsung FRP Tool Pro on my PC, I checked the available sections and operation buttons. The interface is divided into supported models, selected model information, device status, execution actions, and operation logs.\n\nMediaTek Samsung Support: Supports the listed Samsung models powered by MediaTek chipsets.\nUniversal Mode: Includes a Universal option for MediaTek Dimensity 6300.\nModel Selection: Select a supported Samsung model using its model number.\nModel Search: Search for a device by model name or code.\nSelected Model Information: Displays the selected Samsung model, model code, and chipset details.\nDevice Status: Shows whether a Samsung device is connected.\nCOM Port Detection: Displays the detected port information.\nRefresh / Scan COM: Provides an option to refresh and scan available COM ports.\nStart Reset FRP (Download Mode): Includes a dedicated FRP reset operation for Download Mode.\nReboot to Download (MTP Mode): Provides an option to reboot a supported device into Download Mode using the MTP option.\nOperation Logs: Displays the running process, device detection status, and operation messages.\nClear Log: Clears the operation log area.\nOdin / PIT Protocol: Displays Odin / PIT v5 as the protocol.\nSupported Samsung Models and Chipsets\nI checked the supported model list in the software. It contains 23 entries, including the Universal option and Samsung Galaxy smartphones and tablets. Here is the complete model list visible in the available version.\n\nUniversal Support\nUniversal – MediaTek Dimensity 6300\nSamsung Galaxy A Series\nSamsung Galaxy A06 – SM-A065F – MediaTek Helio G85 (MT6769V/CZ)\nSamsung Galaxy A06 – SM-A065M – MediaTek Helio G85 (MT6769V/CZ)\nSamsung Galaxy A06 5G – SM-A066M – MediaTek Dimensity 6300 (MT6835T)\nSamsung Galaxy A06 5G – SM-A066E – MediaTek Dimensity 6300 (MT6835T)\nSamsung Galaxy A07 – SM-A075F – MediaTek Helio G99 (MT6789)\nSamsung Galaxy A07 – SM-A075M – MediaTek Helio G99 (MT6789)\nSamsung Galaxy A07 5G – SM-A076M – MediaTek Dimensity 6300 (MT6835T)\nSamsung Galaxy A07 5G – SM-A076E – MediaTek Dimensity 6300 (MT6835T)\nSamsung Galaxy A07 5G – SM-A076B – MediaTek Dimensity 6300 (MT6835T)\nSamsung Galaxy A08 – SM-A085F – MediaTek Helio G99 (MT6789)\nSamsung Galaxy A15 – SM-A155F – MediaTek Helio G99 (MT6789)\nSamsung Galaxy A15 5G – SM-A156U – MediaTek Dimensity 6100+ (MT6835)\nSamsung Galaxy A15 5G – SM-A1560 – MediaTek Dimensity 6100+ (MT6835)\nSamsung Galaxy A15 5G – SM-A156E – MediaTek Dimensity 6100+ (MT6835)\nSamsung Galaxy A15 5G – SM-A156L – MediaTek Dimensity 6100+ (MT6835)\nSamsung Galaxy A16 – SM-A165F – MediaTek Helio G99 (MT6789)\nSamsung Galaxy A17 4G – SM-A175F – MediaTek Helio G99 (MT6789)\nSamsung Galaxy F and M Series\nSamsung Galaxy F07 – SM-E075F – MediaTek Helio G99 (MT6789)\nSamsung Galaxy M07 – SM-M075F – MediaTek Helio G99 (MT6789)\nSamsung Galaxy Tab Series\nSamsung Galaxy Tab A9 – SM-X110 – MediaTek Helio G99 (MT8781)\nSamsung Galaxy Tab A11 – SM-X130 – MediaTek Helio G99 (MT8781)\nSamsung Galaxy Tab A11+ – SM-X230 – MediaTek Dimensity 7300 (MT8775)\nMy Testing Experience\nI opened Samsung FRP Tool Pro V1.0.1 and selected the Samsung Galaxy A06 (SM-A065F) from the supported models list. The selected model information displayed the MediaTek Helio G85 (MT6769V/CZ) chipset.\n\nI also checked the device status and COM port section. During this check, the program displayed STATUS: NOT CONNECTED and PORT: None. The operation log reported that the device was not found while attempting to reboot to Download Mode using the MTP option.\n\nThe program also displayed a message asking to connect the Samsung device in Normal / MTP mode with USB debugging or a modem driver. This is the device detection status I received during this particular test.\n\nHow to Use Samsung FRP Tool Pro\nThe available interface includes model selection, device detection, and two execution options. Here is the basic operation flow based on the controls available in the program.\n\nOpen Samsung FRP Tool Pro V1.0.1 on your computer.\nSearch for your Samsung device using its model name or model code.\nSelect the correct supported model from the list.\nCheck the selected model and chipset information.\nConnect the Samsung device using the appropriate connection mode.\nClick Refresh / Scan COM to check the available connection.\nCheck the device status and detected port.\nUse the available Download Mode or MTP Mode operation as appropriate for the supported device.\nFollow the operation log to check the process messages.\nNote: Make sure you select the correct device model before starting any operation. The software’s device detection messages should be checked before proceeding.",
-      "downloads": 26,
+      "downloads": 31,
       "folderId": "f_mppfc768_ya5wj6h2f",
       "isLink": false,
       "lastModified": 1796462661838,
@@ -14944,6 +14944,54 @@
       "publishUrl": "samsung-frp-tool-pro-v101-free",
       "published": true,
       "size": "475 KB",
+      "unrarPassword": ""
+    },
+    "f_mxcrb0i7_e7bramlsw": {
+      "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMJM9FrerxnvDBjOjrqMP0Q52T04G1TbmW5WHTqUc9VwDWRXA7clpjXGj_aVtHpmGtzrL2ArLFZ7fq47AIGxMsxUv_csUkNW00pczqqQQgbe9L0AK5ma1YLr1c80pu3YmQ-RwgDDhq4EQj-ljbRA390c3iLOCWCRnw7l_4OCmigJ_j_IJHXRSXazebiHIq/w640-h357/SigmaKey%20Plus%20QC%20UFS%20Tools%20V11.38%20FREE%20.jpg",
+      "covers": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMJM9FrerxnvDBjOjrqMP0Q52T04G1TbmW5WHTqUc9VwDWRXA7clpjXGj_aVtHpmGtzrL2ArLFZ7fq47AIGxMsxUv_csUkNW00pczqqQQgbe9L0AK5ma1YLr1c80pu3YmQ-RwgDDhq4EQj-ljbRA390c3iLOCWCRnw7l_4OCmigJ_j_IJHXRSXazebiHIq/w640-h357/SigmaKey%20Plus%20QC%20UFS%20Tools%20V11.38%20FREE%20.jpg"
+      ],
+      "createdAt": 1796616884815,
+      "description": "SigmaKey Plus Hardware QC UFS Repair Tools V11.38 Farewell Edition Download.\nSigmaKey Plus V11.38 Features\nI checked the available sections and found several repair and servicing options. Here is the complete feature list arranged by category.\n\n1. Qualcomm Bypass & Repair\nBypass Active\nRemove New Version\nRestore Active\nStandby Bypass Active\nRemove Old Version\nFix Damage Chip\nHarmony 4 Remove\n2. Partition Manager\nAnalyze Partition\nRead Select Partition\nWrite Select Partition\nFormat Select Partition\n3. EDL Repair\nOpen Files\nWrite in EDL\n4. Backup & Restore\nBackup OEM\nBackup PER\nBackup Modem\nRestore OEM\nRestore PER\nRestore Modem\n5. Persist & Modem File Repair\nModify Persist File\nRepair Persist Files\nModify Modem Files\nRepair Modem Files\n6. Device Repair & Reset\nFix Damage Power\nReset Factory\n7. Vendor Repair\nFix Vendor\nErase Verlist\nVendor Selection (All/CN)\n8. Device Control\nReboot Devices\nCOM Port Selection\nModel Selection\n9. Additional Tools\nCommand\nDevice Manager\nKill Debug Tools\nLogs\nProgress Status\nFiles Path Selection\nCheck Update",
+      "downloads": 0,
+      "folderId": "f_mpajwfy2_5pvx4efm9",
+      "isLink": false,
+      "lastModified": 1796619198620,
+      "link": "https://u.pcloud.link/publink/show?code=XZUnmDJZuhCkdDaABJYqWQRGmVSGh00SCX2k",
+      "links": [
+        {
+          "label": "SigmaKey Plus QC UFS Tools V11.38",
+          "urls": [
+            {
+              "url": "https://u.pcloud.link/publink/show?code=XZUnmDJZuhCkdDaABJYqWQRGmVSGh00SCX2k",
+              "password": ""
+            },
+            {
+              "url": "https://www.mediafire.com/file/hp52a7tw7kib4k8/SigmakeyPRO+by_gsmsanjoy.exe/file",
+              "password": ""
+            },
+            {
+              "url": "https://1024terabox.com/s/1lelUl4CUo2fsaZ3KHv1H8g",
+              "password": ""
+            },
+            {
+              "url": "https://www.mediafire.com/file/2h5w9vnotu1eo0e/SigmakeyPRO.rar",
+              "password": "gsmyogesh"
+            },
+            {
+              "url": "https://mega.nz/file/P4YyALBQ#krk-a8VJUnWwGLCNIjiTffAuP3kqk7UsdEZxAKi9BEo",
+              "password": "gsmyogesh"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "any",
+      "loginUsername": "any",
+      "name": "SigmaKey Plus QC UFS Tools V11.38 FREE",
+      "password": "",
+      "publishUrl": "sigmakey-plus-qc-ufs-tools-v1138-free",
+      "published": true,
+      "size": "18.8MB",
       "unrarPassword": ""
     }
   },
@@ -15018,7 +15066,7 @@
   },
   "_meta": {
     "label": "",
-    "createdAt": "2026-12-06T12:13:20.314Z",
+    "createdAt": "2026-12-07T04:53:26.597Z",
     "version": "2.0",
     "sections": 4
   }
