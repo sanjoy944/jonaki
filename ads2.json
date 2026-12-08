@@ -3404,7 +3404,7 @@
       "name": "MOBILedit Forensic ULTRA Free",
       "password": "",
       "publishUrl": "mobiledit-forensic-ultra-free",
-      "published": true,
+      "published": false,
       "size": "3GB",
       "unrarPassword": ""
     },
@@ -4799,7 +4799,7 @@
       ],
       "createdAt": 1792588209015,
       "description": "DFT PRO v4.2.1 Offline Cracked [Xiaomi Mediatek]\n+ Added the following models Xiaomi Preloader Auth\n- Redmi 13 (moon) - tested .\n- Redmi A3 (blue) - tested.\n- Redmi 13c (gale) - tested.",
-      "downloads": 55,
+      "downloads": 56,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1792588209015,
@@ -11985,7 +11985,7 @@
       ],
       "createdAt": 1793786385174,
       "description": "UnlockTool V2026.10.15.0 Free Lifetime\nJ-Tools v2.2  (build 2026-11-07)\nHOW TO USE\n1. Extract ALL files to one folder (do not run from inside the ZIP).\n2. Right-click j-tools.exe -> Run as administrator.\n3. Wait until the status shows:  mirror: ok hosts <port>  and  net: ok.\n4. Click START to launch UnlockTool. Click STOP to close it.\n\nNOTES\n- Windows SmartScreen may warn: choose \"More info\" -> \"Run anyway\"\n  (the file is not Authenticode-signed; the launcher verifies its own signature).\n- If antivirus blocks writes to the hosts file, the launcher falls back to\n  NRPT automatically (mode auto) and remembers that choice on this PC.\n- Log file: %LOCALAPPDATA%\\JTools\\logs\\launcher.log\n- Mirror mode can be forced in j-tools.ini: mirror=auto | hosts | nrpt\n\nVERSION\n- Product / File version: 2.2.0.0\n- sha256 j-tools.exe     : 2079a987f3d18c6dbcc5efae6c0e085d664b19b743110a38f7fabecc2b73151d\n\nJ-Tools v1.2 Loader with UnlockTool 2026.11.03.0 Free Download.Software Details\nSoftware Name\tUnlockTool (via J-Tools v1.2 Loader)\nVersion\tUnlockTool-2026.11.03.0\nLoader\tJ-Tools v1.2\nLicense\tTemporary free method (license recommended for long-term use)\nSupported OS\tWindows (tested on my own PC)",
-      "downloads": 1064,
+      "downloads": 1065,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795061538494,
@@ -14326,7 +14326,7 @@
       ],
       "createdAt": 1796004888656,
       "description": "Download XTM Tool Qualcomm v2.2 [New Edition]\nDownload XTM Tool Qualcomm v1.8\n\nFeatures\nQualcomm EDL (9008) Operations: Read GPT, Factory Reset, Reset FRP, Mi Cloud Reset, EFS Backup, EFS Restore, EFS Wipe / Reset, Reboot System, Set Slot _a Active, Set Slot _b Active, Power Off Device, Reboot EDL, and Partition Manager (Backup / Erase / Select All / Deselect).\nFirmware Flasher: Load RawProgram XML / ROM Directory, Partition Selection (Select All / Deselect All), Flash Checked ROM, and Auto Reboot After Flash.\nFastboot Service Operations: Scan Fastboot, GetVar Info, Reboot to EDL (9008), Reboot System, and OEM Unlock.\nADB & Recovery Operations: Scan ADB, ADB Reboot EDL, Mi Recovery Wipe, and Mi Recovery FRP.\nGeneral & Utility Features: COM Port Scanner, Storage Type Selection (eMMC / UFS), Brand & Model Selector, Custom Loader MBN Support, Auto Cloud Loader Mode, Cloud & Account Management, Multiple Theme Skins, Built-in Update Checker & Bug Reporter, and Live Operation Logs & Stop Process Control.",
-      "downloads": 32,
+      "downloads": 33,
       "folderId": "f_mqdrga34_wfiqp3gsz",
       "isLink": false,
       "lastModified": 1796004888656,
@@ -15206,7 +15206,7 @@
       ],
       "createdAt": 1796725478654,
       "description": "Lucky Team Unlock Tool v1.0+Keygen FREE \nSUPPORTED BRANDS\nSamsung\nSpreadtrum (UNISOC)\nMediaTek\nMTK/SPD SEC\nQualcomm\nNokia\nXiaomi\nGoogle Pixel\nRealme\nInfinix\nTecno\nAll Android\nSAMSUNG OPERATIONS\nDetect Device: Detect connected Samsung device via ADB.\nRead Info: Read Brand, Model, Android version, SDK, Serial, Build ID.\nFRP Erase (Exynos): Remove FRP on Samsung Exynos devices using ExynosCli engine. Supports Exynos 7570, 7870, 7880, 7884, 7885, 7904, 850, 8890, 8895, 9610, 9611, 980, 9810, 9820, 9825, 990.\nFRP Erase (Old Method 1): ADB-based FRP wipe via dd command on frp partition. For older Samsung models.\nFRP Erase (Old Method 2): GMS phenotype broadcast method. Works on Android 8 to 12.\nFactory Reset: Send MASTER_CLEAR broadcast via ADB.\nAdvanced Info: Read bootloader, baseband, CPU, secure boot state, debuggable flag.\nFix Softbrick: Reboot device to Recovery mode to fix boot loops.\nSPREADTRUM / UNISOC (SPD) OPERATIONS\nDetect Device: Detect Spreadtrum device via ADB or DIAG mode.\nRead Info: Read full device info via ADB.\nFRP Erase (ADB): Remove FRP via ADB shell dd command. USB Debugging must be enabled.\nFRP Erase (DIAG): Remove FRP via SPRD DIAG protocol using built-in UNISOC FDL loaders. No ADB needed. Put device in DIAG/Download mode, select correct COM port from toolbar.\nRead IMEI: Read device IMEI and serial number via ADB.\nMEDIATEK (MTK) OPERATIONS\nDetect Device: Detect MediaTek Android device via ADB.\nRead Info: Read brand, model, Android version, SDK, serial, build info.\nFRP Erase (MTK Plugin): Remove FRP using MTK plugin bridge with built-in Python 3.14 runtime.\nFactory Reset: Factory reset via ADB broadcast command.\nAdvanced Info: CPU, bootloader, baseband, secure boot state.\nNETWORK UNLOCK & MDM REMOVAL\nGoogle Pixel Unlock (Android 14-15): Clear user_setup_complete flag via ADB for new Pixel devices.\nGoogle Pixel Unlock (Android 11-13): Remove lock screen protection package via ADB.\nXiaomi / Redmi MDM Remove: Remove Find Device admin, disable Xiaomi cloud service.\nNokia MDM Bypass: Remove device policy admin via ADB shell.\nIT ADMIN & MDM TOOLS\nRemove MDM Policy: Deactivate device owner/MDM profile via ADB broadcast.\nDisable DPM: Remove Device Policy Manager admin via dpm remove-active-admin command.\nRemove Find My Device: Disable GMS Chimera service via ADB package manager.\nDisable OTA Update: Block OTA updates, disable OTA package, set global disable flag.\nNOKIA OPERATIONS\nDetect Device: Detect Nokia device via ADB.\nFRP Erase: Remove Nokia FRP via ADB dd command on frp partition.\nMDM Bypass: Remove DPM admin via ADB shell command.\nFactory Reset: Factory reset Nokia device via ADB broadcast.\nQR CODE ADB ENABLE\nSamsung QR ADB (Android 14-15): Enable ADB and Developer Options without touching screen.\nSamsung QR Enable (Android 11-13): Open Developer Settings directly via ADB intent.\nXiaomi / HyperOS QR Enable: Set USB config mtp,adb and open Dev Settings.\nFILE PACK — FILE MANAGEMENT\nPush File to Device: Select file from PC and transfer to /sdcard/ via ADB push.\nPull File from Device: List /sdcard/ contents and pull files to PC.\nInstall APK: Side-load any APK directly via ADB install with file browser dialog.\nFastboot Flash: List fastboot connected devices.",
-      "downloads": 0,
+      "downloads": 2,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1796725478654,
@@ -15246,7 +15246,7 @@
       ],
       "createdAt": 1796726173847,
       "description": "XTM SAM TOOL V1.0 FREE\nXTM SAM TOOL V1.0 Features\nHere are the main options available in XTM SAM TOOL V1.0, arranged by category so you can check what the tool offers before installing it.\n\n1. Download Mode & FRP / PIT Utility\nRead PIT\nList Partition\nErase Partition\nAT FRP (*#0*#)\nErase FRP (2023 Method)\nErase FRP (2026 Method)\nThe Download Mode section includes PIT reading and partition management options. I also found separate FRP-related entries for different methods.\n\n2. Partition Information Table\nPartition\nPart Image\nStart ADDR\nEnd ADDR\nSIZE\nThe partition information table includes separate fields for partition names, partition images, starting and ending addresses, and partition sizes. This makes it possible to view the available partition details in one place.\n\n3. Account & License System\nCustomer Login\nNew Registration\nMachine HWID\n30-Day Trial Unit\nCopy HWID\nSave Credentials (Username and Password)\nOnline Server Verification\nTerms & Conditions in English\nTerms & Conditions in Hindi\nXTM SAM TOOL uses a customer account system. New users can register with their details and then access the software through the login window.\n\nThe license section also includes machine HWID identification with a 30-day trial unit, a Copy HWID option, and online server verification.\n\n4. Interface Skins & Themes\nElectric Cyan\nCrimson Steel\nEmerald Tech\nRoyal Gold\nNeon Violet\nOcean Slate\nArctic Light\nThe tool includes seven interface themes. You can choose from different color styles, including dark-looking themes and Arctic Light.\nXTM SAM TOOL V1.0 Software Information",
-      "downloads": 0,
+      "downloads": 8,
       "folderId": "f_mqem4hgx_hjv5ht0dl",
       "isLink": false,
       "lastModified": 1796726259201,
@@ -15284,44 +15284,44 @@
       "unrarPassword": ""
     },
     "f_mxelin3u_ex0jsm53z": {
-      "name": "GSMSHPro FRP Tool V1 + Keygen FREE",
-      "folderId": "f_mpcgjkt0_nqa98ro9k",
-      "size": "83 MB",
       "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPypDlPnNHm36bvFirxcEJn2o4CVhhVMFQmWh2T7qzjM_FVqYwjULh_Us36XATciI9p7Dp-7oRP74-AaXn1lpbkLOrCONUHRylt29oJ7h1D-YuDSPqlcF9kAPdhGdxFa_z93UnPlkRrDriZONKUrcb4v92Onj-AUHOelxUEU0ekXHzLNAwW2CF2dOmvkU/w640-h360/GSMSHPro%20FRP%20Tool%20V1.0%20+%20Keygen%20FREE.jpeg",
       "covers": [
         "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPypDlPnNHm36bvFirxcEJn2o4CVhhVMFQmWh2T7qzjM_FVqYwjULh_Us36XATciI9p7Dp-7oRP74-AaXn1lpbkLOrCONUHRylt29oJ7h1D-YuDSPqlcF9kAPdhGdxFa_z93UnPlkRrDriZONKUrcb4v92Onj-AUHOelxUEU0ekXHzLNAwW2CF2dOmvkU/w640-h360/GSMSHPro%20FRP%20Tool%20V1.0%20+%20Keygen%20FREE.jpeg"
       ],
-      "password": "",
-      "unrarPassword": "",
-      "loginUsername": "",
-      "loginPassword": "",
-      "publishUrl": "gsmshpro-frp-tool-v1-keygen-free",
+      "createdAt": 1796728095354,
       "description": "GSMSHPro FRP Tool V1.0 + Keygen FREE\nSupported Devices & Models\nGSMSH Pro FRP Tool V1.0 supports 17 major smartphone and tablet brands along with MediaTek, Qualcomm Snapdragon, and Unisoc chipsets:\n\nSamsung:\n\nGalaxy S24 / S24+ / S24 Ultra, S23 / S23 Ultra / S23 FE, S22, S21, S20, Note 20 / Note 10, Z Fold 5 / Flip 5, Galaxy A54 / A53 / A34 / A24 / A23 / A14 / A13 / A12 / A04 / A03, Galaxy M54 / M34, Galaxy Tab S9 / S8 / A8 / A7 Lite\nXiaomi / Redmi / POCO:\n\nXiaomi 14 / 13 / 13 Pro / 13T, Redmi Note 13 / 13 Pro / Note 12 / Note 12 Pro, Redmi 12 / 12C, \nPOCO X6 Pro / X5 / F5 Pro / M5 / M6\nOppo:\n\nOppo Find X7 Ultra, Reno 11 5G, Oppo A78 / A58 / A57 / A17 / A17k\nRealme:\n\nRealme 12 Pro / 12 Pro+, Realme 11 / 11 Pro, Realme 10, Realme C55 / C53 / C51 / C35 / C33, Realme GT 5 / GT Neo 5\nVivo:\n\nVivo X90 Pro+, V30 / V30 Lite / V29 / V27, Vivo Y21 / Y20 / Y16 / Y15s / Y02\nApple (iOS / iPadOS):\n\niPhone 15 / 15 Pro Max, iPhone 14 / 14 Pro Max, iPhone 13 / 13 Pro Max, iPhone 12 / 12 Pro Max, iPhone 11 / 11 Pro Max, iPhone X / XR / XS Max, iPad Pro / Air\nHuawei & Honor:\n\nHuawei P40 / P40 Pro, P30 / P30 Pro, Mate 30 / 20 Pro, Honor 90 / 90 Lite, Magic 6 / 5 Pro, Honor X8 / X9 / 50 / 70\nOnePlus:\n\nMotorola: Moto Edge 40 Pro / Edge 30 / 50, Moto G84 / G73 / G54 / G23 / G14 / G13 / E13\nGoogle Pixel:\n\nPixel 8 / 8 Pro, Pixel 7 / 7 Pro / 7a, Pixel 6 / 6 Pro / 6a\nTecno & Infinix:\n\nTecno Camon 30 / 30 Pro, Spark 20 / 20 Pro, Pova 6 / Pop 7 / 8, Infinix Note 40 / 40 Pro, Hot 40 / 40 Pro, Zero 30 5G, Smart 7 / 8\nNokia:\n\nNokia G42 / G22 / G11 Plus / C32 / C22\nGeneric Chipsets:\n\nMediaTek Preloader / BROM (`MT6789`, `MT6877`, `MT6765`), Qualcomm EDL `9008` (`QDLoader`), and Unisoc / Spreadtrum (`SC9863A`, `T606`, `T612`, `T616`, `T618`)\nKey Features\n1. 1-Click FRP Bypass & Exploit Suite\n\n1-Click Direct FRP: Fast automated MTP and ADB bypass workflow.\nSamsung MTP & Test Mode (`*#0*#`): Launch Test Mode diagnostics, Modem AT Port ADB, Galaxy Store, YouTube, Chrome, Google Maps, Dialer, and Settings intents directly.\nFastboot & ADB Exploits: `fastboot erase frp`, persistent config wipe, Setup Wizard bypass (Android 5 to 15), TalkBack Voice exploit, and Accounts DB cleanup.\nEmergency Service Codes: Built-in dial codes viewer for Samsung, Xiaomi, Oppo, Vivo, Huawei, Motorola, OnePlus, and Google Pixel.\n2. Screen Unlock & Demo Removal\n\nScreen Unlock (ADB): Remove forgotten PIN, Pattern, Password, or Gesture lock via ADB lock database reset.\nRetail Demo Removal: Disable Store / Demo mode on supported Vivo and iQOO phones.\n3. Dedicated Brand & Chipset Modules\n\nMediaTek (MTK): Preloader / BROM detection, chipset identification, Scatter firmware flashing, Readback backup, and partition restore.\nQualcomm (EDL 9008): Sahara protocol detection, Read GPT partition table, RawProgrammer XML flashing, and Boot/Persist partition backup & restore.\nSamsung (Odin & PIT): Download Mode detection, Read PIT file, Odin TAR flashing (`BL`, `AP`, `CP`, `CSC`), Exit Odin Loop repair, and Knox / CSC status check.\nXiaomi / Redmi / POCO: Bootloader lock status, Anti-Rollback (ARB) index check, Mi Sideload Assistant, Fastboot protocols, and TGZ firmware flashing.\nOppo / Realme:** ColorOS `*#813#` instant jump, Setup Wizard skip, `*#899#` Engineer Mode, and OFP firmware parser.\nVivo / iQOO: `#558#` Factory Menu, AT Diagnostic port switch, and Fastboot to EDL 9008 jump.\nUnisoc (SPD): Diagnostic port scan, FDL1 / FDL2 handshake, SoC detection, PAC archive flashing, and partition backup.\nApple (iOS): Detect iPhone and iPad in Normal, Recovery (`1281`), and DFU (`1227`) modes, IPSW restore, and iOS hardware diagnostics.\n4. Repair, IMEI, Firmware & Driver Manager\n\nIMEI & EFS Tools: Quick IMEI Change service shortcut plus Authorized EFS Backup and Restore.\nDiagnostics & Utilities: Bootloop crash log analyzer, Battery & eMMC/UFS storage health, Dead Boot diagnosis, Check Root (`su`), Wi-Fi ADB (Port 5555), APK sideload, Screen Capture, and `Build.prop` reader.\nFirmware Center: Multi-format firmware parser (`TAR.MD5`, `XML`, `Scatter`, `PAC`, `IPSW`, `TGZ`) with SHA-256 hash verification and partition map view.\n7-Ecosystem USB Driver Manager: 1-Click status check and installation for Samsung, Qualcomm 9008, MediaTek VCOM, Unisoc SPD, Apple Mobile, Google ADB, and Fastboot drivers, plus Windows USB filter repair.\nLive Port Scanner & Tool Info: Automatic USB/COM port locking, real-time device telemetry, and an in-app Tool Info window listing all features, models, and requirements.",
-      "downloads": 0,
-      "link": "https://www.mediafire.com/file/zmerw93we3daoln/GSMSH+Pro+V1.0+keygen+Free.rar/file",
+      "downloads": 14,
+      "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
-      "published": true,
+      "lastModified": 1796728095354,
+      "link": "https://www.mediafire.com/file/zmerw93we3daoln/GSMSH+Pro+V1.0+keygen+Free.rar/file",
       "links": [
         {
           "label": "GSMSHPro FRP Tool V1 + Keygen FREE",
           "urls": [
             {
-              "url": "https://www.mediafire.com/file/zmerw93we3daoln/GSMSH+Pro+V1.0+keygen+Free.rar/file",
-              "password": ""
+              "password": "",
+              "url": "https://www.mediafire.com/file/zmerw93we3daoln/GSMSH+Pro+V1.0+keygen+Free.rar/file"
             },
             {
-              "url": "https://u.pcloud.link/publink/show?code=XZ3kfDJZYJC7GmpFAHBrIVnQDYuqgRNz4JNk",
-              "password": ""
+              "password": "",
+              "url": "https://u.pcloud.link/publink/show?code=XZ3kfDJZYJC7GmpFAHBrIVnQDYuqgRNz4JNk"
             },
             {
-              "url": "https://1024terabox.com/s/1yNy_iadXfxFl7lj6dTuVdg",
-              "password": ""
+              "password": "",
+              "url": "https://1024terabox.com/s/1yNy_iadXfxFl7lj6dTuVdg"
             }
           ]
         }
       ],
-      "createdAt": 1796728095354,
-      "lastModified": 1796728095354
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "GSMSHPro FRP Tool V1 + Keygen FREE",
+      "password": "",
+      "publishUrl": "gsmshpro-frp-tool-v1-keygen-free",
+      "published": true,
+      "size": "83 MB",
+      "unrarPassword": ""
     }
   },
   "images": {
@@ -15406,7 +15406,7 @@
   },
   "_meta": {
     "label": "",
-    "createdAt": "2026-12-08T11:08:26.890Z",
+    "createdAt": "2026-12-08T12:35:17.238Z",
     "version": "2.0",
     "sections": 4
   }
