@@ -1847,12 +1847,21 @@
       ],
       "createdAt": 1790504007831,
       "description": "DarsUnlocker+UnlockTool v5.8.6 Setup+loader\nDarsUnlocker v5.8.5 Update FREE\nDarsUnlocker-Setup-V5.8.4 Update\n### Setup Steps\n1. Open the DarsUnlocker Setup Installer.\n2. Check all checkboxes.\n3. Wait for the loader to finish loading completely.\n4. Wait for UnlockTool to open, then manually enter your account credentials:\n   * Username: aminebazouka\n   * Password: any password\n   * Always check the Remember checkbox.\n5. Once the Login button becomes clickable, click Login.\n\nReminder: Do not open UnlockTool manually. The loader will open it for you.\n### Setup Steps\n\n1. Open the DarsUnlocker Setup Installer.\n2. Check all checkboxes.\n3. Wait for the loader to finish loading completely.\n4. Wait for UnlockTool to open, then manually enter your account credentials:\n   * Username: aminebazouka\n   * Password: any password\n   * Always check the Remember checkbox.\n5. Once the Login button becomes clickable, click Login.\n\nReminder: Do not open UnlockTool manually. The loader will open it for you.\n\nDarsUnlocker v5.8.3 Update\nDarsUnlocker v5.8.2 Update\n\n🔘What's new in version 5.7:\n 🔘Requires an internet connection.\n 🔘Sure, no viruses were detected.\n 🔘You can activate your antivirus now.\n 🔘Works without disconnecting from Wi-Fi.\n 🔘The internet connection problem was solved after closing DarsUnlocker.\n 🔘It does not remove the \"host\", it is not necessary to completely uninstall.\n 🔘All expired accounts now have 30 days of validity again.\n 🔘What's new in version 5.7:\n 🔘Requires an Internet connection.\n 🔘Safe; no viruses detected.\n 🔘You can now re-enable your antivirus.\n 🔘Works without needing to disconnect from Wi-Fi.\n 🔘Fixed an issue with Internet connectivity occurring after closing DarsUnlocker.\n 🔘Does not remove the \"host\" file; a full uninstallation is not required.\n 🔘All expired accounts are now valid again for 30 days.",
-      "downloads": 1190,
+      "downloads": 1192,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
-      "lastModified": 1796955160569,
-      "link": "https://www.mediafire.com/file/avw9d3xeyka2too/DarsUnlocker-Setup-V5.8.6.exe/file",
+      "lastModified": 1796994232372,
+      "link": "https://www.mediafire.com/file/57eiq3wf0i7p71t/DarsUnlocker-Setup-V5.8.5+(1).exe/file",
       "links": [
+        {
+          "label": "DarsUnlocker v5.8.5 Update FREE Server FIX",
+          "urls": [
+            {
+              "password": "",
+              "url": "https://www.mediafire.com/file/57eiq3wf0i7p71t/DarsUnlocker-Setup-V5.8.5+(1).exe/file"
+            }
+          ]
+        },
         {
           "label": "DarsUnlocker+UnlockTool v5.8.6 Setup+loader",
           "urls": [
@@ -1879,10 +1888,6 @@
           "urls": [
             {
               "password": "",
-              "url": "https://www.mediafire.com/file/703wf7g1fvg2lz7/DarsUnlocker-Setup-V5.8.5.exe/file"
-            },
-            {
-              "password": "",
               "url": "https://u.pcloud.link/publink/show?code=XZqz1DJZ55kKtzbklCyMHaJnk8BM9hMBbNcLbtGWygzd2T7jgAbk"
             },
             {
@@ -1896,6 +1901,10 @@
             {
               "password": "",
               "url": "https://mega.nz/file/SfQBlQRI#u__LHlK5prk_jJRnGILLnQZYt4mHD5Imt8fcJUnDBkA"
+            },
+            {
+              "password": "",
+              "url": "https://www.mediafire.com/file/703wf7g1fvg2lz7/DarsUnlocker-Setup-V5.8.5.exe/file"
             }
           ]
         },
@@ -2153,7 +2162,7 @@
       "password": "",
       "publishUrl": "darsunlocker-bypass-loader",
       "published": true,
-      "size": "294.6 MB",
+      "size": "75.21 MB",
       "unrarPassword": ""
     },
     "f_mujobdrp_a0kyiu1lb": {
@@ -3026,7 +3035,7 @@
       ],
       "createdAt": 1791718921174,
       "description": "TSM PRO Edition 2026 Free BY GSMXTEAM\nHow I Installed It\nThe first thing I noticed is that the tool does not come as a single installer. The setup is split across a few files. Here is the exact order I followed on my machine.\n\nI extracted the RAR file named “TSM Pro Edition Setup 2026.10.01.rar”.\nI right-clicked “TSM Pro Edition Setup 2026.10.01.exe” and chose “Run as administrator”.\nWindows Defender popped up a “Windows protected your PC” warning. I clicked “More info” and then “Run anyway” to continue.\nI followed the installer prompts until it finished.\nNext, I extracted a separate file named “TSM.rar”.\nInside that, I found “TSM.exe”. I copied it.\nI opened the install folder (on my PC it was C:\\Program Files (x86)\\TSM PRO Edition) and pasted “TSM4.exe” there, overwriting the existing file.\nI ran the copied “TSM4.exe”.\nIn the small loader window, I clicked “Run As Old”. The main TSM PRO EDITION window opened right after.\nThe Defender warning is normal for this type of tool. I did not hit any errors during the install itself.\n\nhttps://www.facebook.com/groups/gsm.x.zone",
-      "downloads": 2406,
+      "downloads": 2407,
       "folderId": "f_mqem4hgx_hjv5ht0dl",
       "isLink": false,
       "lastModified": 1792059487275,
@@ -11812,7 +11821,7 @@
       ],
       "createdAt": 1793624654972,
       "description": "Shelby Recovery Tool v3.0.1.0 Download for Windows\n🚀 Shelby Recovery Tool V3.0.1.0 Released!\n\n🛠 Shelby Recovery Tool is an open-source Windows utility for MediaTek device flashing and recovery. It supports Preloader and BROM modes and uses the Antumbra backend for flashing operations.\n\n🔥 Features:\n\n✅ MediaTek Preloader & BROM support\n✅ Scatter firmware loading\n✅ Firmware flashing and partition management\n✅ Custom Download Agent selection\n✅ ADB & Fastboot integration\n✅ Device information and connection detection\n✅ Operation logs and process control\n✅ Portable Windows application\n\n⚠️ Note: The tool is still under development. Some devices may not connect properly, and certain functions may not work as expected. Use the correct firmware for your device and back up important data before flashing.\n\n💻 Platform: Windows\n📌 Version: V3.0.1.0\n👨‍💻 Developer: Shelby\n🔓 Status: Open Source",
-      "downloads": 103,
+      "downloads": 104,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1793681364852,
@@ -12194,7 +12203,7 @@
       ],
       "createdAt": 1793849093001,
       "description": "TSM Pro Edition [2026.11.22] Free.rar\nTSM-PRO EDITION v2026/11/22 FREE..\nInstructions:\n\n\n• Download the TSM-PRO EDITION tool v2026.11.22\n• Disable antivirus\n• Unzip the tool\n• I installed the TSM-PRO EDITION v2026.11.22.exe file\n• Copy the tsmloade.exe file and paste it to the path where the TSM-PRO EDITION v2026.11.22 tool was installed\n• Run the tsmloade.exe file as administrator\n• Run the Tsm pro edition 2026.11.22 shortcut on the desktop as administrator\n• Enter any username and password.\n• Enjoy the TSM-PRO EDITION v2026.11.22 tool\nTSM Pro 2026 Blackman V2 Loader Free Download . Risk own for viras.",
-      "downloads": 1279,
+      "downloads": 1281,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795400097735,
@@ -15616,44 +15625,88 @@
       "unrarPassword": ""
     },
     "f_mxiz2zh5_eo3ct6ymk": {
-      "name": "GSM Multi FRP Tool V2.0+Keygen Free",
-      "folderId": "f_mpcgjkt0_nqa98ro9k",
-      "size": "22.4 MB",
       "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjS6Qk6pOAW_tnWn-QdTdsObLGikRk7vzUUSeuYCavWbvRc-eTtr1VW4z9Le7hUYNLBzpROIY5PAG0R2fRUR0vGGtWE6G_6sqSb8tSl6b8nxp_w61BMr3gKuUnAawVrZoNIsj5nsk9NmA3OIrvI9DRrH8Fog5ipYCFmghrRTFVT3oBWwjyAM9tz7JySuEX9/w640-h360/GSM%20Multi%20FRP%20Tool%20V2.0+Keygen%20Free.png",
       "covers": [
         "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjS6Qk6pOAW_tnWn-QdTdsObLGikRk7vzUUSeuYCavWbvRc-eTtr1VW4z9Le7hUYNLBzpROIY5PAG0R2fRUR0vGGtWE6G_6sqSb8tSl6b8nxp_w61BMr3gKuUnAawVrZoNIsj5nsk9NmA3OIrvI9DRrH8Fog5ipYCFmghrRTFVT3oBWwjyAM9tz7JySuEX9/w640-h360/GSM%20Multi%20FRP%20Tool%20V2.0+Keygen%20Free.png"
       ],
-      "password": "",
-      "unrarPassword": "",
-      "loginUsername": "",
-      "loginPassword": "",
-      "publishUrl": "gsm-multi-frp-tool-v20keygen-free",
+      "createdAt": 1796992744217,
       "description": "GSM Multi FRP Tool V2.0+Keygen Free Download. \nKey Features of GSM Multi FRP Tool v2.0\nBased on the tool's main interface, v2.0 is organized into five dedicated service tabs:\n\nADB FRP (Android 5 to 11)\n\nUSB Auto-Detection: Automatically monitors connected devices and lists them in the Device Detection dropdown.\nDevice Controls: Includes Scan Devices and Restart ADB buttons for quick troubleshooting.\nLive Device Info: Displays key hardware details before running any operation, including Model, SDK, Brand, Android Version, and Serial Number.\nOne-Click Operation: Features a dedicated RUN FRP BYPASS action button.\nReboot Utilities: Quick reboot options including Reboot Normal, Reboot Recovery, and Reboot.\nMTK FRP (BROM / META)\n\nDedicated tab for MediaTek-powered smartphones using BROM and META modes.\nSAMSUNG\n\nDedicated tab tailored for Samsung FRP operations.\nFASTBOOT\n\nSupports servicing tasks over Fastboot mode for compatible Android devices.\nQUALCOMM EDL (9008)\n\nDedicated module for Qualcomm devices connected in EDL 9008 mode.\nBuilt-in Helper Tabs (Log, Guide & Models)\nOn the right side of the main workspace, technicians get three quick-access panels:\n\nLOG: Displays real-time USB detection status, ADB initialization, and step-by-step execution feedback.\nGUIDE: Built-in instructions to help technicians follow the right connection method.\nMODELS: Quick reference list for supported devices.\nHow to Use the ADB FRP Module (Step-by-Step)\nLaunch GSM Multi FRP Tool v2.0 on your Windows PC.\nStay on the ADB FRP tab (active by default).\nConnect your Android device (Android 5–11) via USB with ADB enabled.\nWait for USB auto-detection, or click Scan Devices (use Restart ADB if the device does not appear).\nVerify the detected Model, Brand, Android version, SDK, and Serial details.\nClick RUN FRP BYPASS and monitor progress in the LOG window.\nOnce finished, use Reboot Normal or Reboot Recovery as needed.\nReseller & Admin License Panel (HWID Keygen)\nGSM Multi FRP Tool v2.0 also comes with a dedicated License Keygen (Admin / Reseller Panel) for managing customer activations securely using Hardware ID (HWID) binding:\n\nHWID-Locked Licensing: Paste the customer's Hardware ID (HWID) to generate a device-specific activation key.\nFlexible Validity Presets: One-click license generation for 1 Month, 2 Months, 3 Months, 6 Months, 12 Months, or LIFETIME.\nCustom Duration Support: Enter any specific number of Custom days (e.g., 30 days) and click Generate (custom).\nEasy Management: Includes a one-click Copy button for the generated key and a Generated Keys Log panel to keep track of issued licenses.",
-      "downloads": 0,
-      "link": "https://www.mediafire.com/file/lkpf5avt6xboyg6/GSM+Multi+FRP+Tool+v2.0+keygen.rar/file",
+      "downloads": 2,
+      "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
-      "published": true,
+      "lastModified": 1796992744217,
+      "link": "https://www.mediafire.com/file/lkpf5avt6xboyg6/GSM+Multi+FRP+Tool+v2.0+keygen.rar/file",
       "links": [
         {
           "label": "GSM Multi FRP Tool V2.0+Keygen Free",
           "urls": [
             {
-              "url": "https://www.mediafire.com/file/lkpf5avt6xboyg6/GSM+Multi+FRP+Tool+v2.0+keygen.rar/file",
+              "password": "",
+              "url": "https://www.mediafire.com/file/lkpf5avt6xboyg6/GSM+Multi+FRP+Tool+v2.0+keygen.rar/file"
+            },
+            {
+              "password": "",
+              "url": "https://u.pcloud.link/publink/show?code=XZaFKDJZe5gmVzJ2ceyg4kGfuGUU2H29Qxg5lg8mJiAy5uAmQHQJ"
+            },
+            {
+              "password": "",
+              "url": "https://1024terabox.com/s/1C1qE3CU-4ykmbxnkvTbPWQ"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "GSM Multi FRP Tool V2.0+Keygen Free",
+      "password": "",
+      "publishUrl": "gsm-multi-frp-tool-v20keygen-free",
+      "published": true,
+      "size": "22.4 MB",
+      "unrarPassword": ""
+    },
+    "f_mxj0n2xw_60ur1g4fx": {
+      "name": "UPort Monitor V2.0 GSMSANJOY",
+      "folderId": "f_mp6svh7k_05u4ub0r8",
+      "size": "450 KB",
+      "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1dsEqCwHLpoAtBkhgJBnn5aIwBehGxUR2P0EkWbtvxUkBg4RiBVL0n8FZYGtTqZyDYHsQlp7M5M97s31XqWant5_IX5u5Qg58e8RNUqaQcGxpMaHvw_PcaUhI5EzCk2u6M0vaG_bUE20iM1BaYBaIkxwWfFgsrDVDXuTlOc97EllYBIRg9e3nK5G00NZf/w640-h360/UPort%20Monitor%20V2.0%20GSMSANJOY.png",
+      "covers": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1dsEqCwHLpoAtBkhgJBnn5aIwBehGxUR2P0EkWbtvxUkBg4RiBVL0n8FZYGtTqZyDYHsQlp7M5M97s31XqWant5_IX5u5Qg58e8RNUqaQcGxpMaHvw_PcaUhI5EzCk2u6M0vaG_bUE20iM1BaYBaIkxwWfFgsrDVDXuTlOc97EllYBIRg9e3nK5G00NZf/w640-h360/UPort%20Monitor%20V2.0%20GSMSANJOY.png"
+      ],
+      "password": "",
+      "unrarPassword": "",
+      "loginUsername": "",
+      "loginPassword": "",
+      "publishUrl": "uport-monitor-v20-gsmsanjoy",
+      "description": "UPort Monitor V2.0 GSMSANJOY\nTested By Me \n• Instant USB connect and disconnect popups\n• Qualcomm EDL 9008, MediaTek and Spreadtrum (SPD) port detection\n• DFU, Recovery and Fastboot mode detection\n• Real device names from a built-in vendor and model database\n• COM port number shown on the popup\n• Role tags: ADB, MTP, Modem, Fastboot and more\n• Driver problem and \"Not recognized\" alerts with fix hints\n• Popup shows again when the driver or mode changes\n• Windows hardware sounds, plus a special chime for flashing modes\n• F5 list of all connected devices, sortable, with Copy All Names\n• Tray menu: pause alerts, mute sound, HTML log\n• Auto-start with Windows\n• Dark card design with smooth animations",
+      "downloads": 0,
+      "link": "https://github.com/sanjoy944/frp/raw/refs/heads/main/UPort-Monitor-V2.0-GSMSANJOY.rar",
+      "isLink": false,
+      "published": true,
+      "links": [
+        {
+          "label": "UPort Monitor V2.0 File",
+          "urls": [
+            {
+              "url": "https://github.com/sanjoy944/frp/raw/refs/heads/main/UPort-Monitor-V2.0-GSMSANJOY.rar",
               "password": ""
             },
             {
-              "url": "https://u.pcloud.link/publink/show?code=XZaFKDJZe5gmVzJ2ceyg4kGfuGUU2H29Qxg5lg8mJiAy5uAmQHQJ",
+              "url": "https://www.mediafire.com/file/ywqjyk1enfuj2cn/UPort-Monitor-V2.0-GSMSANJOY.rar/file",
               "password": ""
             },
             {
-              "url": "https://1024terabox.com/s/1C1qE3CU-4ykmbxnkvTbPWQ",
+              "url": "https://u.pcloud.link/publink/show?code=XZvQKDJZm4KXfi5eAKFjwYlScFyd0QkWk7EIEcSa7hzge8wObzzp",
+              "password": ""
+            },
+            {
+              "url": "https://1024terabox.com/s/14H3XEoyA_I5B-FWHOSSN3w",
               "password": ""
             }
           ]
         }
       ],
-      "createdAt": 1796992744217,
-      "lastModified": 1796992744217
+      "createdAt": 1796995361444,
+      "lastModified": 1796995361444
     }
   },
   "images": {
@@ -15749,7 +15802,7 @@
   },
   "_meta": {
     "label": "",
-    "createdAt": "2026-12-11T12:40:41.235Z",
+    "createdAt": "2026-12-11T13:22:47.187Z",
     "version": "2.0",
     "sections": 4
   }
