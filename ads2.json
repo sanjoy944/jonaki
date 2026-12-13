@@ -15898,48 +15898,89 @@
       "unrarPassword": ""
     },
     "f_mxlcww6g_a12iyv8e3": {
-      "name": "ADB INFO CHACKER v1.1.0 FREE",
-      "folderId": "f_mp6sjxdd_c186cvizt",
-      "size": "66.2 MB",
       "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihpZz_xNs2JXqTyty7AcGcnQAiTjM1owz_b1KSxnUIEJQWneCcbMqGwVHgJzpjdRg4DEE2s486or3MkepLur85DLUEp8ORpGAqwuJZUTyuokavWZtEUKM-DX7ZdVGHlqBP6xv_GXftVUSitgU3j6eeekRZ8rHwGloeMOvJvGt9ZbZX6Ho13mRJM4WnNpk/w640-h360/ADB%20INFO%20CHACKER%20v1.1.0%20FREE.png",
       "covers": [
         "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihpZz_xNs2JXqTyty7AcGcnQAiTjM1owz_b1KSxnUIEJQWneCcbMqGwVHgJzpjdRg4DEE2s486or3MkepLur85DLUEp8ORpGAqwuJZUTyuokavWZtEUKM-DX7ZdVGHlqBP6xv_GXftVUSitgU3j6eeekRZ8rHwGloeMOvJvGt9ZbZX6Ho13mRJM4WnNpk/w640-h360/ADB%20INFO%20CHACKER%20v1.1.0%20FREE.png"
       ],
-      "password": "",
-      "unrarPassword": "",
-      "loginUsername": "",
-      "loginPassword": "",
-      "publishUrl": "adb-info-chacker-v110-free",
+      "createdAt": 1797136906984,
       "description": "ADB INFO CHACKER v1.1.0 FREE\n=====================================================\n  ADB INFO CHACKER v1.1.0 FREE\n  Mobile ADB Mode All Information Checker  v1.1.0\n=====================================================\n\nWHAT IS THIS?\n-------------\nA Windows tool that reads ALL information from any Android\nphone or tablet connected in ADB mode:\n\n  - DEVICE     : Model, brand, Android version, build number,\n                 security patch, fingerprint, bootloader,\n                 baseband, serial number, Android ID, root check\n  - BATTERY    : Level, health, status, temperature, voltage,\n                 power source, technology\n  - NETWORK    : Operator, SIM state, WiFi IP/MAC, mobile data,\n                 airplane mode, Bluetooth MAC, IMEI (SIM 1 + SIM 2),\n                 phone number\n  - STORAGE    : Internal storage size/used/free, RAM total/used\n  - CPU        : SoC / chipset, cores, max frequency, GPU renderer,\n                 kernel version, ABI\n  - APPS       : All user apps + system apps, with search,\n                 app details and export\n\nNEW IN v1.1.0\n-------------\n  - COLORFUL HOME PAGE with quick action buttons and info\n    cards that open each section with one click\n  - INSTALL APK / XAPK: install local .apk and .xapk/.apkm\n    files from your PC to the phone (drag and drop supported,\n    split APKs installed together, OBB files pushed\n    automatically, helpful error explanations)\n  - EXPORT COLORFUL PDF REPORT: full device info in a styled\n    PDF with colored section cards, stat tiles, the app icon,\n    page numbers and the GSMSANJOY.com footer\n\nEXTRA TOOLS\n-----------\n  - Reboot Device (System / Recovery / Bootloader-Fastboot)\n  - Screenshot phone screen and save as PNG on PC\n  - Open live ADB shell window\n  - Start / Kill ADB server\n  - Export ALL info to TXT (with full getprop dump)\n  - Export colorful PDF report\n\nHOW TO USE APK / XAPK INSTALLER\n-------------------------------\n1. Open the \"Install APK\" tab.\n2. Drag and drop your .apk / .xapk files (or press Browse).\n3. Press INSTALL TO DEVICE.\n   - .apk        -> installed with adb install\n   - .xapk/.apkm -> extracted automatically, all split APKs\n                    installed with install-multiple, OBB files\n                    pushed to /sdcard/Android/obb/<package>/\n   - Multiple files are installed one by one with a report.\n\nHOW TO RUN\n----------\n1. Just double-click  ADB_Info_Chacker_GSMSANJOY.com.exe\n   (No installation needed - everything is packed inside.\n    Works on Windows 10 and Windows 11, 64-bit.)\n\n2. The tool finds adb.exe on your PC automatically\n   (PATH, C:\\adb, C:\\platform-tools, Android SDK folder, etc.).\n   If it is not found: press \"Auto Find\" or \"Browse...\" and\n   select your adb.exe file. The path is saved automatically.\n\n3. Connect your phone with a USB cable.\n   On the phone: Settings > Developer Options > USB Debugging = ON\n   When the \"Allow USB debugging?\" popup appears, tap Allow.\n\n4. Select your device and press \"GET ALL INFO\".\n\nNOTES\n-----\n- The exe is not digitally signed, so Windows SmartScreen may\n  show a warning. Press \"More info\" > \"Run anyway\".\n- IMEI can only be read on Android 5-9. Android 10+ blocks IMEI\n  via ADB for security - the tool will tell you to dial *#06#\n  on the phone in that case. Dual-SIM phones: dial *#06# shows\n  both IMEIs.\n- XAPK install needs a recent platform-tools version\n  (adb install-multiple). If install fails, update adb.\n- Phone number is only shown when the SIM reports it.\n- Use this tool only on devices you own or have permission\n  to inspect.\n\nFILES",
       "downloads": 0,
-      "link": "https://www.mediafire.com/file/8xvvmsvpuyubnol/ADB+INFO+CHACKER+v1.1.0+FREE.rar/file",
+      "folderId": "f_mp6sjxdd_c186cvizt",
       "isLink": false,
-      "published": true,
+      "lastModified": 1797136906984,
+      "link": "https://www.mediafire.com/file/8xvvmsvpuyubnol/ADB+INFO+CHACKER+v1.1.0+FREE.rar/file",
       "links": [
         {
           "label": "ADB INFO CHACKER v1.1.0 FREE",
           "urls": [
             {
-              "url": "https://www.mediafire.com/file/8xvvmsvpuyubnol/ADB+INFO+CHACKER+v1.1.0+FREE.rar/file",
-              "password": ""
+              "password": "",
+              "url": "https://www.mediafire.com/file/8xvvmsvpuyubnol/ADB+INFO+CHACKER+v1.1.0+FREE.rar/file"
             },
             {
-              "url": "https://u.pcloud.link/publink/show?code=XZfctDJZi8RT1T5S1ymICx4yHjag9BGu4dve4F45k87tqW8LWvNV",
-              "password": ""
+              "password": "",
+              "url": "https://u.pcloud.link/publink/show?code=XZfctDJZi8RT1T5S1ymICx4yHjag9BGu4dve4F45k87tqW8LWvNV"
             },
             {
-              "url": "https://www.dropbox.com/scl/fi/9s7453fl6f7s85cibrayd/ADB-INFO-CHACKER-v1.1.0-FREE.rar?rlkey=op3ubrxyhwfpk3m8dde6sjkf8&st=issqacpa&dl=0",
-              "password": ""
+              "password": "",
+              "url": "https://www.dropbox.com/scl/fi/9s7453fl6f7s85cibrayd/ADB-INFO-CHACKER-v1.1.0-FREE.rar?rlkey=op3ubrxyhwfpk3m8dde6sjkf8&st=issqacpa&dl=0"
             },
             {
-              "url": "https://1024terabox.com/s/1a0_uejDg5xeGpO0a6-s_1g",
+              "password": "",
+              "url": "https://1024terabox.com/s/1a0_uejDg5xeGpO0a6-s_1g"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "ADB INFO CHACKER v1.1.0 FREE",
+      "password": "",
+      "publishUrl": "adb-info-chacker-v110-free",
+      "published": true,
+      "size": "66.2 MB",
+      "unrarPassword": ""
+    },
+    "f_mxldgi08_3rspajjih": {
+      "name": "KnoxStop v1.1 FREE APK",
+      "folderId": "f_mp6sihua_qn9c5cpoh",
+      "size": "900 Mb",
+      "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYgaRnkCRrflblcekibwZtzue6TCPDMcgxdqyTZJ8pZ7qzFOnuHPDIwUpuREhO3um9Juld6MS1DQKgBO824PLPHOd9oUaaYxqNvGmpCp-rllDlHfkgNVT2mpY8Aaw4Kk1Dt7YySlZPuvlVgto2VdNQIIfDwxKzSgpTRueCkK4RUiXeRhLEtAsAWJe9SVQ/w640-h320/KnoxStop%20v1.1%20FREE%20APK%20Download.jpg",
+      "covers": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYgaRnkCRrflblcekibwZtzue6TCPDMcgxdqyTZJ8pZ7qzFOnuHPDIwUpuREhO3um9Juld6MS1DQKgBO824PLPHOd9oUaaYxqNvGmpCp-rllDlHfkgNVT2mpY8Aaw4Kk1Dt7YySlZPuvlVgto2VdNQIIfDwxKzSgpTRueCkK4RUiXeRhLEtAsAWJe9SVQ/w640-h320/KnoxStop%20v1.1%20FREE%20APK%20Download.jpg"
+      ],
+      "password": "",
+      "unrarPassword": "",
+      "loginUsername": "",
+      "loginPassword": "",
+      "publishUrl": "knoxstop-v11-free-apk",
+      "description": "KnoxStop v1.1 FREE APK Download.",
+      "downloads": 0,
+      "link": "https://mega.nz/file/noImyJIB#j4oPTPQE6RHbHNoSLeQQggbVDVdWSfVnvV4xUyx8TzM",
+      "isLink": false,
+      "published": true,
+      "links": [
+        {
+          "label": "KnoxStop v1.1 APK",
+          "urls": [
+            {
+              "url": "https://mega.nz/file/noImyJIB#j4oPTPQE6RHbHNoSLeQQggbVDVdWSfVnvV4xUyx8TzM",
+              "password": ""
+            }
+          ]
+        },
+        {
+          "label": "KnoxStop v1.1 Setup FREE",
+          "urls": [
+            {
+              "url": "https://mega.nz/file/zuYwgRoL#V2PUMlJGR1AbCilhNcQS3oM40k-Bau85VTMocqE007c",
               "password": ""
             }
           ]
         }
       ],
-      "createdAt": 1797136906984,
-      "lastModified": 1797136906984
+      "createdAt": 1797137821736,
+      "lastModified": 1797137821736
     }
   },
   "images": {
@@ -16035,7 +16076,7 @@
   },
   "_meta": {
     "label": "",
-    "createdAt": "2026-12-13T04:43:05.245Z",
+    "createdAt": "2026-12-13T04:57:08.871Z",
     "version": "2.0",
     "sections": 4
   }
