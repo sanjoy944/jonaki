@@ -7901,7 +7901,7 @@
       ],
       "createdAt": 1792669153806,
       "description": "Today, we introducing SamFw FRP Tool version 6.2\n\nMain function:\n\nRemove FRP with one click\nChange CSC with one click \nRemove FRP for new security patch (Aug 2022)\nRemove FRP paid method\nRead info, Factory reset, Reset FRP\nRemove FRP with one click\n\nConnect the phone to the PC, and install the Samsung driver if you have not yet installed\nGo to emergency call then type *#0*#\nClick Remove FRP on the Tool\nClick Accept USB debugging on the phone if it appears\nThe phone will finish and reboot after removing FRP\n\nMD5 SamFwTool.exe: 80661ebbd6e36e29e245a92bbe9108b8\n\nMD5 SamFwToolSetup_v6.2.zip: 8e86f089cb48b1601ee41fb83863df06",
-      "downloads": 20,
+      "downloads": 23,
       "folderId": "f_mppfc768_ya5wj6h2f",
       "isLink": false,
       "lastModified": 1794828373319,
@@ -14817,7 +14817,7 @@
       ],
       "createdAt": 1796190279891,
       "description": "GSM ORO KG Tool v6.3.2026 FREE GSM ORO KG Tool v6.3.2026 – Latest Version Download .\n\nHow to Install GSM ORO KG Tool v6.3.2026\nThe installation process is simple. Follow these steps to open the program on your Windows PC.\n\nFirst, download the GSM ORO KG Tool files from the download link provided below.\nExtract the downloaded files using WinRAR or 7-Zip.\nOpen the extracted folder named “GSM ORO KG TOOL”.\nFind the file named “GSM ORO KG TOOL.exe”.\nRight-click the EXE file and select “Run as administrator”.\nWait for the login window to open.\nEnter the following login details:Username: GSMYOGESHPassword: GSMYOGESH\nClick the Login button.\nOnce logged in, the program will open, and you can start using the available options.\nGSM ORO KG Tool v6.3.2026 – Full Features\nThe program has separate tabs for different mobile platforms. Here is the complete list of available options.\n\n1. Samsung\nDownload Mode\n\nDetect Device\nRead Info\nAdvanced Info\nFRP Erase (New)\nFRP Erase (Old-1)\nFRP Erase (Old-2)\nFactory Reset\nFix Softbrick\nMTP\n\nRead Info\nEnable ADB\nSamsung FRP Remove Android 16 [2025]\nSam KGBypass 2025\nFactory Reset\nEnter Download Mode\nSamsung MTP Format\nExynos – Odin Mode FRP Remove\n\nEnable ADB\nAuto-Bypass\nRemove FRP\nMDM\n\nSamsung KG Locked to Active 2025\nRemove MDM New Sec 2025 Android 14-16\nRemove MDM By App 2025\nKG Bypass All OS 2026\nRemove MDM Android\nKG Active to Official All\nKG Locked to Active\nKG2025 DNS Method 1\nSamsung KG Active OS\nKG Broken Bypass 1\nKG Broken Bypass 2\nSamsung KG Bypass OS 14\nKG Bypass OS 12-13-14\nKG Broken Bypass 3\nMDM Relock Fix\nKnox Bypass Old\nMTK – Download Mode Engine\n\nReset FRP MTK (Download Mode)\nRead Info (Download Mode)\nReboot Normal\nKG – App Key Generator\n\nGenerate KG App Key (2 Credits)\nCopy Key\n2. Spreadtrum\nMDM / ADB\n\nSync Device\nNew Security 2025\nNew Security 2024 Method 1\nTecno New Security Method 2\nRemove Plugin / Scorpio Method\nAll Blackscreen Remove MDM Remotely\nAll Blackscreen Remove MDM Method 1\nBlack MDM Remove Method 2\nTecno MDM Relock Fix\nDelete | Uninstall | Security Plugin\nFix Google Play Install\nAndroid 15 Auto Restart Fix\nFix SMS Navigation\nDisable Factory Reset\nFix DNS (NiceUnlocker)\nRestore DNS (Default / Off)\nSPD Service",
-      "downloads": 77,
+      "downloads": 79,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1796300808439,
@@ -15531,28 +15531,46 @@
       "unrarPassword": ""
     },
     "f_mxgxylxu_12feelz8f": {
-      "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifLV8T1uHJbJqCvXz7CJFWuZiV6cLewbDlVeq2cDcOexuB9QPKugcNB9SWKzBlUPo7cYucdpANx6cVq9ZTe9Fr_yTUw1ksTHK2teoi0OBh5wdCSlTbrnOz12pvP6PIXptsF4T2Ttke-Jo4jmtTdkUidVEXYFbFaqLGFyeWmzevlFvwuBDqGVkqmkNmgmrV/w640-h360/HaaFedk%20Gsm%20Tool%20V7%20Download.jpeg",
+      "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqJ6LpaRjparpNfR7MrSrSEbQ00sivKg-5oqULTItYOwFDiScy_TSiI_HBxmsxPTlUU3WDIK-tKvLTn0wwhe_R9gz66EPXTxxM5NKnye8VDj7uqNJySUIED4_vs7jPnh6B6J_6zn6Kalm58oJiVlOQKTjC_Wn_jsvvg-EjBaRBS11x-AmLIINVYy4Glrs/w640-h362/HaaFedk%20GSM%20v7.2.0%20Free%20.jpg",
       "covers": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqJ6LpaRjparpNfR7MrSrSEbQ00sivKg-5oqULTItYOwFDiScy_TSiI_HBxmsxPTlUU3WDIK-tKvLTn0wwhe_R9gz66EPXTxxM5NKnye8VDj7uqNJySUIED4_vs7jPnh6B6J_6zn6Kalm58oJiVlOQKTjC_Wn_jsvvg-EjBaRBS11x-AmLIINVYy4Glrs/w640-h362/HaaFedk%20GSM%20v7.2.0%20Free%20.jpg",
         "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifLV8T1uHJbJqCvXz7CJFWuZiV6cLewbDlVeq2cDcOexuB9QPKugcNB9SWKzBlUPo7cYucdpANx6cVq9ZTe9Fr_yTUw1ksTHK2teoi0OBh5wdCSlTbrnOz12pvP6PIXptsF4T2Ttke-Jo4jmtTdkUidVEXYFbFaqLGFyeWmzevlFvwuBDqGVkqmkNmgmrV/w640-h360/HaaFedk%20Gsm%20Tool%20V7%20Download.jpeg"
       ],
       "createdAt": 1796869928082,
-      "description": "HaaFedk Gsm Tool V7 Download\nDevice compatibility is one of the most important considerations before using any mobile servicing application. HaaFedk's official website maintains separate categories for several smartphone manufacturers and chipset-related resources. However, the existence of a brand category does not mean that every model from that manufacturer is supported by every tool function.\n\nThe following manufacturers appear in the official website's firmware and resource categories:\n\nSamsung: Selected Galaxy smartphones and firmware resources.\nXiaomi: Selected Xiaomi and related Android device resources.\nOPPO: Firmware and software-related resources for supported models.\nVivo: Device firmware and servicing resources.\nRealme: Selected Android smartphone resources.\nInfinix: Firmware and software-related resources.\nTECNO: Firmware and mobile servicing resources.\nitel: Selected budget smartphone resources.\nNokia: Firmware-related resources for supported devices.\nMotorola: Selected firmware and software resources.\nOnePlus: Firmware resources for supported models.\nLG: Selected legacy smartphone resources.\nGoogle Pixel: Firmware resources for supported devices.\nHuawei: Selected firmware and device resources.\nSymphony: Firmware and software-related resources.\nThis list describes manufacturer categories available on the developer's website, not a verified list of phones supported by every V7 module. Before connecting a device, check its exact model number, chipset, Android version, and the compatibility information supplied by the relevant module.\n\nHaaFedk Gsm Tool V7 Latest Version Information\nBefore downloading the application, it is useful to understand the version information available from the developer's website.\n\nTool Name: HaaFedk GSM Tool\nOfficially listed version: V7.0.0\nDeveloper: Haafedk GSM Team\nApplication Type: Windows mobile servicing utility\nOfficial release date: October 2, 2025\nPublished file size: Approximately 444 MB\nLicense information: Advertised as free\nActivation: Serial registration through the official portal\nPrimary purpose: Mobile servicing and software-related maintenance\nOfficial website: haafedkgsm.com",
-      "downloads": 14,
+      "description": "HaaFedk GSM v7.2.0 Free Download\nHaaFedk Gsm Tool V7 Download\nDevice compatibility is one of the most important considerations before using any mobile servicing application. HaaFedk's official website maintains separate categories for several smartphone manufacturers and chipset-related resources. However, the existence of a brand category does not mean that every model from that manufacturer is supported by every tool function.\n\nThe following manufacturers appear in the official website's firmware and resource categories:\n\nSamsung: Selected Galaxy smartphones and firmware resources.\nXiaomi: Selected Xiaomi and related Android device resources.\nOPPO: Firmware and software-related resources for supported models.\nVivo: Device firmware and servicing resources.\nRealme: Selected Android smartphone resources.\nInfinix: Firmware and software-related resources.\nTECNO: Firmware and mobile servicing resources.\nitel: Selected budget smartphone resources.\nNokia: Firmware-related resources for supported devices.\nMotorola: Selected firmware and software resources.\nOnePlus: Firmware resources for supported models.\nLG: Selected legacy smartphone resources.\nGoogle Pixel: Firmware resources for supported devices.\nHuawei: Selected firmware and device resources.\nSymphony: Firmware and software-related resources.\nThis list describes manufacturer categories available on the developer's website, not a verified list of phones supported by every V7 module. Before connecting a device, check its exact model number, chipset, Android version, and the compatibility information supplied by the relevant module.\n\nHaaFedk Gsm Tool V7 Latest Version Information\nBefore downloading the application, it is useful to understand the version information available from the developer's website.\n\nTool Name: HaaFedk GSM Tool\nOfficially listed version: V7.0.0\nDeveloper: Haafedk GSM Team\nApplication Type: Windows mobile servicing utility\nOfficial release date: October 2, 2025\nPublished file size: Approximately 444 MB\nLicense information: Advertised as free\nActivation: Serial registration through the official portal\nPrimary purpose: Mobile servicing and software-related maintenance\nOfficial website: haafedkgsm.com",
+      "downloads": 15,
       "folderId": "f_mp6sihua_qn9c5cpoh",
       "isLink": false,
-      "lastModified": 1796869928082,
-      "link": "https://drive.google.com/file/d/1swVqqZ0Wbu_6XiEO4zcD4GyZukF2d_b2/view",
+      "lastModified": 1797223509251,
+      "link": "https://www.mediafire.com/file/hg2mly2hl766glx/HaaFedK+GSM+v7.2.0.0+Gsmsanjoy.com.rar/file",
       "links": [
+        {
+          "label": "HaaFedk GSM v7.2.0 Free",
+          "urls": [
+            {
+              "url": "https://www.mediafire.com/file/hg2mly2hl766glx/HaaFedK+GSM+v7.2.0.0+Gsmsanjoy.com.rar/file",
+              "password": ""
+            },
+            {
+              "url": "https://1024terabox.com/s/1ZCYQiitbkB6XnQoebKTVkA",
+              "password": ""
+            },
+            {
+              "url": "https://disk.yandex.com/d/ix9pvJ0l85UYzQ",
+              "password": ""
+            }
+          ]
+        },
         {
           "label": "HaaFedk Gsm Tool V7",
           "urls": [
             {
-              "password": "",
-              "url": "https://drive.google.com/file/d/1swVqqZ0Wbu_6XiEO4zcD4GyZukF2d_b2/view"
+              "url": "https://drive.google.com/file/d/1swVqqZ0Wbu_6XiEO4zcD4GyZukF2d_b2/view",
+              "password": ""
             },
             {
-              "password": "",
-              "url": "https://www.mediafire.com/file/i4b3le737szgdcz/HaaFedk-Gam-v7-full_WHH.rar/file"
+              "url": "https://www.mediafire.com/file/i4b3le737szgdcz/HaaFedk-Gam-v7-full_WHH.rar/file",
+              "password": ""
             }
           ]
         }
@@ -15563,7 +15581,7 @@
       "password": "",
       "publishUrl": "haafedk-gsm-tool",
       "published": true,
-      "size": "325mb",
+      "size": "414 Mb",
       "unrarPassword": ""
     },
     "f_mxgy7113_b3i8bn4pi": {
@@ -16050,52 +16068,52 @@
       "unrarPassword": ""
     },
     "f_mxmr6j8b_z4h56p9c2": {
-      "name": "NetMonitor V2 GsmSanjoy",
-      "folderId": "f_mp6svh7k_05u4ub0r8",
-      "size": "620 kb",
       "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifWZCd1fijs629nRSPAKX0XaO3s-pXhhCzpnujqjKk7lNnSoCDoohmgAUWzlFlirZlWmvOpk5ea4BZtTzOCiE19ZSHA333fhOs69WW5PjRTwaBMuui0MbZ3aZb4HreiDGE6NiGpO0nwuafHUhzvDxtUP1sbWz2qz73gZSxxyLbbgo60oBo0zBMu3sPvys/w640-h358/NetMonitor%20V2%20GsmSanjoy.jpg",
       "covers": [
         "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifWZCd1fijs629nRSPAKX0XaO3s-pXhhCzpnujqjKk7lNnSoCDoohmgAUWzlFlirZlWmvOpk5ea4BZtTzOCiE19ZSHA333fhOs69WW5PjRTwaBMuui0MbZ3aZb4HreiDGE6NiGpO0nwuafHUhzvDxtUP1sbWz2qz73gZSxxyLbbgo60oBo0zBMu3sPvys/w640-h358/NetMonitor%20V2%20GsmSanjoy.jpg"
       ],
-      "password": "",
-      "unrarPassword": "",
-      "loginUsername": "",
-      "loginPassword": "",
-      "publishUrl": "netmonitor-v2-gsmsanjoy",
+      "createdAt": 1797221337563,
       "description": "============================================================\n  NetMonitor V2 GsmSanjoy  -  Network Traffic Monitor\n  Version 2.0.0  |  by www.Gsmsanjoy.com\n============================================================\n\nWHAT IS IT?\nA tiny, native Windows program that always runs in the\nbackground and shows your real-time internet download +\nupload speed in the taskbar window (right side, next to the\nclock / tray icons), with RGB animated colors and today's\ntotal traffic.\n\nFILES\n  NetMonitor_V2_GsmSanjoy_x64.exe   - for 64-bit Windows (recommended)\n  NetMonitor_V2_GsmSanjoy_x86.exe   - for 32-bit Windows\n  (both are fully portable: no installation, no .NET, no extra DLLs)\n\nQUICK START\n1. Copy the exe to any folder (e.g. D:\\Tools\\NetMonitor\\).\n2. Run it. The speed appears immediately at the right side of\n   your taskbar, left of the notification area:\n\n      | 12.3 KB/s  | 1.2 KB/s  Today |45.6 MB |12.3 MB\n\n   (arrows shown: down-arrow = download, up-arrow = upload)\n\n3. Right-click the speed (or the tray icon) for all options.\n4. To start it with Windows: right-click > \"Start with Windows\".\n\nFEATURES\n- Real-time download + upload speed in the taskbar window on\n  the right side, next to the notification area icon\n- RGB animated rainbow colors for download + upload speed\n  (switch off with right-click > \"RGB animated colors\" to use\n  the fixed colors from Options)\n- Display of today's total upload and download traffic with an\n  on/off option (right-click > \"Show today's total traffic\")\n- System tray icon with a live speed tooltip; the program\n  always runs in the background\n- Historical traffic statistics dialog: per-day list, last 7\n  days and this month totals, CSV export (double-click the\n  speed, or right-click > \"Historical traffic statistics...\")\n- Optional CPU / memory usage items and a 60-second speed\n  graph inside the taskbar window\n- \"Start with Windows\" option\n- Taskbar window background follows the Windows dark/light\n  theme automatically (a custom background color can be set in\n  Options)\n- Options for the saving location of the configuration files:\n  portable (exe folder) / AppData / custom folder\n- Adjustable monitoring interval (300 ms - 30 s)\n- Horizontal offset and vertical margin settings for the\n  taskbar window (also avoids overlap with Windows 11 widgets)\n- Taskbar window width adjusts dynamically to the shown items\n- Crash information is written to the log file (crash_log.txt)\n- \"Program is already running\" dialog when a second copy starts\n- Update log viewer inside About (\"Update log\" button)\n\nFIXES INCLUDED\n- Fixed the problem that the resolution changes may cause the\n  program crash (defensive repositioning + exception logging).\n- Fixed the problem that the vertical position of the taskbar\n  window was incorrect when the resolution changed.\n- Fixed the position of the taskbar window when the taskbar is\n  on the left or right side of the desktop.\n- The taskbar window re-appears automatically after Windows\n  Explorer restarts (TaskbarCreated handling).\n- Reinitialize connections after resuming from sleep mode,\n  resolving the issue where network speed could not be\n  retrieved after waking from sleep. Speed samples taken over\n  long time gaps are skipped, so no fake speed spikes appear\n  after wake.\n- Settings and traffic history are saved when Windows shuts\n  down or logs off.\n- Sleep mode friendly: monitoring timers are stopped while the\n  system is suspended.\n- No GPU usage (pure GDI rendering) and near-zero CPU load\n  (1 second monitoring interval) - no extra random CPU/GPU use.\n\nFILES CREATED AT RUNTIME\n  config.ini    - your settings (folder chosen in Options)\n  history.ini   - daily traffic history (last 90 days kept)\n  crash_log.txt - written only if an unexpected error occurs\nTo reset all settings: exit the program and delete config.ini.\n\nWINDOWS SMARTSCREEN / ANTIVIRUS NOTE\nThe exe is not digitally signed. On the first start Windows\nSmartScreen may show a warning - click \"More info\" and then\n\"Run anyway\". This is normal for unsigned tools.\n\nUNINSTALL\nRight-click the taskbar window > Exit, remove the \"Start with\nWindows\" setting, then delete the files.\n\nwebsite: www.Gsmsanjoy.com",
       "downloads": 0,
-      "link": "https://github.com/sanjoy944/frp/raw/refs/heads/main/NetMonitor_V2_GsmSanjoy.rar",
+      "folderId": "f_mp6svh7k_05u4ub0r8",
       "isLink": false,
-      "published": true,
+      "lastModified": 1797221337563,
+      "link": "https://github.com/sanjoy944/frp/raw/refs/heads/main/NetMonitor_V2_GsmSanjoy.rar",
       "links": [
         {
           "label": "NetMonitor V2 GsmSanjoy",
           "urls": [
             {
-              "url": "https://github.com/sanjoy944/frp/raw/refs/heads/main/NetMonitor_V2_GsmSanjoy.rar",
-              "password": ""
+              "password": "",
+              "url": "https://github.com/sanjoy944/frp/raw/refs/heads/main/NetMonitor_V2_GsmSanjoy.rar"
             },
             {
-              "url": "https://www.mediafire.com/file/xcuudgmgedubiei/NetMonitor_V2_GsmSanjoy.rar/file",
-              "password": ""
+              "password": "",
+              "url": "https://www.mediafire.com/file/xcuudgmgedubiei/NetMonitor_V2_GsmSanjoy.rar/file"
             },
             {
-              "url": "https://u.pcloud.link/publink/show?code=XZIxODJZ1rCucfoG0Dyh8FOAit1tMzxDH0jIJ66umzdpjwAIB0U8",
-              "password": ""
+              "password": "",
+              "url": "https://u.pcloud.link/publink/show?code=XZIxODJZ1rCucfoG0Dyh8FOAit1tMzxDH0jIJ66umzdpjwAIB0U8"
             },
             {
-              "url": "https://www.dropbox.com/scl/fi/bzowykr9nmikk1n95u7dg/NetMonitor_V2_GsmSanjoy.rar?rlkey=ynoxszseh40nbvj4ilstniwgr&st=arhd3u10&dl=0",
-              "password": ""
+              "password": "",
+              "url": "https://www.dropbox.com/scl/fi/bzowykr9nmikk1n95u7dg/NetMonitor_V2_GsmSanjoy.rar?rlkey=ynoxszseh40nbvj4ilstniwgr&st=arhd3u10&dl=0"
             },
             {
-              "url": "https://1024terabox.com/s/1rkto8kXzEu-hCjChCR_NoQ",
-              "password": ""
+              "password": "",
+              "url": "https://1024terabox.com/s/1rkto8kXzEu-hCjChCR_NoQ"
             }
           ]
         }
       ],
-      "createdAt": 1797221337563,
-      "lastModified": 1797221337563
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "NetMonitor V2 GsmSanjoy",
+      "password": "",
+      "publishUrl": "netmonitor-v2-gsmsanjoy",
+      "published": true,
+      "size": "620 kb",
+      "unrarPassword": ""
     }
   },
   "images": {
@@ -16191,7 +16209,7 @@
   },
   "_meta": {
     "label": "",
-    "createdAt": "2026-12-14T04:09:02.778Z",
+    "createdAt": "2026-12-14T04:45:18.715Z",
     "version": "2.0",
     "sections": 4
   }
