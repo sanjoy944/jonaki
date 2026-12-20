@@ -1837,8 +1837,9 @@
       "unrarPassword": ""
     },
     "f_mujnuufr_fw3xqy3wo": {
-      "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiryRSf12ioJ8SGHVryPb0fbr0lHdc8X3nijImFigauP096kdvhPp4KoKwwWaYUDUSDt9IDDflbPYVCQGugx71hYtVQN0lXtC0S2b8cU8KKHpKou8puRhIsn5jkkG8axz2f5R3odSe7Ao0FppZLPBkP3AaQtPOKfFUx3MOFHvvhVV3YZw4eAq-U2KzQBDFT/w640-h362/Dars%20Unlocker%20V5.8.9%20Updated.jpg",
+      "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzgejkr1DN4cSEKDTwMZnlmXhyX1akbfelu6dIJHiUPUeClyZLbkQu57MhqXGOIPOhutSZpbPnIbrM02HkmdyUyE1vxz8Hgk8CeOU2Tz3p4aQ6RPtm_F2iCHvwaHIiAm0BZe8uim7jrTNPXBcDoor8tVDpy-gqXfFW2MiazVBWVvmoJ7iebD14-7xHtT0C/w640-h358/Dars%20UnlockTool%20Loader.jpg",
       "covers": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzgejkr1DN4cSEKDTwMZnlmXhyX1akbfelu6dIJHiUPUeClyZLbkQu57MhqXGOIPOhutSZpbPnIbrM02HkmdyUyE1vxz8Hgk8CeOU2Tz3p4aQ6RPtm_F2iCHvwaHIiAm0BZe8uim7jrTNPXBcDoor8tVDpy-gqXfFW2MiazVBWVvmoJ7iebD14-7xHtT0C/w640-h358/Dars%20UnlockTool%20Loader.jpg",
         "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiryRSf12ioJ8SGHVryPb0fbr0lHdc8X3nijImFigauP096kdvhPp4KoKwwWaYUDUSDt9IDDflbPYVCQGugx71hYtVQN0lXtC0S2b8cU8KKHpKou8puRhIsn5jkkG8axz2f5R3odSe7Ao0FppZLPBkP3AaQtPOKfFUx3MOFHvvhVV3YZw4eAq-U2KzQBDFT/w640-h362/Dars%20Unlocker%20V5.8.9%20Updated.jpg",
         "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCmJmU0wbUdsbVyy623OkSdLtn7CGtT2hnJyQ7gQPLlenUgYjlH4iSr5Ak3CNXuEqSzuMQC2gd7AhCjI4n-SoRTDvMEBReMJ-ekzDw5mKjEcQBahzUpaEFFnGPoPJdAdzHG45-rC0Cm41b0UlmDiifljiWBYfaH_b30vh0b5WndKGbZ4dERv0i9tI0qAM/w640-h360/UnlockTool%20Free%20Download%20Promo%20Thumbnail%20(1).png",
         "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicrWTra2I12dTJAmPFziN8aTI3wA5Z5J-FdoK2F2IOqqv0TNNvJUPZnsRLgXDFvHEsB20EkDYksSOD7RVkqwmfbjfKI6_iyukhe4hMZaKZEcHJl4rwaj2LKlQTZWBWgDVudES4YTriHicHU4CcShsNgbo66_vhgUxCJVPNVINtshyphenhyphenwkEU4dtwZbZ9Z4yJ3/w640-h360/DarsUnlocker+UnlockTool%20v5.8.6%20Setup+loader.jpeg",
@@ -1848,15 +1849,32 @@
         "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTXxzHbsOx-pMHqI-0y_dNrZJHRLsfapbXpV644-9obrUMBVk7UavMTIbXaJF_QnjsH1Bskut_gDjdbwz2MtlHInU6fYM6AL_bWQQ9gEa_PeQAranQ161um344LG3ZHv94GW6tEG_RWmXiCe4XclzzfDo9AlaPzyBVppZUyIQORmi8CGL0cMYNLZaJk9Um/w640-h340/DarsUnlocker%20Bypass%20Loader%20v2026.08.25.0.jpg"
       ],
       "createdAt": 1790504007831,
-      "description": "DarsUnlocker V5.8.9 - What's New\n================================\n\nPLSS Read all messages\n\nNEW\n- Headless auto-start: the loader now runs in the background automatically\n  at Windows startup, so UnlockTool keeps working even after the main\n  window is closed.\n- Automatic handover: when you close DarsUnlocker, the background loader\n  takes over automatically - no need to reopen anything.\n- CTRL+K safe stop: press CTRL+K anywhere to safely stop the background\n  loader. Your internet connection is fully restored (DNS, proxy, hosts\n  file and IPv6) before it closes.\n- Self-repair: if the background loader or its startup entry is missing,\n  opening DarsUnlocker restores them automatically.\n- New model list updated: the latest supported device models are now\n  included.\n\nIMPROVED\n- More reliable login and certificate handling on customer PCs -\n  fewer certificate and \"no internet\" errors.\n- The background loader keeps running while UnlockTool is open, so you\n  can close and reopen UnlockTool at any time without losing login.\n- Better license protection: uninstalling, reinstalling or changing the\n  PC date/time does not reset your trial or license.\n- Smoother communication with the vendor server - uploads and long\n  requests are now handled correctly.\n\nFIXED\n- Fixed cases where the PC lost its internet connection after the\n  loader closed.\n- Fixed the startup entry not appearing automatically.\n- Fixed the background loader disappearing after an uninstall or cleanup.\n\n\n\nDarsUnlocker-Setup-V5.8.8.exe\nUnlockTool Cracked FREE \nWORKING ON UnlockTool-Setup-2026.12.13.0 Released Update!\n\nDarsUnlocker+UnlockTool v5.8.6 Setup+loader\nDarsUnlocker v5.8.5 Update FREE\nDarsUnlocker-Setup-V5.8.4 Update\n### Setup Steps\n1. Open the DarsUnlocker Setup Installer.\n2. Check all checkboxes.\n3. Wait for the loader to finish loading completely.\n4. Wait for UnlockTool to open, then manually enter your account credentials:\n   * Username: aminebazouka\n   * Password: any password\n   * Always check the Remember checkbox.\n5. Once the Login button becomes clickable, click Login.\n\nReminder: Do not open UnlockTool manually. The loader will open it for you.\n### Setup Steps\n\n1. Open the DarsUnlocker Setup Installer.\n2. Check all checkboxes.\n3. Wait for the loader to finish loading completely.\n4. Wait for UnlockTool to open, then manually enter your account credentials:\n   * Username: aminebazouka\n   * Password: any password\n   * Always check the Remember checkbox.\n5. Once the Login button becomes clickable, click Login.\n\nReminder: Do not open UnlockTool manually. The loader will open it for you.\n\nDarsUnlocker v5.8.3 Update\nDarsUnlocker v5.8.2 Update\n\n🔘What's new in version 5.7:\n 🔘Requires an internet connection.\n 🔘Sure, no viruses were detected.\n 🔘You can activate your antivirus now.\n 🔘Works without disconnecting from Wi-Fi.\n 🔘The internet connection problem was solved after closing DarsUnlocker.\n 🔘It does not remove the \"host\", it is not necessary to completely uninstall.\n 🔘All expired accounts now have 30 days of validity again.\n 🔘What's new in version 5.7:\n 🔘Requires an Internet connection.\n 🔘Safe; no viruses detected.\n 🔘You can now re-enable your antivirus.\n 🔘Works without needing to disconnect from Wi-Fi.\n 🔘Fixed an issue with Internet connectivity occurring after closing DarsUnlocker.\n 🔘Does not remove the \"host\" file; a full uninstallation is not required.\n 🔘All expired accounts are now valid again for 30 days.",
-      "downloads": 1428,
+      "description": "Dars Unlock Tool V5.9.0 Update \nCracked Working on\nUnlockTool-2026-12-19-0 Released Update !\n\nDarsUnlocker V5.8.9 - What's New\n================================\n\nPLSS Read all messages\n\nNEW\n- Headless auto-start: the loader now runs in the background automatically\n  at Windows startup, so UnlockTool keeps working even after the main\n  window is closed.\n- Automatic handover: when you close DarsUnlocker, the background loader\n  takes over automatically - no need to reopen anything.\n- CTRL+K safe stop: press CTRL+K anywhere to safely stop the background\n  loader. Your internet connection is fully restored (DNS, proxy, hosts\n  file and IPv6) before it closes.\n- Self-repair: if the background loader or its startup entry is missing,\n  opening DarsUnlocker restores them automatically.\n- New model list updated: the latest supported device models are now\n  included.\n\nIMPROVED\n- More reliable login and certificate handling on customer PCs -\n  fewer certificate and \"no internet\" errors.\n- The background loader keeps running while UnlockTool is open, so you\n  can close and reopen UnlockTool at any time without losing login.\n- Better license protection: uninstalling, reinstalling or changing the\n  PC date/time does not reset your trial or license.\n- Smoother communication with the vendor server - uploads and long\n  requests are now handled correctly.\n\nFIXED\n- Fixed cases where the PC lost its internet connection after the\n  loader closed.\n- Fixed the startup entry not appearing automatically.\n- Fixed the background loader disappearing after an uninstall or cleanup.\n\n\n\nDarsUnlocker-Setup-V5.8.8.exe\nUnlockTool Cracked FREE \nWORKING ON UnlockTool-Setup-2026.12.13.0 Released Update!\n\nDarsUnlocker+UnlockTool v5.8.6 Setup+loader\nDarsUnlocker v5.8.5 Update FREE\nDarsUnlocker-Setup-V5.8.4 Update\n### Setup Steps\n1. Open the DarsUnlocker Setup Installer.\n2. Check all checkboxes.\n3. Wait for the loader to finish loading completely.\n4. Wait for UnlockTool to open, then manually enter your account credentials:\n   * Username: aminebazouka\n   * Password: any password\n   * Always check the Remember checkbox.\n5. Once the Login button becomes clickable, click Login.\n\nReminder: Do not open UnlockTool manually. The loader will open it for you.\n### Setup Steps\n\n1. Open the DarsUnlocker Setup Installer.\n2. Check all checkboxes.\n3. Wait for the loader to finish loading completely.\n4. Wait for UnlockTool to open, then manually enter your account credentials:\n   * Username: aminebazouka\n   * Password: any password\n   * Always check the Remember checkbox.\n5. Once the Login button becomes clickable, click Login.\n\nReminder: Do not open UnlockTool manually. The loader will open it for you.\n\nDarsUnlocker v5.8.3 Update\nDarsUnlocker v5.8.2 Update\n\n🔘What's new in version 5.7:\n 🔘Requires an internet connection.\n 🔘Sure, no viruses were detected.\n 🔘You can activate your antivirus now.\n 🔘Works without disconnecting from Wi-Fi.\n 🔘The internet connection problem was solved after closing DarsUnlocker.\n 🔘It does not remove the \"host\", it is not necessary to completely uninstall.\n 🔘All expired accounts now have 30 days of validity again.\n 🔘What's new in version 5.7:\n 🔘Requires an Internet connection.\n 🔘Safe; no viruses detected.\n 🔘You can now re-enable your antivirus.\n 🔘Works without needing to disconnect from Wi-Fi.\n 🔘Fixed an issue with Internet connectivity occurring after closing DarsUnlocker.\n 🔘Does not remove the \"host\" file; a full uninstallation is not required.\n 🔘All expired accounts are now valid again for 30 days.",
+      "downloads": 1440,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
-      "lastModified": 1797500077761,
-      "link": "https://www.mediafire.com/file/pvybljq0jkjzvbs/DarsUnlocker-Setup-V5.8.9.exe/file",
+      "lastModified": 1797763568736,
+      "link": "https://www.mediafire.com/file/ujdoz113vbegaac/DarsUnlocker-Setup-V5.9.0.exe/file",
       "links": [
         {
-          "label": "DarsUnlocker V5.8.9.exe Updated",
+          "label": "Dars Unlock Tool V5.9.0 Latest Update",
+          "urls": [
+            {
+              "password": "",
+              "url": "https://www.mediafire.com/file/ujdoz113vbegaac/DarsUnlocker-Setup-V5.9.0.exe/file"
+            },
+            {
+              "password": "",
+              "url": "https://www.mediafire.com/file/b8tpuddm8i7jf9d/DarsUnlocker-Setup-V5.9.0.exe/file"
+            },
+            {
+              "password": "",
+              "url": "https://mega.nz/file/tY5gjbjB#PdwydRMBPq_tfKKikhK9ytRAgSdaZVmnYFQKfFFeQ-U"
+            }
+          ]
+        },
+        {
+          "label": "DarsUnlocker V5.8.9.exe",
           "urls": [
             {
               "password": "",
@@ -2749,7 +2767,7 @@
       ],
       "createdAt": 1791199206750,
       "description": "TROJAN LOADER V3.9 Updated\nThis Update NOT FREE PAID\nUnlockTool Cracked FREE \nWORKING ON UnlockTool-Setup-2026.12.13.0 Released Update!\n\nOPPO & REALME PRELOADER MODE — NEW MODELS ADDED\nChipset: MediaTek Dimensity 8400-Turbo (MT6899)\nSupported Functions:\nRemove FRP | Factory Reset | Readback | Flash Readback\n\nTROJAN LOADER V3.8\nUNLOCKTOOL UPDATE \n2026-12-09\nAdded New Models \nSamsung MTK Odin Mode\nSamsung Qcom New BIT\n\nNEW UPDATE  \nNew Loader V3.7 \nAdded Unlocktool 2026-11-23\nEnjoy",
-      "downloads": 192,
+      "downloads": 193,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1797309275633,
@@ -2905,7 +2923,7 @@
       ],
       "createdAt": 1791514105333,
       "description": "EFT PRO CraCked Limit Free Download and Test Now.\n\nLOGIN INFO :: \nFirst of all signup here with your gmail account.\nThen download launcher 0.3.exe\nRun launcher as admin\nClick on start and then run eft pro exe.\nIt will show wrong email and password.\nEnter your own gmail address to eft pro and password type randomly.\nEnjoy",
-      "downloads": 171,
+      "downloads": 172,
       "folderId": "f_mpjncxnm_cl0wwld14",
       "isLink": false,
       "lastModified": 1791520677938,
@@ -5890,7 +5908,7 @@
       ],
       "createdAt": 1792640102030,
       "description": "Cheetah Tool PRO V2023.10 Free GCT Activation",
-      "downloads": 6,
+      "downloads": 7,
       "folderId": "f_mq91ikny_i8e89nq67",
       "isLink": false,
       "lastModified": 1792640102030,
@@ -8176,7 +8194,7 @@
       ],
       "createdAt": 1792677125446,
       "description": "TSM PRO Cracked BY GsmHeroTeam \n\nYour Purchased Tools\nKeY :: TSM_FREE_BY_GSMHERO_TEAM_FB\nPassword: your Login Password Add",
-      "downloads": 1377,
+      "downloads": 1399,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1794993203005,
@@ -11612,7 +11630,7 @@
       ],
       "createdAt": 1793445648794,
       "description": "Vippro Driver Installer V1 ALL IN DRIVER \nVippro Driver Installer V1 Features\nMTK USB and serial drivers\nQualcomm HS-USB and diagnostic drivers\nSamsung USB drivers\nSpreadtrum / Unisoc drivers\nHuawei and Honor drivers\nADB Android and Fastboot drivers\nOPPO and OnePlus drivers\nVivo USB drivers\nLG and Motorola drivers\nHisense LT driver pack",
-      "downloads": 64,
+      "downloads": 77,
       "folderId": "f_mp6sdi6s_ikugxspq5",
       "isLink": false,
       "lastModified": 1793445648794,
@@ -11771,7 +11789,7 @@
       ],
       "createdAt": 1793509896518,
       "description": "Oppo A16 (CPH2269) IMEI Repair: Using DFT Pro Downgrade File Free Download.",
-      "downloads": 0,
+      "downloads": 1,
       "folderId": "f_mp6smchd_d0k4rhwcw",
       "isLink": false,
       "lastModified": 1793509896518,
@@ -12257,7 +12275,7 @@
       ],
       "createdAt": 1793849093001,
       "description": "TSM Pro Edition [2026.11.22] Free.rar\nTSM-PRO EDITION v2026/11/22 FREE..\nInstructions:\n\n\n• Download the TSM-PRO EDITION tool v2026.11.22\n• Disable antivirus\n• Unzip the tool\n• I installed the TSM-PRO EDITION v2026.11.22.exe file\n• Copy the tsmloade.exe file and paste it to the path where the TSM-PRO EDITION v2026.11.22 tool was installed\n• Run the tsmloade.exe file as administrator\n• Run the Tsm pro edition 2026.11.22 shortcut on the desktop as administrator\n• Enter any username and password.\n• Enjoy the TSM-PRO EDITION v2026.11.22 tool\nTSM Pro 2026 Blackman V2 Loader Free Download . Risk own for viras.",
-      "downloads": 1422,
+      "downloads": 1424,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1795400097735,
@@ -12590,7 +12608,7 @@
       "coverUrl": "",
       "createdAt": 1794284514066,
       "description": "EFT Pro + TSM Tool Setup Download",
-      "downloads": 68,
+      "downloads": 69,
       "folderId": "f_mpjncxnm_cl0wwld14",
       "isLink": true,
       "lastModified": 1794284514066,
@@ -12778,7 +12796,7 @@
       ],
       "createdAt": 1794368170860,
       "description": "ASR From SGT Team v3.3 Free Download. How to Install, Update, and Register (Exact Steps)\nHere is the exact step-by-step walkthrough I followed while testing the tool on my system:\n\nLaunch as Administrator: I right-clicked the ASRTool-v3.2.exe file on my desktop and chose Run as administrator.\nBypass Windows SmartScreen: When the blue Windows protected your PC prompt popped up, I clicked More info and then pressed Run anyway.\nApply the v3.3 In-App Update: As soon as the login interface loaded, a prompt titled ASR FROM SGT TEAM – Update reported! announced that version 3.3 was required. I clicked the yellow UPDATE NOW button. The tool downloaded the patch from 0% to 100% and automatically replaced the base files.\nDisable Defender Real-Time Protection: During startup, Windows Defender flagged background binaries with threat alerts. To keep the tool running without forced termination, I opened Windows Security > Virus & threat protection > Manage settings and switched Real-time protection to Off.\nOpen Free Account Registration: Back on the main login window, instead of entering existing credentials, I clicked the blue CREATE ACCOUNT – 1 MONTH FREE button.\nCreate Login Details: On the account creation screen, the software automatically detected my PC Hardware ID (HWID). I entered my username, typed my password, confirmed the password, and clicked CREATE ACCOUNT.\nAccess the Tool: The software confirmed the registration and launched straight into the main dashboard, displaying 1 mo – 30 days validity on the upper right corner.",
-      "downloads": 30,
+      "downloads": 32,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1794368170860,
@@ -13157,7 +13175,7 @@
       ],
       "createdAt": 1794821366721,
       "description": "CHAUHAN GSM ADB TOOL ROOT Free Download. ADB FRP ROOT TOOL FREE 2026 | 5 Tools in One Video | Android Root & FRP | Vivo OPPO Realme OnePlus will show you ADB FRP Root Tool and DFRoot Android App with different Android device management tools.",
-      "downloads": 844,
+      "downloads": 852,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1794821366721,
@@ -13619,7 +13637,7 @@
       ],
       "createdAt": 1795227486547,
       "description": "J-Tools-Suite-Loader-v3.2.3.exe \nJ-Tools Suite v1.0 Paid loader Free Download Setup",
-      "downloads": 323,
+      "downloads": 329,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1796635928237,
@@ -15681,7 +15699,7 @@
       ],
       "createdAt": 1796961509420,
       "description": "USB Port Monitor_by_gsmsanjoy \n\nUSB Port Monitor_by_gsmsanjoy\n\nBugs FIXED \nUSB Port Monitor\nDeveloped By: MDSrK\nNo Need to Open Device Manager to See SPD / MediaTek / Qualcomm 9008 Ports Status\n\nTested By Me \n• Instant USB connect and disconnect popups\n• Qualcomm EDL 9008, MediaTek and Spreadtrum (SPD) port detection\n• DFU, Recovery and Fastboot mode detection\n• Real device names from a built-in vendor and model database\n• COM port number shown on the popup\n• Role tags: ADB, MTP, Modem, Fastboot and more\n• Driver problem and \"Not recognized\" alerts with fix hints\n• Popup shows again when the driver or mode changes\n• Windows hardware sounds, plus a special chime for flashing modes\n• F5 list of all connected devices, sortable, with Copy All Names\n• Tray menu: pause alerts, mute sound, HTML log\n• Auto-start with Windows\n• Dark card design with smooth animations",
-      "downloads": 25,
+      "downloads": 28,
       "folderId": "f_mp6svh7k_05u4ub0r8",
       "isLink": false,
       "lastModified": 1796961509420,
@@ -16081,7 +16099,7 @@
       ],
       "createdAt": 1797158477721,
       "description": "KiMox Loader v1.0.2 FREE\nUnlockTool CRacked FREE\n\nKiMox Loader v1 Beta UNLOCKTOOL FREE \n\n❗️❗️KiMox Loader v1.0 (Beta)❗️❗️\n✅ Fixed a previous software bug\n✅ UnlockTool is now in ONLINE MODE\nunRAR 1122\n\ninfo login\n\nuser: test\npass: test\n\nTesting",
-      "downloads": 84,
+      "downloads": 93,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1797741017426,
@@ -16385,7 +16403,7 @@
       ],
       "createdAt": 1797340178296,
       "description": "Antares Tool V4.3 FREE - Android Servicing Tool\n🛠 Main Features:\n\nADB & Fastboot Operations\nQualcomm EDL 9008 Support\nMediaTek BROM / Preloader\nSamsung MTP & Download Mode\nFRP Operations\nTemporary Root Functions\nFirmware Flashing\nPartition Read, Write & Backup\neMMC & UFS Information\n\n📱 Supports Samsung, Xiaomi, Redmi, POCO, Vivo, OPPO, Realme, Motorola and many more brands.\n\n🔐 Loader-based activation required.",
-      "downloads": 19,
+      "downloads": 26,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1797385985385,
@@ -16470,7 +16488,7 @@
       ],
       "createdAt": 1797393102872,
       "description": "Elsyyaad Unlock v3.1.11 Cracked BUG FIX FILE\nElsyyaad Unlock v3.1.11 Cracked FREE",
-      "downloads": 42,
+      "downloads": 44,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1797680053783,
@@ -16691,7 +16709,7 @@
       ],
       "createdAt": 1797501677255,
       "description": "Kabos Soft TOOL V1.1 FREE",
-      "downloads": 11,
+      "downloads": 12,
       "folderId": "f_mppfc768_ya5wj6h2f",
       "isLink": false,
       "lastModified": 1797501677255,
@@ -16731,7 +16749,7 @@
       ],
       "createdAt": 1797513113522,
       "description": "MEGA Link Downloader v3.0 FREE\nmaga.nz File Fast Download",
-      "downloads": 19,
+      "downloads": 20,
       "folderId": "f_mp6svh7k_05u4ub0r8",
       "isLink": false,
       "lastModified": 1797513113522,
@@ -16819,7 +16837,7 @@
       ],
       "createdAt": 1797567150169,
       "description": "BTA KERNAL ROOT V1.2 FREE+Keygen",
-      "downloads": 44,
+      "downloads": 45,
       "folderId": "f_mppi1zug_2vn0yyef1",
       "isLink": false,
       "lastModified": 1797567150169,
@@ -16947,7 +16965,7 @@
       ],
       "createdAt": 1797679012316,
       "description": "Romdeveloper Tool + Loader FREE\nROMDEVELOPER TOOL Main Features\n1. Qualcomm EDL, Flash and Diag Support\nRead Device Information\nFormat Data\nReset FRP\nReset EFS\nSingle XML Flashing\nServer Loader Support\nAutomatic Reboot\nRead Android Information\nSkip EFS and Skip Chip Information\nRead GPT\nRead, Erase and Write Partitions\nEMMC and UFS Storage Support\nDiag Features\n\nRead Diag Information\nWrite IMEI 1 and IMEI 2\nBackup QCN\nWrite QCN\nWrite QCN with IMEI\n2. MediaTek BROM and Preloader Features\nDA Server and Custom DA Support\nUse EMI Preloader From Boot Dump or Server\nBROM Authentication Bypass\nForce BROM Preloader\nSend DA Extension\nSwitch High-USB Speed\nExploit Bypass V2\nRead Device Information\nFormat Data\nReset FRP and Format FRP\nSafe Format 1 and Safe Format 2\nFlash Firmware (Download Only)\nRead GPT\nRead, Erase and Write Partitions\nAdvanced Service: Flash, AT, Meta and RPMB Modes\nWrite IMEI 1 and IMEI 2\nBackup EFS\nFormat EFS\nReplace EFS\nUnlock and Lock Bootloader\nPatch Certificate\nRead, Format and Write RPMB\nRead RPMB Key\nFix Red State\nFix DM-Verity\n3. MediaTek Meta Mode\nRead Device Information\nFactory Reset\nReset FRP\nSafe Format 1 and Safe Format 2\nWrite IMEI 1 and IMEI 2\nBackup EFS\nFormat EFS\nReplace EFS\nRead CSD\nRead Storage Health\nReboot to Normal Mode\n4. Unisoc and Spreadtrum Support\nUse PAC Loader\nRead Android Information\nAutomatic Reboot\nFormat Data\nReset FRP\nSafe Format 1 and Safe Format 2\nADB Mode: Read Information\nADB Mode: Reset FRP\nAT Diag: Enter Diag 1 and Diag 2\nAT Diag: Read Information\nAT Diag: Write IMEI 1 and IMEI 2\nAT Diag: Factory Reset\nAT Diag: Power Off\n5. EMMC Direct ISP Support\nIdentify Devices\nAuto Detect CPUs\nRead Information (SUPER and SYSTEM)\nUniversal FRP Reset\nOPPO, Vivo and Realme Data Formatting\nBuild Userdata\nSafe Format: Wipe Data Only\nSafe Format: Wipe Data and App Data\nReset MiCloud (Patching)\nDisable MiCloud (Patching)\nReset MiCloud (ZERO)\nGPT and MBR Partition Manager\nAssign Image\nRead, Erase and Write Partitions\nQualcomm Factory Image Flash\nRe-Partition\nSkip Write PGPT\nRead, Erase and Write Userarea\n6. Samsung and Exynos Features\nOdin Mode\n\nReset FRP for Exynos\nOdin Flasher (BL, AP, CP and CSC)\nReboot After Flash\nFlash MD5\nNAND Erase",
-      "downloads": 9,
+      "downloads": 11,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1797679012316,
@@ -16981,48 +16999,88 @@
       "unrarPassword": ""
     },
     "f_mxvd0w9q_uzfb5k90e": {
-      "name": "AxomTool NEW FREE",
-      "folderId": "f_mp6sihua_qn9c5cpoh",
-      "size": "66mb",
       "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCrN2iTMn3i8QEITphHrDVsMreh-sPrM0F-wmhzzXIDyM-61e_-wjk_z2oYvIDqKJEb0iGHMF-uVv8pmt1UElv94EEYZR4jXHMyDcjTaAZDGleeEmTnuIC6Fy_-B8FxLHxZgFuTbiMTUFye9sA0kA8X-_YG49V2lEyEjGQrpAk0xglxTIhtAGpYzK-Fdr-/w640-h360/AxomTool%20v1.0.0.5.jpg",
       "covers": [
         "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCrN2iTMn3i8QEITphHrDVsMreh-sPrM0F-wmhzzXIDyM-61e_-wjk_z2oYvIDqKJEb0iGHMF-uVv8pmt1UElv94EEYZR4jXHMyDcjTaAZDGleeEmTnuIC6Fy_-B8FxLHxZgFuTbiMTUFye9sA0kA8X-_YG49V2lEyEjGQrpAk0xglxTIhtAGpYzK-Fdr-/w640-h360/AxomTool%20v1.0.0.5.jpg"
       ],
-      "password": "",
-      "unrarPassword": "",
-      "loginUsername": "",
-      "loginPassword": "",
-      "publishUrl": "axomtool-new-free",
+      "createdAt": 1797741755486,
       "description": "AxomTool v1.0.0.5 NEW FREE FRP Unlock Tool\nLooking for information about AxomTool? Check out our complete guide!\n🔹 MediaTek support information  \n🔹 OPPO A12 (CPH2083) operation details  \n🔹 MTK Factory Reset + FRP  \n🔹 Installation guide  \n🔹 Compatibility and safety information  \n📱 Read the complete article for details.\n\nHow to Install and Sign In to AxomTool v1.0.0.5\nGetting AxomTool ready requires an account on its official website. I followed these steps to open the desktop program and reach the main window.\n\nOpen your Downloads folder.\nDouble-click on the AxomTool v1.0.0.5 file to run it.\nIf the “Windows protected your PC” pop-up appears, click “More info” and then click “Run anyway”. Only continue if you trust the file.\nWait for the AxomTool Sign In window to open.\nOpen your web browser and visit axomtool.com.\nClick the “Login” button at the top right corner.\nClick “Create account” on the login page.\nOpen a new browser tab and visit temp-mail.org to get a temporary email address, if accepted by the registration service.\nCopy the temporary email address.\nReturn to the AxomTool Create your account page and paste the email address.\nEnter a username and password, then confirm your password.\nClick “Create account”.\nReturn to the AxomTool Sign In window on your PC.\nEnter your newly created username and password.\nTick the “Remember me” box.\nClick “Sign In”.\nAfter signing in, the AxomTool v1.0.0.5 main window will open.",
-      "downloads": 0,
-      "link": "https://www.mediafire.com/file/evidj1gxplms3k5/AxomTool-1.0.0.5.rar/file",
+      "downloads": 2,
+      "folderId": "f_mp6sihua_qn9c5cpoh",
       "isLink": false,
-      "published": true,
+      "lastModified": 1797741755486,
+      "link": "https://www.mediafire.com/file/evidj1gxplms3k5/AxomTool-1.0.0.5.rar/file",
       "links": [
         {
           "label": "AxomTool v1.0.0.5 NEW",
           "urls": [
             {
-              "url": "https://www.mediafire.com/file/evidj1gxplms3k5/AxomTool-1.0.0.5.rar/file",
+              "password": "",
+              "url": "https://www.mediafire.com/file/evidj1gxplms3k5/AxomTool-1.0.0.5.rar/file"
+            },
+            {
+              "password": "",
+              "url": "https://mega.nz/file/JYYxGDKD#hd8y_FZHAPQl7XqdMm-BMl3YQ0zQzaEsn6aA8wpNBts"
+            },
+            {
+              "password": "",
+              "url": "https://mega.nz/file/T8JT2ApR#CfZTeLdzhoeN-DgnWZp-gjiwVkg-fIH-2THNu65gW9g"
+            },
+            {
+              "password": "",
+              "url": "https://1024terabox.com/s/1nUrf_a3b6XBkLwfCgb3O6w"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "AxomTool NEW FREE",
+      "password": "",
+      "publishUrl": "axomtool-new-free",
+      "published": true,
+      "size": "66mb",
+      "unrarPassword": ""
+    },
+    "f_mxvqwsn9_xhygt807w": {
+      "name": "Knox Wizard v0.9.94 Tested FREE",
+      "folderId": "f_mpajwfy2_5pvx4efm9",
+      "size": "106 MB",
+      "coverUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnHMst9w1kZ7GPTxvoASo7_DcW1zupWZZLc-Yf059MUR17nObgNOUkkMnRrUcOjQsjL7vXnya2qSLAlfMLzAEhlew1rhE_dWHTEExae_tKcBVB07srB8RKYpYE-QBMMwezAKInNx4DC59bgSpC7lXezkhGrm1eW9bYKw_UT2XurbFUTg_J7kuxmbpfBd-A/w640-h366/Knox%20Wizard%20v0.9.94%20Tested%20FREE.jpg",
+      "covers": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnHMst9w1kZ7GPTxvoASo7_DcW1zupWZZLc-Yf059MUR17nObgNOUkkMnRrUcOjQsjL7vXnya2qSLAlfMLzAEhlew1rhE_dWHTEExae_tKcBVB07srB8RKYpYE-QBMMwezAKInNx4DC59bgSpC7lXezkhGrm1eW9bYKw_UT2XurbFUTg_J7kuxmbpfBd-A/w640-h366/Knox%20Wizard%20v0.9.94%20Tested%20FREE.jpg"
+      ],
+      "password": "",
+      "unrarPassword": "",
+      "loginUsername": "",
+      "loginPassword": "",
+      "publishUrl": "knox-wizard-v0994-tested-free",
+      "description": "Knox Wizard v0.9.94 Tested FREE \nKnox Wizard v0.9.94 New Update\nThe latest update adds Transsion flash and partition management support. This update brings new operations for supported Tecno and Infinix devices without requiring authentication or credits.\n\nRead Partitions (Free)\nNo Authentication Required\nNo Credits Required\nFlash Firmware\nRead Partitions\nWrite Partitions\nErase Partitions\nThese operations are available for supported models. Users can manage partitions and flash firmware without auth or credits.\n\nKnox Wizard v0.9.94 Features\n1. Partition Management\nMTK Preloader Flash Tool support\nBrand Selection for Infinix, Itel, and Tecno\nMT6768 Model Selection\nLoad Scatter File\nDownload Only Mode\nRead GPT\nFlash\n2. META Operations\nMTK Partition Manager (META)\nBoot\n3. SPD Operations\nSPD Partition Manager (Unisoc BROM)\nSC9863A SoC Payload Selection\nSPD Partition Manager (Unisoc DIAG)\nBoot\n4. Permanent Operations\nThe Permanent section includes separate MTK and SPD options for bootloader, ROM, and custom ROM operations.MTK\n\nBootloader Tools\nROM/OGT Tools\nDownload ROM\nLoad ROM\nFlash\nAdvanced Flash\nFinalize (ADB Mode) – Install the Knox Launcher\nSPD\n\nSPD Bootloader Unlock\nROM/OGT Tools (Beta)\nDownload ROM\nLoad ROM\nFlash\nAdvanced Flash\nFinalize (ADB Mode) – Install the Knox Launcher\nHow to Install and Activate Knox Wizard v0.9.94\nTo start using Knox Wizard v0.9.94, first extract the downloaded RAR file. During extraction, enter the password gsmyogesh.com and click OK.\n\nOpen the extracted folder named KnoxWizard_V0.9.94_Free_LifeTime.\nRight-click on Load.exe and select Run as administrator.\nClick the Copy Hardware ID Key button.\nOpen the activation page in your browser: https://gsmyogesh.com/bmt-pro-android-module-v3-8-free-activation-instant-key-2026/.\nScroll down to the Generate 10 Days Free Activation Key section.\nPaste your Hardware ID and click GENERATE KEY NOW.\nCopy the generated Activation Key.\nReturn to the Knox Wizard loader and paste the key into the Activation License Token field.\nClick REGISTER LICENSE and wait until the loader displays SUCCESS.\nWhen the Knox Wizard login window opens, enter gsmyogesh.com in the Email Address field.\nEnter gsmyogesh.com in the Password field.\nClick CHECK LICENSE to open Knox Wizard v0.9.94.\nAfter completing these steps, the main Knox Wizard window will open and you can access its available sections.",
+      "downloads": 0,
+      "link": "https://www.mediafire.com/file/j5o9dnuw9oxr67r/KnoxWizard_V0.9.94_Free_LifeTime.rar/file",
+      "isLink": false,
+      "published": true,
+      "links": [
+        {
+          "label": "Knox Wizard v0.9.94 Tested FREE",
+          "urls": [
+            {
+              "url": "https://www.mediafire.com/file/j5o9dnuw9oxr67r/KnoxWizard_V0.9.94_Free_LifeTime.rar/file",
               "password": ""
             },
             {
-              "url": "https://mega.nz/file/JYYxGDKD#hd8y_FZHAPQl7XqdMm-BMl3YQ0zQzaEsn6aA8wpNBts",
+              "url": "https://mega.nz/file/RYIlEK7a#57wNGEaA6_-RbIjplwRhk-Dm1Q1H_37aWNJTVg7pvi4",
               "password": ""
             },
             {
-              "url": "https://mega.nz/file/T8JT2ApR#CfZTeLdzhoeN-DgnWZp-gjiwVkg-fIH-2THNu65gW9g",
-              "password": ""
-            },
-            {
-              "url": "https://1024terabox.com/s/1nUrf_a3b6XBkLwfCgb3O6w",
+              "url": "https://1024terabox.com/s/1c4adKsYWZATLbdtTBURoGg",
               "password": ""
             }
           ]
         }
       ],
-      "createdAt": 1797741755486,
-      "lastModified": 1797741755486
+      "createdAt": 1797765078789,
+      "lastModified": 1797765078789
     }
   },
   "images": {
@@ -17118,7 +17176,7 @@
   },
   "_meta": {
     "label": "",
-    "createdAt": "2026-12-20T04:42:42.632Z",
+    "createdAt": "2026-12-20T11:11:23.364Z",
     "version": "2.0",
     "sections": 4
   }
