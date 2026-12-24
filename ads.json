@@ -983,6 +983,14 @@
       "name": "iPhone Firmware",
       "order": 0,
       "parentId": "f_mq7wdlf9_xzcp43ied"
+    },
+    "f_my15ix6h_pyzen2b76": {
+      "createdAt": 1798091956601,
+      "icon": "",
+      "lastModified": 1798091956601,
+      "name": "VIVO DUMP FILE",
+      "order": 0,
+      "parentId": "f_mqi1x47k_p0wpisk40"
     }
   },
   "files": {
@@ -1090,7 +1098,7 @@
       "order": 0,
       "password": "",
       "publishUrl": "mobiledit-full-keygen",
-      "published": false,
+      "published": true,
       "size": "3GB",
       "unrarPassword": ""
     },
@@ -1101,7 +1109,7 @@
       ],
       "createdAt": 1779184648016,
       "description": "Main Features of TFT Unlock Tool\nFRP Remove\nFactory Reset\nBootloader Unlock and Relock\nSamsung KG and Knox Disable\nMTK and Qualcomm Support\nADB Functions\nFastboot Functions\nMTP and Meta Mode Support\nRead Device Information\nReset Passcode\nMiCloud Reset Functions\nSupport for Samsung, Xiaomi, Vivo, Oppo, Huawei, Realme, Tecno, Infinix, and many more brands",
-      "downloads": 148,
+      "downloads": 149,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1779618122482,
@@ -1248,7 +1256,7 @@
       ],
       "createdAt": 1779622115856,
       "description": "",
-      "downloads": 3,
+      "downloads": 4,
       "folderId": "f_mpjnbru1_u9b3mvn2y",
       "isLink": false,
       "lastModified": 1792637524696,
@@ -3341,7 +3349,7 @@
       "coverUrl": "",
       "createdAt": 1779717957170,
       "description": "",
-      "downloads": 6,
+      "downloads": 7,
       "folderId": "f_mpjncilk_69jnhx10j",
       "isLink": false,
       "lastModified": 1787966929679,
@@ -3377,7 +3385,7 @@
       ],
       "createdAt": 1779718052203,
       "description": "",
-      "downloads": 0,
+      "downloads": 1,
       "folderId": "f_mpjncilk_69jnhx10j",
       "isLink": false,
       "lastModified": 1792669500578,
@@ -4141,7 +4149,7 @@
       "coverUrl": "",
       "createdAt": 1779973272295,
       "description": "WriteDualIMEI(W+G_eMMC).zip",
-      "downloads": 0,
+      "downloads": 1,
       "folderId": "f_mppfwio0_8fjdnqv24",
       "isLink": false,
       "lastModified": 1788157224173,
@@ -4496,7 +4504,7 @@
       ],
       "createdAt": 1779976310998,
       "description": "",
-      "downloads": 3,
+      "downloads": 4,
       "folderId": "f_mppfwio0_8fjdnqv24",
       "isLink": false,
       "lastModified": 1780030803113,
@@ -4738,7 +4746,7 @@
       ],
       "createdAt": 1780019456923,
       "description": "",
-      "downloads": 1,
+      "downloads": 2,
       "folderId": "f_mppfwio0_8fjdnqv24",
       "isLink": false,
       "lastModified": 1780030929455,
@@ -5744,7 +5752,7 @@
       "coverUrl": "",
       "createdAt": 1780368107576,
       "description": "",
-      "downloads": 0,
+      "downloads": 2,
       "folderId": "f_mpjncxnm_cl0wwld14",
       "isLink": false,
       "lastModified": 1787966779756,
@@ -6111,7 +6119,7 @@
       "coverUrl": "",
       "createdAt": 1780547564726,
       "description": "MediatekFlashToolUnlock Auth Bypass.rar",
-      "downloads": 0,
+      "downloads": 2,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1788156722626,
@@ -8175,7 +8183,7 @@
       ],
       "createdAt": 1780659748706,
       "description": "",
-      "downloads": 0,
+      "downloads": 1,
       "folderId": "f_mppfc768_ya5wj6h2f",
       "isLink": false,
       "lastModified": 1780659748706,
@@ -14885,7 +14893,7 @@
       ],
       "createdAt": 1780753815559,
       "description": "",
-      "downloads": 0,
+      "downloads": 1,
       "folderId": "f_mpzhn51z_ka1g9srm4",
       "isLink": false,
       "lastModified": 1780753815559,
@@ -16076,7 +16084,7 @@
       ],
       "createdAt": 1780757501823,
       "description": "Key Features of ModemMeta Tool\nHere are the standout features of ModemMeta Tool:\n\nEasy Installation: Comes with a user-friendly installer for quick setup.\nIMEI Repair: Supports restoring and repairing IMEI on a range of Mediatek devices.\nIMEI Backup and Restore: Allows secure backup and restoration of IMEI to prevent data loss.\nWide Compatibility: Exclusively supports all Mediatek chipset devices, including smartphones, tablets, and feature phones.",
-      "downloads": 4,
+      "downloads": 5,
       "folderId": "f_mppfwio0_8fjdnqv24",
       "isLink": false,
       "lastModified": 1784288616467,
@@ -16921,7 +16929,7 @@
       ],
       "createdAt": 1780885334393,
       "description": "",
-      "downloads": 0,
+      "downloads": 1,
       "folderId": "f_mpjncxnm_cl0wwld14",
       "isLink": false,
       "lastModified": 1787966797110,
@@ -16997,7 +17005,7 @@
       ],
       "createdAt": 1781056077978,
       "description": "",
-      "downloads": 0,
+      "downloads": 1,
       "folderId": "f_mp6slktt_m1jmxog5l",
       "isLink": false,
       "lastModified": 1781056077978,
@@ -17394,7 +17402,7 @@
       ],
       "createdAt": 1781057151064,
       "description": "How to Permanently Unlock MDM on itel A70 A665L\nTo unlock MDM on your device, follow these detailed steps. Ensure that your device is charged, and that you have backed up all important data:\n\nDownload the MDM unlock file for itel A70 A665L from the link provided below.\nExtract the file on your computer. You may need the password Selema 250Hondeka255 for extraction.\nConnect your device to your computer using a USB cable.\nFollow the instructions to flash the device with the v1181 firmware file, which will remove the MDM restrictions.\nPrecautions and Requirements\nBefore proceeding with the unlock process, please consider the following precautions:\n\nEnsure that the file is downloaded from a trusted source.\nUse an updated firmware flashing tool to avoid compatibility issues.\nBackup all data to prevent data loss during the process.",
-      "downloads": 2,
+      "downloads": 3,
       "folderId": "f_mq7f7s06_6p5wmh3aa",
       "isLink": false,
       "lastModified": 1781057151064,
@@ -17425,7 +17433,7 @@
       ],
       "createdAt": 1781057273172,
       "description": "",
-      "downloads": 2,
+      "downloads": 3,
       "folderId": "f_mq7f7s06_6p5wmh3aa",
       "isLink": false,
       "lastModified": 1781057273172,
@@ -18776,7 +18784,7 @@
       ],
       "createdAt": 1781153467459,
       "description": "<p><b style=\"color: #444444; font-family: Poppins; font-size: 16px;\">ZeroKnox Removal v1.5&nbsp;</b></p><div><p style=\"background-color: white; border: 0px; box-sizing: border-box; color: #444444; font-family: Poppins; font-size: 16px; margin: 0px 0px 30px; outline: 0px; overflow-wrap: break-word; padding: 0px; vertical-align: baseline;\">Download Link::&nbsp;<a href=\"https://usersdrive.com/4nmue37qjb12.html\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Usersdrive</a>&nbsp;–&nbsp;<a href=\"https://www.mediafire.com/file/vprwealmfftzjmu/ZeroKnox+Removal+1.0.zip/file\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Mediafire</a>&nbsp; –&nbsp;<a href=\"https://www.4shared.com/s/fLIn9HWmaku\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">4shared</a>&nbsp;–&nbsp; &nbsp;<a href=\"https://drive.filen.io/d/ffbfe84c-e035-46cd-a633-656d66d07bd2#xeAQ1WRJ3Jd50sKU0LrmOiGbU3f8Z5rY\" rel=\"noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Drive.Filen</a>&nbsp;–&nbsp;<a href=\"https://fastupload.io/bDpWkgOjI5YKbVD/file\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">FastuUpLoad</a>&nbsp;–&nbsp;&nbsp;<a href=\"https://workupload.com/file/VtAvJkTzGVU\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Workupload</a>&nbsp;–&nbsp;<a href=\"https://send.cm/l4hp6lui9l7v\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Sendcm</a></p><p style=\"background-color: white; border: 0px; box-sizing: border-box; color: #444444; font-family: Poppins; font-size: 16px; margin: 0px 0px 30px; outline: 0px; overflow-wrap: break-word; padding: 0px; vertical-align: baseline;\"><span style=\"border: 0px; box-sizing: border-box; font-weight: 700; margin: 0px; outline: 0px; padding: 0px; vertical-align: baseline;\">ZeroKnox Removal Tool v1.3.1</span><br style=\"box-sizing: border-box;\" />Download Link::&nbsp;<a href=\"https://usersdrive.com/igj68xlob64m.html\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Usersdrive</a>&nbsp;–&nbsp;<a href=\"https://www.mediafire.com/file/9gwvubhy3yqlwpj/ZeroKnox+Removal+1.3.1.zip/file\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Mediafire</a>&nbsp;–&nbsp;<a href=\"https://www.4shared.com/s/fyv_e9-_Mku\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">4shared</a>&nbsp;–&nbsp;<a href=\"https://drive.filen.io/d/7d9cd094-2c09-4d48-a66b-ad59150210fa#MFSoS531DkspPonVN5qAam3w6mndUK2Q\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Drive.Filen</a>&nbsp;–&nbsp;<a href=\"https://fastupload.io/JOWiss3K7FNaKW2/file\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">FastuUpLoad</a>&nbsp; –&nbsp;<a href=\"https://workupload.com/file/FQB2BzQZWux\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Workupload</a>&nbsp;–&nbsp;<a href=\"https://send.cm/wt7r6q9ieh3l\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Sendcm</a></p><p style=\"background-color: white; border: 0px; box-sizing: border-box; color: #444444; font-family: Poppins; font-size: 16px; margin: 0px 0px 30px; outline: 0px; overflow-wrap: break-word; padding: 0px; vertical-align: baseline;\"><span style=\"border: 0px; box-sizing: border-box; font-weight: 700; margin: 0px; outline: 0px; padding: 0px; vertical-align: baseline;\">ZeroKnox Removal Tool v1.4</span><br style=\"box-sizing: border-box;\" />Download Link::&nbsp;<a href=\"https://usersdrive.com/e73cp59jmz3d.html\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Usersdrive</a>&nbsp;–&nbsp;<a href=\"https://www.mediafire.com/file/6u6ffnu53w5o05l/ZeroKnox+Removal+1.4.rar/file\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Mediafire</a>&nbsp;–&nbsp;<a href=\"https://www.4shared.com/s/fQRFEfE4yjq\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">4shared</a>&nbsp;–&nbsp;<a href=\"https://drive.filen.io/d/9099ae05-0463-4048-b148-0a7c818bb8fe#uat5Llw827toHGeigvD7NXxHSIW8CWuo\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Drive.Filen</a>&nbsp;–&nbsp;<a href=\"https://fastupload.io/CawCILBMKuEF9fm/file\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">FastuUpLoad</a>&nbsp; –&nbsp;<a href=\"https://workupload.com/file/3R3cJ4hft3a\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Workupload</a>&nbsp;–&nbsp;<a href=\"https://send.cm/7t5mjyucmu3o\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Sendcm</a></p><p style=\"background-color: white; border: 0px; box-sizing: border-box; color: #444444; font-family: Poppins; font-size: 16px; margin: 0px; outline: 0px; overflow-wrap: break-word; padding: 0px; vertical-align: baseline;\"><span style=\"border: 0px; box-sizing: border-box; font-weight: 700; margin: 0px; outline: 0px; padding: 0px; vertical-align: baseline;\">ZeroKnox Removal Tool v1.5</span><br style=\"box-sizing: border-box;\" /><br style=\"box-sizing: border-box;\" />Download Link::&nbsp;<a href=\"https://usersdrive.com/dt9nabbg3kx3.html\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Usersdrive</a>&nbsp;–&nbsp;<a href=\"https://www.mediafire.com/file/7pdyrthcx7aboaw/ZeroKnox+Removal+1.5.rar/file\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Mediafire</a>&nbsp;–&nbsp;<a href=\"https://www.4shared.com/s/fyGJeJplWjq\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">4shared</a>&nbsp;–&nbsp;<a href=\"https://drive.filen.io/d/f155574e-cafd-4761-b143-8ca18432ef71#4wtoFvETyaDixRs4xvE11xGbzqFRHrDr\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Drive.Filen</a>&nbsp;–&nbsp;<a href=\"https://fastupload.io/AcCw5nmY4YNPrK0/file\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">FastuUpLoad</a>&nbsp; –&nbsp;<a href=\"https://workupload.com/file/XeX5H2TC6Ks\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Workupload</a>&nbsp;–&nbsp;<a href=\"https://send.cm/d/gILw\" rel=\"nofollow noopener\" style=\"border: 0px; box-sizing: border-box; color: #da463a; margin: 0px; outline: 0px; padding: 0px; text-decoration-line: none; vertical-align: baseline;\" target=\"_blank\">Sendcm</a></p></div>",
-      "downloads": 0,
+      "downloads": 1,
       "folderId": "f_mppfc768_ya5wj6h2f",
       "isLink": false,
       "lastModified": 1781498635724,
@@ -19243,7 +19251,7 @@
       ],
       "createdAt": 1781156190349,
       "description": "",
-      "downloads": 0,
+      "downloads": 1,
       "folderId": "f_mq0tdwni_0kyym5hjm",
       "isLink": false,
       "lastModified": 1781156190349,
@@ -20320,7 +20328,7 @@
       ],
       "createdAt": 1781486591921,
       "description": "",
-      "downloads": 6,
+      "downloads": 7,
       "folderId": "f_mp6sunl4_or57y3gxd",
       "isLink": false,
       "lastModified": 1781486591921,
@@ -21294,7 +21302,7 @@
       ],
       "createdAt": 1781493511770,
       "description": "** Tools Information !!\nHuawei Boas Firmware\nHuawei Bootloader Unlock\nHuawei Flash Update.app\nHuawei Oem Noti/Theme\nHuawei Network Unlock\nQualcomm Rom Backup\nQualcomm Firehose\nQualcomm 9006 block 0 write\nQualcomm MMC Drive\nQualcomm Save Path Read 9008\nQualcomm Save Path Read (ADB)\nQualcomm Partition Backup All\nQualcomm Partition Format eMMC\nQualcomm Partition sean\nQualcomm Partition Backup/ Format/write\nQualcomm Firmware rawprogram0.xml\nQualcomm Firmware Patch0.xml",
-      "downloads": 5,
+      "downloads": 7,
       "folderId": "f_mqdrga34_wfiqp3gsz",
       "isLink": false,
       "lastModified": 1781493522337,
@@ -21446,7 +21454,7 @@
       ],
       "createdAt": 1781496708213,
       "description": "**Firehose Finder Tool for Qualcomm Devices - FREE**\nThe Firehose Finder tool is designed to help users locate the appropriate programmer for their specific Qualcomm devices. To begin, users can click the \"Poll the device with a reboot into emergency mode\" button, which retrieves the device's ID for selecting the correct programmer. If certain identifiers are unavailable, users can manually input details such as the device's \"Model,\" \"Manufacturer,\" and \"Alternative name.\" For those unsure of the exact identifiers, the tool offers a \"Device Collection\" tab to assist with device searches.",
-      "downloads": 15,
+      "downloads": 16,
       "folderId": "f_mqdrga34_wfiqp3gsz",
       "isLink": false,
       "lastModified": 1781496708213,
@@ -21814,7 +21822,7 @@
       ],
       "createdAt": 1781498429235,
       "description": "🔍 What Is This New FRP Loophole?\nThis method allows FRP removal even when the device is locked. The tool automatically enables ADB through MTP mode and removes FRP with one click.\n\nUSB Debugging turns ON automatically\nPhone connects in MTP mode\nOne-click FRP erase\nWorks on Android 16\nNo flashing. No firmware. No complicated tricks.",
-      "downloads": 0,
+      "downloads": 2,
       "folderId": "f_mppfc768_ya5wj6h2f",
       "isLink": false,
       "lastModified": 1781498429235,
@@ -21930,7 +21938,7 @@
       ],
       "createdAt": 1781499037367,
       "description": "",
-      "downloads": 0,
+      "downloads": 1,
       "folderId": "f_mppfc768_ya5wj6h2f",
       "isLink": false,
       "lastModified": 1781499037367,
@@ -24886,7 +24894,7 @@
       ],
       "createdAt": 1781582605089,
       "description": "",
-      "downloads": 5,
+      "downloads": 6,
       "folderId": "f_mqf4u5qs_49twakrzn",
       "isLink": false,
       "lastModified": 1781582605089,
@@ -25552,7 +25560,7 @@
       ],
       "createdAt": 1781585092984,
       "description": "MR GSM PRO v9.1 RAMDisk Options\nThe MR GSM PRO v9.1 tool offers powerful RAMDisk features that allow users to boot their devices into RAMDisk mode for various advanced operations. These RAMDisk options in MR GSM PRO v9.1 support multiple iOS versions and device models.\n\nCheck Device\nCheck Device 6/6P\nBoot RAM iPhone/iPad iOS 12 To 15\nBoot RAM iPhone iOS 16x\nBoot RAM iPad iOS 16 To 17x\nRAMDisk Passcode Backup\nRAMDisk Passcode Activate\nRAMDisk Erase",
-      "downloads": 2,
+      "downloads": 4,
       "folderId": "f_mp6sunl4_or57y3gxd",
       "isLink": false,
       "lastModified": 1781585113871,
@@ -31308,7 +31316,7 @@
       ],
       "createdAt": 1782046319128,
       "description": "",
-      "downloads": 0,
+      "downloads": 1,
       "folderId": "f_mp6slktt_m1jmxog5l",
       "isLink": false,
       "lastModified": 1782046319128,
@@ -32424,7 +32432,7 @@
       ],
       "createdAt": 1782277041797,
       "description": "",
-      "downloads": 0,
+      "downloads": 1,
       "folderId": "f_mp6slktt_m1jmxog5l",
       "isLink": false,
       "lastModified": 1782277041797,
@@ -34420,7 +34428,7 @@
       ],
       "createdAt": 1782530062011,
       "description": "",
-      "downloads": 12,
+      "downloads": 13,
       "folderId": "f_mp6slktt_m1jmxog5l",
       "isLink": false,
       "lastModified": 1782530062011,
@@ -36201,7 +36209,7 @@
       ],
       "createdAt": 1782567870071,
       "description": "",
-      "downloads": 1,
+      "downloads": 2,
       "folderId": "f_mqdrga34_wfiqp3gsz",
       "isLink": false,
       "lastModified": 1782567870071,
@@ -37492,7 +37500,7 @@
       ],
       "createdAt": 1784293845052,
       "description": "",
-      "downloads": 2,
+      "downloads": 3,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1784293845052,
@@ -37609,7 +37617,7 @@
       ],
       "createdAt": 1785125523283,
       "description": "",
-      "downloads": 13,
+      "downloads": 16,
       "folderId": "f_mq7f7s06_6p5wmh3aa",
       "isLink": false,
       "lastModified": 1785125523283,
@@ -38032,7 +38040,7 @@
       ],
       "createdAt": 1786449130990,
       "description": "GSM PROF Auth Tool Features I Found\nMediate MTK Auth section\nPreloader-related options\nBROM connection options\nAuthorization-related functions\nAuto reboot option\nMTK FRP-related operation\nQualcomm flashing options\nCustom and automatic loader options\nPartition backup and erase options\nPartition Manager\nEFS backup, restore and wipe options\nToken Generate section\nXiaomi Mi Assistant functions\nFast boot device information\nConsole log for showing device communication",
-      "downloads": 32,
+      "downloads": 34,
       "folderId": "f_mpcgjkt0_nqa98ro9k",
       "isLink": false,
       "lastModified": 1786449130990,
@@ -38890,7 +38898,7 @@
       ],
       "createdAt": 1787190826657,
       "description": "MRST Pro v1.3.1 Free MRST Pro v1.3.1 Changelog\nMotorola MTK Fastboot\nAdded new Motorola MTK Fastboot method\nAdded FRP Reset\nAdded Bootloader Unlock\nAdded Manual LK Selection\nAdded Patch LK support\nExpanded Motorola MTK model support\nTested Motorola Models\nXT2343-5 - CANCUNF RETIN - Android 15 - V1TDS35H.83-20-5-6\nXT2255-2 - Android 13 - T2SVS33.68-21-10-21\nXT2303-2 - Android 15 - V1TLS35.73-60-3-8\nXT2307-2 - Android 15 - V1TMS35H.3-45-3-2-3\nXT2431-1 - Android 15 - V1TDS35H.83-20-5-7\nXT2453-1 - Android 16 - W1UCS36H.96-24-4-6\nXT2503-2 - Android 16 - W1VC36H.14-20-1\nXT2507-2 - Android 16 - W1VVS36H.7-21-5-1\nManual LK Method\nAdded MANUAL LK option for unlisted Motorola MTK models\nSelect the correct stock LK file from the device firmware\nUse PATCH LK before starting FRP or Bootloader operation\nSamsung Exynos\nAdded Samsung Exynos ADB Enable\nAdded Samsung Exynos FRP Reset\nJune 2026 and newer security patches are currently not supported for Exynos ADB FRP\nSamsung EDL\nAdded EDL Loader format and FRP support\nAdded new Samsung EDL loaders with updated BIT support\nSM-F711N - Galaxy Z Flip3 - BIT-E\nSM-F721B - Galaxy Z Flip4 - BIT-C\nSM-F926B - Galaxy Z Fold3 - BIT-I\nSM-F956B - Galaxy Z Fold6 - BIT-4\nSM-G998U - Galaxy S21 Ultra - BIT-J\nSM-G980U - Galaxy S20 - BIT-G\nSM-S901E - Galaxy S22 - BIT-E\nSM-S906N - Galaxy S22+ - BIT-9\nSM-S911B - Galaxy S23 - BIT-A\nSM-S916B - Galaxy S23+ - BIT-A\nSM-S918U - Galaxy S23 Ultra - BIT-8\nSM-S918U1 - Galaxy S23 Ultra - BIT-8\nSM-S918W - Galaxy S23 Ultra - BIT-8\nOther Changes\nExpanded model compatibility\nImproved overall speed and stability",
-      "downloads": 0,
+      "downloads": 2,
       "folderId": "f_mqdrga34_wfiqp3gsz",
       "isLink": false,
       "lastModified": 1787190826657,
@@ -39259,7 +39267,7 @@
       ],
       "createdAt": 1787840407838,
       "description": "Haafedk iCloud A12+ V15 Free CRACK Download (No Login Required)\nHaafedk iCloud A12+ V15 Features\nDevice Information\nBefore using other options, the tool includes a Read Device function. According to the provided feature list, it can show several device details.\n\nRead Device: Reads the connected device information.\nSerial Number: Displays the device serial number.\nECID: Shows the ECID information.\nIMEI: Displays the IMEI.\nUDID: Shows the UDID.\nMode: Displays the current device mode.\niOS Version: Shows the installed iOS version.\nProduct Type: Displays the device product type.\nBuild: Shows the build information.\nJailbreak Status: Displays the jailbreak status.\nActivation Status: Shows the activation status.\nRegion: Displays the device region.\nBypass Options\nThe V15 feature list includes several Hello Bypass and MDM bypass options. The requirements mentioned with each option should be checked before trying to use them.\n\nHello Bypass A12/A13: Listed for A12 and A13 devices.\nHello Bypass 4S – 17 Pro Max: This option is listed as requiring WiFi.\nHello Bypass iPhone – iPad: Listed with a jailbreak requirement.\nHello Bypass iOS 12 – 14: Also listed as requiring jailbreak access.\nBypass MDM Old: An option for the old MDM bypass method.\nBypass MDM New: An option for the new MDM bypass method.\nDevice Operations\nA few device-related operations are also included in the provided list.Read Device: Used to read device details.\nFix Drivers: An option related to drivers.\nWin Test Mode: A Windows Test Mode option.\nPatcher Settings\nThe patcher section includes three listed options.\n\nAdd MobileGestalt: An option for adding MobileGestalt.\nSupported Devices: Lets you check the listed supported devices section.\nChange Serial: An option related to changing the serial.\nOther Bypass Settings\nThere are also a few toggle-style options in the feature list.\n\nBlock OTA: An option related to blocking OTA.\nSkip Setup: An option for skipping setup.\nDisable Factory Reset: An option related to disabling factory reset.\nIncluded Tools\nThe software also lists two extra tools.\n\nDevice Manager: Opens the Device Manager tool.\nWinRa1n Jailbreak Tool: The WinRa1n Jailbreak Tool is included in the listed tools section.\niCloud Tools\nTwo iCloud-related options are mentioned in the V15 feature list.\n\nFix iCloud Login: An option related to fixing iCloud login.\nEnable Factory Reset: An option for enabling factory reset.\nInstallation Steps\nExtract the downloaded setup archive to a folder on your computer.\nOpen the extracted folder and run the setup file, such as HAAFEDK_A12_SETUP.exe.\nIf Windows Defender SmartScreen stops the application from opening, select More info and then choose Run anyway.\nContinue through the setup wizard and select the installation folder. The provided instructions mention C:\\Haafedk-iCloud-a12 as the usual default location.\nIf you want a shortcut on your desktop, select the option for creating one.\nClick Install and wait for the setup process to finish.\nWindows Defender may flag the software during installation. The provided instructions say that installation can be interrupted in this situation.\nIf you choose to change Windows Security settings, do so carefully. Temporarily disabling protections can create security risks, so this should only be considered when you fully trust the software source.\nAfter installation is complete, close the setup wizard.\nOpen the installation folder or use the desktop shortcut to start Haafedk A12.exe.\nThe provided instructions mention a cracked login button at the login screen for bypassing the credentials and opening the main dashboard.\nDownload Haafedk iCloud A12+ V15\nThe available information identifies this version as V15. Before downloading or installing any software, make sure you trust the source and understand the security risks mentioned in the installation instructions.",
-      "downloads": 122,
+      "downloads": 123,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1787881365705,
@@ -39654,7 +39662,7 @@
       ],
       "createdAt": 1788064352226,
       "description": "NEW Releaed Unlocktool Loader By Amiiz V2 02.09.2026\nUnlockTool_Loader_by_Amiiz 30.08.2026 ONLY LOADER\nUnlocktool Loader By Amiiz Free 30Days Free Downloaddfdfd",
-      "downloads": 2675,
+      "downloads": 2679,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1792378276665,
@@ -39942,7 +39950,7 @@
       ],
       "createdAt": 1788586031489,
       "description": "HSD AIO TOOL v1.0.4 Cr@ckedInstallation and First Setup\nTo install HSD AIO Tool, first locate HSD_AIO_TOOL.exe on the desktop. Right-click the file and choose the option to run it as Administrator. Continue through the installer prompts and enable the desktop shortcut option when it appears.\n\nContinue with the installation until the setup is complete. On the final screen, uncheck Launch HSD_AIO_TOOL and then click Finish.\n\nAfter installation, open the new desktop shortcut. The HSD LOGIN screen will appear. Click SIGN UP and enter the registration details requested by the program, including Name, Phone Number, Email, and Password. Then click CREATE ACCOUNT.\n\nA referral pop-up appears after account creation. Click CONTINUE TO LOGIN to continue to the main application.\n\nTesting Different Brand Sections\nDuring the provided test, several brand sections were opened and different operations were attempted. On Infinix, the SMART 7 HD (X6516) model was selected and the Factory Reset option was used.\n\nOn Motorola, the G85 5G (XT2427) model was selected and an Erase FRP operation was attempted. On Oppo, the A3s (CPH1853) model was selected and Read Info / Boot Device was attempted.\n\nRealme was also checked using the C17 (RMX2101) model. Read Info and Backup Security were attempted during the test.\n\nThese operations did not complete because the tool returned the same loader-related error across the tested brand operations.\n\nServer Loader Error\nThe main issue observed during the test was a server loader download failure. When operations were started on Infinix, Motorola, Oppo, and Realme, the tool attempted to prepare a loader but could not download it.\n\nThe displayed message was:\n\n>> LOADER DOWNLOAD FAILED :- NOT AVAILABLE ON SERVER\n\nThe tool then displayed:\n\nOperation Cancelled. Loader preparation failed.\n\nThis happened during Factory Reset, Erase FRP, and Read Info attempts. Based on the provided test, these operations could not be completed because the required loader was reported as unavailable on the server.",
-      "downloads": 17,
+      "downloads": 18,
       "folderId": "f_mpajwfy2_5pvx4efm9",
       "isLink": false,
       "lastModified": 1788586031489,
@@ -40568,7 +40576,7 @@
       ],
       "createdAt": 1788920024517,
       "description": "SaiduAllMe ADB Helper DOwnload\nFeatures \nADB-based Samsung bloatware removal\nAutomatically installs Shizuku and Canta\nAllows Knox packages to be searched in Canta\nSupports selecting multiple packages for removal\nClean option removes Shizuku and Canta after the process\nDeletes temporary text files during the cleanup step\n\nHow to Use SaiduAllMe ADB Helper\nDisconnect the internet and make sure ADB is enabled on the Samsung phone.\nConnect the phone to the computer and open SaiduAllMe ADB Helper.\nOpen the Run tab and click Start.\nThe tool will automatically install Shizuku and Canta on the phone.\nWhen the tool asks you to start Shizuku through ADB, open Shizuku on the phone and start it.\nReturn to the computer and click Next.\nCanta will then open on the phone. Accept the initial disclaimer.\nUse the search bar in Canta and search for knox.\nSelect the Knox-related packages you want to remove. The provided example shows six related packages selected.\nTap the trash can icon at the bottom of Canta.\nWhen the permission request appears, select Allow all the time so Canta can access Shizuku.\nTap OK to confirm the deletion of the selected packages.Clean Up After Removing Bloatware\nAfter removing the selected packages, go back to the SaiduAllMe ADB Helper on the computer. Click the Clean button at the top of the program.A confirmation message will appear. Click Yes to continue. The tool will automatically uninstall Shizuku and Canta and remove its temporary text files from the phone.",
-      "downloads": 43,
+      "downloads": 48,
       "folderId": "f_mp6sjxdd_c186cvizt",
       "isLink": false,
       "lastModified": 1788920024517,
@@ -41850,22 +41858,22 @@
       "downloads": 1
     },
     "f_mujnuufr_fw3xqy3wo": {
-      "downloads": 609
+      "downloads": 744
     },
     "f_mujobdrp_a0kyiu1lb": {
       "downloads": 3
     },
     "f_mujoebm6_whr9iztdq": {
-      "downloads": 2
+      "downloads": 6
     },
     "f_mukqvedw_h0mxfdlr9": {
       "downloads": 16
     },
     "f_mul53v0g_ksfdvh8c0": {
-      "downloads": 20
+      "downloads": 21
     },
     "f_mungwue4_ssh3649vj": {
-      "downloads": 1
+      "downloads": 3
     },
     "f_muoyk0or_dtpoc0981": {
       "downloads": 11
@@ -41874,7 +41882,7 @@
       "downloads": 3
     },
     "f_mut655be_o7a470wa1": {
-      "downloads": 2
+      "downloads": 3
     },
     "f_mutrq7kw_e7k8xybos": {
       "downloads": 1
@@ -41883,16 +41891,16 @@
       "downloads": 42
     },
     "f_muv5rdcu_rv6pii3df": {
-      "downloads": 19
+      "downloads": 27
     },
     "f_muxzkq2c_oi2fw2nyj": {
-      "downloads": 61
+      "downloads": 62
     },
     "f_mv0b5vgr_tnprijrhz": {
       "downloads": 6
     },
     "f_mv0d8qnp_6dwniwvy1": {
-      "downloads": 371
+      "downloads": 399
     },
     "f_mv0upr13_uf0lxh5wb": {
       "downloads": 32
@@ -41910,13 +41918,13 @@
       "downloads": 1
     },
     "f_mv8wncbz_tehw8fstb": {
-      "downloads": 38
+      "downloads": 39
     },
     "f_mv9192f2_7o3isekd8": {
       "downloads": 16
     },
     "f_mvd71f53_y34ovg05n": {
-      "downloads": 64
+      "downloads": 69
     },
     "f_mvenxn5r_2zdw1u0ug": {
       "downloads": 4
@@ -41928,7 +41936,7 @@
       "downloads": 3
     },
     "f_mveprays_of20tt2x8": {
-      "downloads": 7
+      "downloads": 9
     },
     "f_mvepxf8a_zhqof0xre": {
       "downloads": 3
@@ -41940,13 +41948,13 @@
       "downloads": 1
     },
     "f_mver2x1a_6xu283ujo": {
-      "downloads": 14
+      "downloads": 17
     },
     "f_mvf4vfui_3cj43leuo": {
       "downloads": 1
     },
     "f_mvhym171_flcivu4zb": {
-      "downloads": 164
+      "downloads": 165
     },
     "f_mvi47wxt_k1p1tge36": {
       "downloads": 1
@@ -41961,7 +41969,7 @@
       "downloads": 1
     },
     "f_mviwbds0_j50jryi56": {
-      "downloads": 1
+      "downloads": 2
     },
     "f_mviwhnjo_d0yapvnyz": {
       "downloads": 1
@@ -41970,10 +41978,13 @@
       "downloads": 1
     },
     "f_mvizmr9q_x6f051qv2": {
-      "downloads": 4
+      "downloads": 6
     },
     "f_mvj09lq0_8ae71vel3": {
-      "downloads": 6
+      "downloads": 9
+    },
+    "f_mvj0erz9_w28znzrk6": {
+      "downloads": 2
     },
     "f_mvj0g7h2_78s51o4ow": {
       "downloads": 1
@@ -41996,8 +42007,14 @@
     "f_mvj12ik6_xrq88f13a": {
       "downloads": 1
     },
+    "f_mvj13l8g_vprvw2al3": {
+      "downloads": 1
+    },
     "f_mvj165c4_m8pxsg3xi": {
       "downloads": 1
+    },
+    "f_mvj277ty_gtgww1qwh": {
+      "downloads": 2
     },
     "f_mvj2hkhb_b9moldvy8": {
       "downloads": 1
@@ -42014,14 +42031,23 @@
     "f_mvj34fjd_eu0367tts": {
       "downloads": 1
     },
-    "f_mvj4i2kq_rz5s4nxzl": {
+    "f_mvj4gj8b_tegzqy5bh": {
       "downloads": 3
+    },
+    "f_mvj4i2kq_rz5s4nxzl": {
+      "downloads": 4
+    },
+    "f_mvj4kq5e_xxjn1v1yd": {
+      "downloads": 2
     },
     "f_mvj4ljs2_4oyzku8id": {
-      "downloads": 3
+      "downloads": 6
+    },
+    "f_mvj4nyzb_arcobatbh": {
+      "downloads": 4
     },
     "f_mvj4yy7d_tb32kuhs8": {
-      "downloads": 2
+      "downloads": 5
     },
     "f_mvj5cmsi_thm7cjfgy": {
       "downloads": 1
@@ -42036,7 +42062,7 @@
       "downloads": 3
     },
     "f_mvjgxfri_s7nvb11wv": {
-      "downloads": 36
+      "downloads": 44
     },
     "f_mvjhmoa6_olnfdbhtz": {
       "downloads": 1
@@ -42048,19 +42074,19 @@
       "downloads": 2
     },
     "f_mvjloapy_ifzqjp095": {
-      "downloads": 489
+      "downloads": 539
     },
     "f_mvkdwhpe_jlhlec3mr": {
-      "downloads": 101
+      "downloads": 105
     },
     "f_mvkwj8ic_iadm9q1c9": {
       "downloads": 1
     },
     "f_mvkwtqz9_a0k6z1y5l": {
-      "downloads": 12
+      "downloads": 14
     },
     "f_mvkww5vj_gm547z2sn": {
-      "downloads": 1
+      "downloads": 3
     },
     "f_mvkx6ag1_qydud2bug": {
       "downloads": 1
@@ -42072,7 +42098,7 @@
       "downloads": 1
     },
     "f_mvkxdnyw_bz15na2an": {
-      "downloads": 2
+      "downloads": 3
     },
     "f_mvkxkwyn_tukdlw8y6": {
       "downloads": 2
@@ -42083,13 +42109,19 @@
     "f_mvkxo3u4_7vpimhiju": {
       "downloads": 1
     },
+    "f_mvkxql9h_d61volwzh": {
+      "downloads": 1
+    },
     "f_mvky218s_2i2b80kn8": {
-      "downloads": 5
+      "downloads": 6
     },
     "f_mvkykh2i_zj8su6ans": {
       "downloads": 2
     },
     "f_mvkylig2_vuahkgwrl": {
+      "downloads": 1
+    },
+    "f_mvkypfuw_jpgeb0ikc": {
       "downloads": 1
     },
     "f_mvkyqqiz_8vl86c0gm": {
@@ -42098,14 +42130,20 @@
     "f_mvkyusdh_bssyuntq7": {
       "downloads": 1
     },
+    "f_mvlxkf6p_7n66u68xe": {
+      "downloads": 2
+    },
     "f_mvlxoyvk_rpoe2p800": {
+      "downloads": 6
+    },
+    "f_mvlxukgm_xctzvr8v0": {
       "downloads": 1
     },
     "f_mvlzikax_bumgsvdp5": {
       "downloads": 2
     },
     "f_mvm9bc8e_yc0w2dkar": {
-      "downloads": 9
+      "downloads": 10
     },
     "f_mvm9en32_lgo9347v6": {
       "downloads": 1
@@ -42117,7 +42155,7 @@
       "downloads": 1
     },
     "f_mvnqenq6_3rmli8keb": {
-      "downloads": 137
+      "downloads": 149
     },
     "f_mvolgw3b_wpag2igpx": {
       "downloads": 9
@@ -42126,7 +42164,7 @@
       "downloads": 2
     },
     "f_mvq8bigo_e0mankztn": {
-      "downloads": 174
+      "downloads": 175
     },
     "f_mvsya0sa_14wnkmo2l": {
       "downloads": 5
@@ -42135,13 +42173,13 @@
       "downloads": 8
     },
     "f_mvszz4ms_3l62euxvk": {
-      "downloads": 13
+      "downloads": 15
     },
     "f_mvut7sj1_hw0zwtnlv": {
       "downloads": 31
     },
     "f_mvwb8f4q_wp1n8jvkn": {
-      "downloads": 32
+      "downloads": 34
     },
     "f_mvwfaiv5_duj6x4fvy": {
       "downloads": 2
@@ -42153,7 +42191,7 @@
       "downloads": 2
     },
     "f_mvz9t56k_xfktw4w4l": {
-      "downloads": 188
+      "downloads": 197
     },
     "f_mw06htp7_bs8fgyz5h": {
       "downloads": 1
@@ -42820,13 +42858,13 @@
       "unrarPassword": ""
     },
     "f_mw0lujnf_r2ddauw7b": {
-      "downloads": 16
+      "downloads": 26
     },
     "f_mw1y3l06_5tgnmgb9d": {
-      "downloads": 457
+      "downloads": 478
     },
     "f_mw2zfmo9_wevmy4hnp": {
-      "downloads": 151
+      "downloads": 160
     },
     "f_mw4bc2xd_4pduyuv39": {
       "downloads": 94
@@ -42844,7 +42882,7 @@
       "downloads": 7
     },
     "f_mwa6o7pu_hh80qqd18": {
-      "downloads": 4
+      "downloads": 5
     },
     "f_mwa8jweb_z2t9gaxua": {
       "downloads": 2
@@ -42856,10 +42894,10 @@
       "downloads": 34
     },
     "f_mwbkh9po_059g3id1w": {
-      "downloads": 6
+      "downloads": 7
     },
     "f_mwbmcvok_17hhin5ze": {
-      "downloads": 14
+      "downloads": 16
     },
     "f_mwcx0d6b_0xqgcnnw4": {
       "downloads": 26
@@ -42871,31 +42909,31 @@
       "downloads": 15
     },
     "f_mwhpwkcc_9v1j0t5aq": {
-      "downloads": 109
+      "downloads": 125
     },
     "f_mwj2atvl_mu1et3j5v": {
-      "downloads": 417
+      "downloads": 492
     },
     "f_mwj3ipd5_7f90120k3": {
-      "downloads": 51
+      "downloads": 54
     },
     "f_mwkqay72_bibalpgtm": {
-      "downloads": 410
+      "downloads": 438
     },
     "f_mwmxqxvj_opdbn4z65": {
       "downloads": 4
     },
     "f_mwn10r5n_mynqxlxo2": {
-      "downloads": 139
+      "downloads": 167
     },
     "f_mwog8u1p_mgltbmov": {
-      "downloads": 62
+      "downloads": 71
     },
     "f_mwogq4l2_66xswcm2u": {
       "downloads": 8
     },
     "f_mwps3dxv_n4ml4toly": {
-      "downloads": 21
+      "downloads": 26
     },
     "f_mwpt35sl_8pru6oxz8": {
       "downloads": 39
@@ -42907,10 +42945,10 @@
       "downloads": 5
     },
     "f_mwrswt8q_768ohboo3": {
-      "downloads": 32
+      "downloads": 42
     },
     "f_mwt4jwwl_t33ii9ucu": {
-      "downloads": 128
+      "downloads": 385
     },
     "f_mwu1woiv_m4b0e7bvx": {
       "downloads": 2
@@ -42922,49 +42960,49 @@
       "downloads": 1
     },
     "f_mwultxe7_81mcwpdrk": {
-      "downloads": 39
+      "downloads": 55
     },
     "f_mwuoj37m_s6r45fbgz": {
-      "downloads": 23
+      "downloads": 26
     },
     "f_mwvnjx5x_514tgwn17": {
       "downloads": 28
     },
     "f_mwwxbgkg_n3tr0gt9f": {
-      "downloads": 6
+      "downloads": 7
     },
     "f_mwytfywg_oa26b3t92": {
-      "downloads": 20
+      "downloads": 21
     },
     "f_mx1cwyoj_se9vcxveg": {
-      "downloads": 35
+      "downloads": 36
     },
     "f_mx2mxt8w_fe9vlk3bv": {
-      "downloads": 12
+      "downloads": 13
     },
     "f_mx34gef3_l3svr4idz": {
       "downloads": 20
     },
     "f_mx34t0au_cg609g0sm": {
-      "downloads": 13
+      "downloads": 19
     },
     "f_mx3a28ir_bmrkw57dp": {
-      "downloads": 54
+      "downloads": 64
     },
     "f_mx460fiy_u0zgulwaz": {
       "downloads": 23
     },
     "f_mx4pqvdn_j6z3ucoet": {
-      "downloads": 20
+      "downloads": 21
     },
     "f_mx4t7tab_fxv57vpse": {
       "downloads": 3
     },
     "f_mx5k3dgs_8mo7zl6pa": {
-      "downloads": 27
+      "downloads": 40
     },
     "f_mx5pbe1f_eydb3g8ym": {
-      "downloads": 16
+      "downloads": 21
     },
     "f_mx5pqe9t_rzvl47koj": {
       "downloads": 8
@@ -42973,31 +43011,1360 @@
       "downloads": 19
     },
     "f_mx7gor4u_tcn9i1kbi": {
-      "downloads": 13
+      "downloads": 15
     },
     "f_mx8edlqv_zf42gbaox": {
-      "downloads": 2
+      "downloads": 5
     },
     "f_mx95hl8e_r99lc8cbp": {
-      "downloads": 3
+      "downloads": 4
     },
     "f_mxa7hham_srtaowmwj": {
-      "downloads": 8
+      "downloads": 11
     },
     "f_mxcrb0i7_e7bramlsw": {
-      "downloads": 14
+      "downloads": 21
     },
     "f_mxd88qj1_x3f85mzcr": {
-      "downloads": 13
+      "downloads": 18
     },
     "f_mxd9g8j2_3cps8z3j1": {
-      "downloads": 28
+      "downloads": 46
     },
-    "f_mxekdggn_11xcncg7v": {
+    "f_mxe6vqpa_jqkiduk52": {
+      "downloads": 2
+    },
+    "f_mxe89tnt_fntu3sgvb": {
       "downloads": 1
     },
+    "f_mxejyk1q_a64dwp59u": {
+      "downloads": 9
+    },
+    "f_mxekdggn_11xcncg7v": {
+      "downloads": 3
+    },
     "f_mxelin3u_ex0jsm53z": {
+      "downloads": 55
+    },
+    "f_mxflmqus_binmmwsm0": {
+      "downloads": 33
+    },
+    "f_mxgxylxu_12feelz8f": {
+      "downloads": 7
+    },
+    "f_mxgy7113_b3i8bn4pi": {
+      "downloads": 21
+    },
+    "f_mxighijw_nfz1unwzg": {
+      "downloads": 8
+    },
+    "f_mxiz2zh5_eo3ct6ymk": {
+      "downloads": 5
+    },
+    "f_mxj0n2xw_60ur1g4fx": {
+      "downloads": 4
+    },
+    "f_mxjwdy05_m5419ivnd": {
+      "downloads": 3
+    },
+    "f_mxkaic69_70a989n75": {
+      "downloads": 18
+    },
+    "f_mxl967k9_vmbo7b4xe": {
+      "downloads": 11
+    },
+    "f_mxlaal2r_3chdc5wx1": {
+      "downloads": 25
+    },
+    "f_mxlcww6g_a12iyv8e3": {
+      "downloads": 3
+    },
+    "f_mxldgi08_3rspajjih": {
+      "downloads": 1
+    },
+    "f_mxlpr89l_tln3fupkr": {
+      "downloads": 32
+    },
+    "f_mxmr6j8b_z4h56p9c2": {
+      "downloads": 4
+    },
+    "f_mxn80v1w_pjs8kof50": {
       "downloads": 6
+    },
+    "f_mxn9fhos_xptwbs66m": {
+      "downloads": 7
+    },
+    "f_mxopoj3n_h344a0xq1": {
+      "downloads": 5
+    },
+    "f_mxopxpbs_7smyl4p6h": {
+      "downloads": 9
+    },
+    "f_mxpirmj3_y5qy0byx5": {
+      "downloads": 1
+    },
+    "f_mxplg26w_k89bh5vao": {
+      "downloads": 47
+    },
+    "f_mxq33xn7_pd9oeqtk9": {
+      "downloads": 2
+    },
+    "f_mxr0n5ia_sb5d9k5mj": {
+      "downloads": 33
+    },
+    "f_mxrctdzg_g0tiudzvi": {
+      "downloads": 1
+    },
+    "f_mxre36py_qz8daqtef": {
+      "downloads": 3
+    },
+    "f_mxrkwb02_eergr6jpf": {
+      "downloads": 8
+    },
+    "f_mxseayvu_3cffyw2qq": {
+      "downloads": 2
+    },
+    "f_mxsh2hy1_ttugzu0xm": {
+      "downloads": 31
+    },
+    "f_mxss5np8_4041l01t0": {
+      "downloads": 11
+    },
+    "f_mxssurpg_79ga20jdy": {
+      "downloads": 3
+    },
+    "f_mxubo3bw_77vhf3lep": {
+      "downloads": 6
+    },
+    "f_mxvd0w9q_uzfb5k90e": {
+      "downloads": 5
+    },
+    "f_my15ln88_k75nrpadz": {
+      "coverUrl": "https://eu-exstatic-vivofs.vivo.com/8Xa6evfY85lu15Pb/1585120956573/7a84963cf8c3f02636e1e9e3625e3cc8.png",
+      "covers": [
+        "https://eu-exstatic-vivofs.vivo.com/8Xa6evfY85lu15Pb/1585120956573/7a84963cf8c3f02636e1e9e3625e3cc8.png"
+      ],
+      "createdAt": 1798092083672,
+      "description": "📁VIVO Y17 PD1901DF DUMP FILES 128GB\nFile Name: VIVO Y17 PD1901DF DUMP File\nStorage: 128GB\nDump Type: Full Userarea\nBoot1: Included\nBoot2: Included\nEXT_CSD: Included\nUserdata: Excluded\nSecurity Patch: 2026-08-01\nSource: Normal Device Backup\n\nInformation\tDetail\nBrand\tVIVO\nModel\tVIVO Y17\nModel Number\tPD1901DF\nInternal Storage\t128GB\nSecurity Patch\t2026-08-01\nFile Type\tFull User Area Dump\nBoot1\tIncluded\nBoot2\tIncluded\nEXT_CSD\tIncluded\nUser area\tFull Backup\nUser data\tExcluded / Not included\nBackup Condition\tNormal Device",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798092083672,
+      "link": "https://drive.google.com/file/d/1kD6pZ6_hC39Ytn31o38Or7AWDgAeE93b/view",
+      "links": [
+        {
+          "label": "VIVO Y17 PD1901DF DUMP FILES 128GB",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1kD6pZ6_hC39Ytn31o38Or7AWDgAeE93b/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "VIVO Y17 PD1901DF DUMP FILES 128GB",
+      "password": "",
+      "publishUrl": "vivo-y17-pd1901df-dump-files-128gb",
+      "published": true,
+      "size": "2.5G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my15r6no_wnxwu0plo": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2024/11/file-backup-scatter-vivo-y12-y15-pd1901f-577x1024.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2024/11/file-backup-scatter-vivo-y12-y15-pd1901f-577x1024.jpg"
+      ],
+      "createdAt": 1798092342132,
+      "description": "Vivo Y12 / Y15 PD1901F (1904) Scatter Backup Files – Brick Solution After Update\n\n🔧How to Write Vivo Y12 / Y15 Scatter Backup Files\nOpen UnlockTool , go to the MediaTek tab , and check Format & Repartition .\nInsert the scatter file, check all partitions , then click Flash .\nConnect the device while pressing the Volume Up + Down button until the MTK USB Port is detected .\nWait for the flashing process to complete. The device will restart and enter the menu automatically.\nIf after flashing it still restarts or is stuck on the logo , there may be a hardware problem (for example, a broken resistor).",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798092342132,
+      "link": "https://drive.google.com/file/d/1Obe-yUAqkeDjpb-gRMdPrwE4hdqRlYxU/view",
+      "links": [
+        {
+          "label": "Vivo Y12 / Y15 PD1901F (1904) Scatter Backup Files",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1Obe-yUAqkeDjpb-gRMdPrwE4hdqRlYxU/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y12 / Y15 PD1901F (1904) Scatter Backup Files",
+      "password": "",
+      "publishUrl": "vivo-y12-y15-pd1901f-1904-scatter-backup-files",
+      "published": true,
+      "size": "2.4G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my15tirx_8q61j95wt": {
+      "coverUrl": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1543223054055/49e8c2ea4cd8c14ce2efbd2b218c01ee.png",
+      "covers": [
+        "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1543223054055/49e8c2ea4cd8c14ce2efbd2b218c01ee.png",
+        "https://therxtx.com/wp-content/uploads/2024/11/file-backup-vivo-v11-pd1813f-rxtx.jpg"
+      ],
+      "createdAt": 1798092451149,
+      "description": "Vivo V11 (PD1813F) Backup File",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798092451149,
+      "link": "https://drive.usercontent.google.com/download?id=1hD5uSlXBwXulQ55ucP1fpq7YOfRSwhYl&export=download&authuser=0",
+      "links": [
+        {
+          "label": "Vivo V11 (PD1813F) Backup File",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.usercontent.google.com/download?id=1hD5uSlXBwXulQ55ucP1fpq7YOfRSwhYl&export=download&authuser=0"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo V11 (PD1813F) Backup File",
+      "password": "",
+      "publishUrl": "vivo-v11-pd1813f-backup-file",
+      "published": true,
+      "size": "2.1G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my15vmy3_uwbt0o96b": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2024/11/vivo-y20g-pd2066f-backup-scatter-rxtx.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2024/11/vivo-y20g-pd2066f-backup-scatter-rxtx.jpg"
+      ],
+      "createdAt": 1798092549867,
+      "description": "Vivo Y20G (PD2066F) Backup Scatter – Tested\n\n📌Vivo Y20G PD2066F Scatter Backup File Specifications\nBuilt-in internal: 128GB\nBackup using: UnlockTool\nSecurity: Old (2022)\nUses: Flashing, system restore, eMMC replacement",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798092549867,
+      "link": "https://drive.usercontent.google.com/download?id=1GMSvapPMeJ2XuNXNKfd4UM9PzJGhHVok",
+      "links": [
+        {
+          "label": "Vivo Y20G (PD2066F) Backup Scatter",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.usercontent.google.com/download?id=1GMSvapPMeJ2XuNXNKfd4UM9PzJGhHVok"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y20G (PD2066F) Backup Scatter",
+      "password": "",
+      "publishUrl": "vivo-y20g-pd2066f-backup-scatter",
+      "published": true,
+      "size": "2.9G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my15y9w7_s66pn108g": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2024/11/file-dump-vivo-y20-qualcomm-pd2039f-rxtx.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2024/11/file-dump-vivo-y20-qualcomm-pd2039f-rxtx.jpg"
+      ],
+      "createdAt": 1798092672920,
+      "description": "Vivo Y20 Qualcomm PD2039F (V2027) Dump File – Tested\n🔧How to Write Dump File Vivo Y20 Qualcomm PD2039F\n✅Preparation Before Flashing\n⚠ Make sure to backup IMEI first (Lun5) to protect network data.\n\n⚡Flashing Steps\n1️⃣ Backup the IMEI (Lun5) first.\n2️⃣ Reset the UFS.\n3️⃣ Enter the LUN Only dump, then write it.\n4️⃣ Switch to the Factory Image tab, then load the XML file.\n5️⃣ Or you can also directly write the full version with only the XML folder.\n6️⃣ Check all partitions, then start the write process.\n7️⃣ Restore the previously saved IMEI backup.\n8️⃣ Perform a Factory Reset & Erase FRP.\n9️⃣ If using a UFS with a different capacity, don't forget to fix the table.\n🔟 Reinstall the UFS to the device.\n\n📌 After power on, the IMEI remains safe and the device returns to normal!",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798092672920,
+      "link": "https://drive.usercontent.google.com/download?id=14YssdkVXTLDC5eq_n9G5pZvDTB0q93jQ&export=download&authuser=0",
+      "links": [
+        {
+          "label": "Vivo Y20 Qualcomm PD2039F (V2027) Dump File – Tested",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.usercontent.google.com/download?id=14YssdkVXTLDC5eq_n9G5pZvDTB0q93jQ&export=download&authuser=0"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y20 Qualcomm PD2039F (V2027) Dump File",
+      "password": "",
+      "publishUrl": "vivo-y20-qualcomm-pd2039f-v2027-dump-file",
+      "published": true,
+      "size": "2.9G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1e6oac_b25xtjnhd": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2024/11/dump-vivo-y12s-pd2036f-v2026.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2024/11/dump-vivo-y12s-pd2036f-v2026.jpg"
+      ],
+      "createdAt": 1798106501748,
+      "description": "Vivo Y12s PD2036F V2026 DUMP FREE\n\n📌Vivo Y12s PD2036F Dump File Information:\nModel: Vivo Y12s\nCode: PD2036F (V2026)\nBackup with: UFI Box\nUses: Repair bootloop, hard brick, and others",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798106501748,
+      "link": "https://drive.usercontent.google.com/download?id=1t2uN4-9GL6CkDtU8W1aEEqryrFPE2ZGk&export=download&authuser=0&fbclid=IwY2xjawGTY_BleHRuA2FlbQIxMQABHXMF5hKZ2hUczXryH5D_hpaSluKCO3Qo_4hNDimYZS2FMnfQivaLiW11CQ_aem_rH2dT_9XZV9WAc3PLxKlhA",
+      "links": [
+        {
+          "label": "Vivo Y12s PD2036F V2026 DUMP",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.usercontent.google.com/download?id=1t2uN4-9GL6CkDtU8W1aEEqryrFPE2ZGk&export=download&authuser=0&fbclid=IwY2xjawGTY_BleHRuA2FlbQIxMQABHXMF5hKZ2hUczXryH5D_hpaSluKCO3Qo_4hNDimYZS2FMnfQivaLiW11CQ_aem_rH2dT_9XZV9WAc3PLxKlhA"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y12s PD2036F V2026 DUMP",
+      "password": "",
+      "publishUrl": "vivo-y12s-pd2036f-v2026-dump",
+      "published": true,
+      "size": "2.4 GB",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1e94yi_xgqnsyy5m": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2024/11/full-dump-vivo-y35-2022-pd2225kf-771x1024.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2024/11/full-dump-vivo-y35-2022-pd2225kf-771x1024.jpg"
+      ],
+      "createdAt": 1798106616666,
+      "description": "Vivo Y35 2022 (PD2225KF) Full Dump  – UFS\n📌Full Information📌 Vivo Y35 2022 PD2225KF\n✅ Device: Vivo Y35 2022 (PD2225KF)\n✅ Chipset: Qualcomm Snapdragon\n✅ Storage: UFS (256GB)\n✅ File Type: Full Dump (Backup Firmware)\n\n⚠️ IMPORTANT!\n\nFix Table / Fix GPT if the internal capacity of the device is different.\nBackup IMEI partition before performing UFS erase.\n\n🔧How to Write Full Dump Vivo Y35 2022 PD2225KF :\n1️⃣ Backup IMEI (LUN5) first.\n2️⃣ Reset UFS to erase old data.\n3️⃣ Insert the Dump LUN Only file , then write it .\n4️⃣ Move to Factory Image , then load the XML file .\n🔹 Alternative: You can also write only the XML folder .\n🔹 Check all partitions , then write it . Restore the previously saved\n5️⃣ IMEI backup\n6️⃣ Factory Reset & Erase FRP to clean the device after flashing.\n7️⃣ If the UFS capacity is different, don't forget to Fix Table / Fix GPT .\n8️⃣ Reinstall the UFS to the device.",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798106616666,
+      "link": "https://drive.usercontent.google.com/download?id=1hLiLSZoMQlcVfQMbOqBFrFaCK1BqQL9n&export=download&authuser=0",
+      "links": [
+        {
+          "label": "Vivo Y35 2022 (PD2225KF) Full Dump",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.usercontent.google.com/download?id=1hLiLSZoMQlcVfQMbOqBFrFaCK1BqQL9n&export=download&authuser=0"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y35 2022 (PD2225KF) Full Dump",
+      "password": "",
+      "publishUrl": "vivo-y35-2022-pd2225kf-full-dump",
+      "published": true,
+      "size": "3.9 GB",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1eb1v6_u5q5z8ps2": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2024/11/backup-scatter-vivo-y19-pd1934f-768x1024.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2024/11/backup-scatter-vivo-y19-pd1934f-768x1024.jpg"
+      ],
+      "createdAt": 1798106705970,
+      "description": "Vivo Y19 PD1934F Scatter Backup Files\n🔧 How to Write Vivo Y19 PD1934F Scatter Backup File for EMMC Replacement\n1️⃣ Prepare a new EMMC (empty) & write preloader only.\n2️⃣ Install the EMMC to the device.\n3️⃣ Enter the scatter file & check “Format All + Repartition”.\n4️⃣ Check all partitions, then click “Flash”.\n5️⃣ Connect the USB while pressing the Volume Up + Down buttons until the device is detected as an MTK USB Port .\n6️⃣ Wait until the flashing process is complete.\n\n📌 God willing, this file already includes the IMEI.",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798106705970,
+      "link": "https://drive.usercontent.google.com/download?id=1MF62-qLt8z1Wpn3Mbpul0UD_gOkHktXD&export=download&authuser=0",
+      "links": [
+        {
+          "label": "Vivo Y19 PD1934F Scatter Backup Files",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.usercontent.google.com/download?id=1MF62-qLt8z1Wpn3Mbpul0UD_gOkHktXD&export=download&authuser=0"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y19 PD1934F Scatter Backup Files",
+      "password": "",
+      "publishUrl": "vivo-y19-pd1934f-scatter-backup-files",
+      "published": true,
+      "size": "2.9G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1epg48_brb94fgyq": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2024/11/file-backup-vivo-y73s-5g-refurbished-768x1024.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2024/11/file-backup-vivo-y73s-5g-refurbished-768x1024.jpg"
+      ],
+      "createdAt": 1798107377624,
+      "description": "Refurbished Vivo Y73s 5G Backup File\n🛠️How to Use Vivo Y73s 5G Refurbished Backup Files\nHere's a step-by-step flashing guide using this refurbished backup file . Be sure to follow the steps correctly for optimal results.\n\n🔧Preparation & Tools Needed\nUnlockTool, Pandora, AMT , or other MTK flashing tools\nOriginal USB cable\nPC/Laptop with MediaTek drivers installed\nNV Backup (highly recommended for safety)\n📥Flashing Steps\n1️⃣Open Perform Load the Enable Click Wait until the device is detected as Flashing process will start After finished, MTK-supported flashing tool . NV Backup or Full Backup as a precaution. scatter file into the tool. Format + Repartition option. Check all partitions you want to flash. Flash , then press Volume Up + Volume Down simultaneously and connect USB cable. Preloader in Device Manager. automatically . restore NV if required.",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798107377624,
+      "link": "https://www.mediafire.com/file/fmjsf588jlyxfji/VIVO_Y73S_REFURBISH_PD2031F_UNLOCKTOOL.rar/file",
+      "links": [
+        {
+          "label": "Vivo Y73s 5G Backup File",
+          "urls": [
+            {
+              "password": "",
+              "url": "https://www.mediafire.com/file/fmjsf588jlyxfji/VIVO_Y73S_REFURBISH_PD2031F_UNLOCKTOOL.rar/file"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y73s 5G Backup File",
+      "password": "",
+      "publishUrl": "vivo-y73s-5g-backup-file",
+      "published": true,
+      "size": "3.75GB",
+      "unrarPassword": ""
+    },
+    "f_my1etaql_8mioqylbo": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2024/11/dump-vivo-y30-pd1987-1024x576.png",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2024/11/dump-vivo-y30-pd1987-1024x576.png"
+      ],
+      "createdAt": 1798107557277,
+      "description": "Vivo Y30 PD1987 Dump File – Backup via UFI Box\n🔧 How to Write a Vivo Y30 PD1987 Dump File\n1️⃣ First, backup the NVRAM and NVDATA from the original eMMC.\n2️⃣Perform a full erase on the replacement eMMC.\n3️⃣Enter ext_csd, boot1, boot2, and userarea , then write .\n4️⃣Switch to the userpart tab , then load all partitions (except userdata) and write .\n5️⃣Restore the backed-up NVDATA and NVRAM .\n6️⃣ Special task : Factory reset and erase FRP.\n7️⃣Reinstall the eMMC.",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798107557277,
+      "link": "https://drive.google.com/file/d/1yYmVuKKFNCqA17GFCTKuDnkUTD56i3V6/view",
+      "links": [
+        {
+          "label": "Vivo Y30 PD1987 Dump File",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1yYmVuKKFNCqA17GFCTKuDnkUTD56i3V6/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y30 PD1987 Dump File",
+      "password": "",
+      "publishUrl": "vivo-y30-pd1987-dump-file",
+      "published": true,
+      "size": "3.1G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1ey8mi_qk3kc80d9": {
+      "coverUrl": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1659699927864/9f29f9303b7808271646d01342a3db6c.png",
+      "covers": [
+        "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1659699927864/9f29f9303b7808271646d01342a3db6c.png"
+      ],
+      "createdAt": 1798107787818,
+      "description": "Vivo Y16 V2204 PD2216F Dump – Easy Jtag Plus\n📁Vivo Y16 Scatter Dump File Information:\n🔸 Type: EMMC File\n🔸 Security Version: Security Patch March 2025\n🔸 Status: Tested – Can Write EMMC & Update OTA\n🔸 Format: XML Dump\n🔧Tools & Files Required:\n✅Vivo Y16 Backup / Dump File ( EMMC Clean version recommended )\n✅Box Flashing: Easy JTAG (Classic & Plus), F64, MipiTester or UFI Box (optional)\n✅Easy JTAG Plus Old & Easy JTAG Classic software\n✅Minimal ADB & Fastboot for additional commands\n🛠️Tutorial Write Dump XML Vivo Y16 via Easy JTAG\nEMMC Clean / Not Clean\nOpen Easy JTAG EMMC Tool (old version)\nGo to the “Write by Vendor” tab\nSelect Vendor: Qualcomm (Only to be able to Load the Dump File)\nClick “rawprogram0” , then select the dump file in the folder\nCheck all partitions\nAlso enable the “Partition” and “Erase Before Writing” options.\nClick the Flash button button , wait for the process to complete 100%\nWrite Boot1, Boot2 (According to the eMMC installed ( Clean or Not Clean )\nWrite ext_csd (Config MTK 0x48 )\nAfter Write Dump is complete:\nOpen Easy JTAG Classic\nUse the Fix Table feature\nAlso do Wipe Userdata and FRP\nReinstall the EMMC into the device\nThe device will automatically restart and enter recovery mode.\nSelect Format Data , wait for the process to complete and the device will enter the main menu.\n\"If you are having problems with Red State and your phone keeps restarting, this is usually caused by an incompatible eMMC.\"\n\n🔓Disabling Application Exceptions and Vivo Update Features\nFollow this guide to disable daemon protection and automatic Vivo updates after flashing. The commands used are safe and tested.\n\n🔧ADB Commands\nadb shell service call package 134 s16 com.vivo.daemonService i32 0 132 0\nadb shell service call package 134 s16 com.bbk.updater i32 0 132 0\n📌Steps:\nEnable USB Debugging on Vivo devices\nRun Minimal ADB Fastboot on PC\nConnect the device to the PC using a USB cable\nRun the ADB commands above one by one, then press Enter",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798107787818,
+      "link": "https://www.mediafire.com/file/xfkaln5c8h74xl7/(therxtx.com)+Dump+XML+Vivo+Y16+Maret+32gb+ALL+BOX_joan.rar/file?action=check",
+      "links": [
+        {
+          "label": "Vivo Y16 V2204 PD2216F Dump",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://www.mediafire.com/file/xfkaln5c8h74xl7/(therxtx.com)+Dump+XML+Vivo+Y16+Maret+32gb+ALL+BOX_joan.rar/file?action=check"
+            },
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1EhLINFGlhPOALowNsnSEAVZ7vdEFHP0M/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y16 V2204 PD2216F Dump",
+      "password": "",
+      "publishUrl": "vivo-y16-v2204-pd2216f-dump",
+      "published": true,
+      "size": "3.59GB",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1fa5ap_4ip9a0ruz": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2024/12/dump-vivo-v20-se-pd2038-rxtx-1024x576.png",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2024/12/dump-vivo-v20-se-pd2038-rxtx-1024x576.png"
+      ],
+      "createdAt": 1798108343377,
+      "description": "Vivo V20 SE PD2038F Dump File\n🔧Vivo V20 SE PD2038 Dump File Writing Guide\n1️⃣ Backup IMEI (Lun5) first\n2️⃣ Reset UFS\n3️⃣ Enter the Lun Only Dump file, then write\n4️⃣ Move to Factory Image and load the XML file\n5️⃣ Check all partitions except userdata, then click Write\n6️⃣ Restore the saved IMEI backup\n7️⃣ Perform Factory Reset & Erase FRP\n8️⃣ Reinstall the UFS to the device\n9️⃣ After the device turns on, do a manual data wipe",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798108343377,
+      "link": "https://drive.google.com/file/d/13pOANkWXWfrA1WV-IX8yjKkKWRtbn2NO/view",
+      "links": [
+        {
+          "label": "Vivo V20 SE PD2038F Dump File",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/13pOANkWXWfrA1WV-IX8yjKkKWRtbn2NO/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo V20 SE PD2038F Dump File",
+      "password": "",
+      "publishUrl": "vivo-v20-se-pd2038f-dump-file",
+      "published": true,
+      "size": "3.6G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1fevut_guwp19rbj": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2024/12/scatter-vivo-y83-pd1803bf-rxtx.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2024/12/scatter-vivo-y83-pd1803bf-rxtx.jpg"
+      ],
+      "createdAt": 1798108564421,
+      "description": "Vivo Y83 PD1803BF Scatter Backup Files – Brick and eMMC\n\n🔧eMMC Replacement & Flashing Guide🔧 Vivo Y83 PD1803BF\n1️⃣ Remove the old eMMC (Carefully pry the eMMC out)\n2️⃣ Use a supported replacement eMMC (example: KMGD)\n\nIf it is not supported, do a cleaning eMMC , then write the CID to KMGD and re-provision\n3️⃣ Enter the Factory Image tab\n4️⃣ Load the scatter file, check “Repartition”, then write Preloader only\n5️⃣ Clean the glue on the PCB, then install the new eMMC\n6️⃣ Do a full flash using UnlockTool (UT)\nSelect Mediatek MTK Universal\nEnter scatter file\nCheck Format and Repartition\nMake sure all partitions are checked\nClick Flash (no need to press any buttons, just plug in the USB)\n7️⃣ Wait until the process is complete, the device will automatically enter the menu with the IMEI already ON",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798108564421,
+      "link": "https://drive.google.com/file/d/1KYrJJ63pLBtfGuSrBQ9WmT4z9S9imCtj/view",
+      "links": [
+        {
+          "label": "Vivo Y83 PD1803BF Scatter Backup Files – Brick and eMMC",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1KYrJJ63pLBtfGuSrBQ9WmT4z9S9imCtj/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y83 PD1803BF Scatter Backup Files",
+      "password": "",
+      "publishUrl": "vivo-y83-pd1803bf-scatter-backup-files",
+      "published": true,
+      "size": "2.0G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1fiptf_c5xrdfkg7": {
+      "coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1kDLeSRV_DgAZkr5LBGPsu174Psad-2u6QnTAnI0uBA&s=10",
+      "covers": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1kDLeSRV_DgAZkr5LBGPsu174Psad-2u6QnTAnI0uBA&s=10"
+      ],
+      "createdAt": 1798108743219,
+      "description": "Vivo Y15s PD2140EF (V2120) Dump File eMMC BGA254 Tested\nVivo Y15s PD2140EF Dump File Information\nFollowing are the details of the available dump files:\n\nDevice : Vivo Y15s\nModel : PD2140EF\nVariant : V2120\nStorage : 32GB\nStorage Type : eMMC BGA254\nBackup Tool : UFI Box\nStatus : Tested\n\n\nVivo Y15s PD2140EF (V2120) Write Dump File Guide\nFollow these steps when replacing the eMMC:\n\n1️⃣ Backup NVRAM & NVDATA from the default eMMC (if it can still be backed up)\n\n2️⃣ Perform a Full Erase on the replacement eMMC before the write process\n\n3️⃣ Enter and write the following file:\n\next_csd\nBoot 1\nBoot 2\nUser area\n4️⃣ Go to the Userareapart tab , then load all partitions except userdata , then write\n\n5️⃣ Restore the previously backed up NVDATA & NVRAM\n\n6️⃣ Run Special Task: Factory Reset & Erase FRP\n\n7️⃣ If you are using an eMMC with a capacity above 32GB , resize it first.\n\n8️⃣ Install eMMC into the device and perform a test",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798108743219,
+      "link": "https://www.mediafire.com/file/rtiur5so2xk2qdo/(therxtx.com)+Dump_Vivo+Y15s+pd2140ef_patch+Oktober2024_joan.rar/file?action=check",
+      "links": [
+        {
+          "label": "Vivo Y15s PD2140EF (V2120) Dump File",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://www.mediafire.com/file/rtiur5so2xk2qdo/(therxtx.com)+Dump_Vivo+Y15s+pd2140ef_patch+Oktober2024_joan.rar/file?action=check"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y15s PD2140EF (V2120) Dump File",
+      "password": "",
+      "publishUrl": "vivo-y15s-pd2140ef-v2120-dump-file",
+      "published": true,
+      "size": "2.25GB",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1fo8d6_u2o6onihd": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/01/vivo-y17s-pd2317f-dump-file-rxtx-461x1024.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/01/vivo-y17s-pd2317f-dump-file-rxtx-461x1024.jpg"
+      ],
+      "createdAt": 1798109000538,
+      "description": "Vivo Y17s PD2317F Dump File (V2310) – Full Partition\n🔧How to Write Vivo Y17s PD2317F Dump File for eMMC Replacement\n1. HOW TO WRITE DUMP VIVO Y17S VIA UFI BOX:\n\nIdentify eMMC\nEnter Factory Image\nIn Vendor select Qualcomm\nEnter rawprogram0\nCheck all WRITE partitions\nEnter Boot1 and Boot2\nWrite Config (ext_csd)\nResize (if using eMMC NOT 128gb)\nFactory Reset\nNote: For eMMC that is not 128GB, the Resize process is mandatory so that the entire storage capacity can be recognized correctly.\n\n2. HOW TO WRITE DUMP VIVO Y17S VIA MIPITESTER BOX:\n\nIdentify eMMC\nEnter Factory Image\nSelect XML\nSelect XML Folder\nCheck all WRITE partitions\nEnter Boot1 and Boot2\nWrite Config (ext_csd)\nFix All Luns (if using eMMC not 128gb)\nFactory Reset\nNote: The Fix All LUNs feature is required for the eMMC capacity configuration to be read correctly after the dump write process.\n\n3. HOW TO WRITE DUMP VIVO Y17S VIA Easy Jtag Plus BOX:\n\nIdentify eMMC (easy jtag plus old)\n“Write by Vendor” Tab\nSelect Qualcomm, Check XML\nSelect XML Folder (rawprogram0)\nCheck all partitions and check erase Before, then WRITE\nEnter Boot1 and Boot2\nWrite Config (ext_csd)\nOpen Easy Jtag Tool (jtag classic)\nMaximize the monitor screen\nIn the Partition tab, click the Fix Table wrench icon (to avoid OTA updates)\nFactory Reset",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798109000538,
+      "link": "https://drive.google.com/file/d/15S34Kio-KfIzbKnYF69KxD2fqLt-grwD/view",
+      "links": [
+        {
+          "label": "Vivo Y17s PD2317F Dump File (V2310)",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/15S34Kio-KfIzbKnYF69KxD2fqLt-grwD/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y17s PD2317F Dump File (V2310)",
+      "password": "",
+      "publishUrl": "vivo-y17s-pd2317f-dump-file-v2310",
+      "published": true,
+      "size": "3.9G",
+      "unrarPassword": ""
+    },
+    "f_my1fthdk_v0gkhfsjr": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/01/file-dump-vivo-y12s-2021-pd2060f-qualcomm-1024x576.png",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/01/file-dump-vivo-y12s-2021-pd2060f-qualcomm-1024x576.png"
+      ],
+      "createdAt": 1798109245496,
+      "description": "Vivo Y12s 2021 PD2060F Qualcomm Dump File – Full Tested",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798109245496,
+      "link": "https://drive.google.com/file/d/1Q7rbCT9cJ4awplf760dmlWWvpFH-p6pn/view",
+      "links": [
+        {
+          "label": "Vivo Y12s 2021 PD2060F Qualcomm Dump File",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1Q7rbCT9cJ4awplf760dmlWWvpFH-p6pn/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y12s 2021 PD2060F Qualcomm Dump File",
+      "password": "",
+      "publishUrl": "vivo-y12s-2021-pd2060f-qualcomm-dump-file",
+      "published": true,
+      "size": "2.6G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1fy8yo_9ibcxupju": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/02/vivo-y91c-pd1818hf-scatter-backup-rxtx-771x1024.jpeg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/02/vivo-y91c-pd1818hf-scatter-backup-rxtx-771x1024.jpeg",
+        "https://therxtx.com/wp-content/uploads/2025/02/vivo-y91c-pd1818hf-scatter-backup-1024x576.png"
+      ],
+      "createdAt": 1798109467872,
+      "description": "Vivo Y91C PD1818HF Scatter Backup – Fix Bootloop Repair eMMC\n📌How to Write Vivo Y91C PD1818HF Scatter Backup File :\n1️⃣Open the supported tool ( UnlockTool, Pandora, AMT, etc. )\n2️⃣ Check the Vivo Security Up 2023 preloader auth\n3️⃣ Backup NV first for security\n4️⃣Enter the scatter file and check format & repartition\n5️⃣ Check all partitions , then click Flash\n6️⃣ Press the volume up & down buttons while plugging in the USB until the preloader is detected in Device Manager\n7️⃣ Wait until the flashing process is complete\n8️⃣ Restore NV after flashing\n\n⚠ Important: Before execution, backup NV first just in case!",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798109467872,
+      "link": "https://drive.google.com/file/d/19gExOCDOUJeofD38ltjSPFy2z3BNIM7E/view",
+      "links": [
+        {
+          "label": "Vivo Y91C PD1818HF Scatter Backup",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/19gExOCDOUJeofD38ltjSPFy2z3BNIM7E/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y91C PD1818HF Scatter Backup",
+      "password": "",
+      "publishUrl": "vivo-y91c-pd1818hf-scatter-backup",
+      "published": true,
+      "size": "1.8G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1g1ovi_kt1ezo869": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/03/file-dump-vivo-y02t-pd2236jf-rxtx-771x1024.jpeg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/03/file-dump-vivo-y02t-pd2236jf-rxtx-771x1024.jpeg",
+        "https://therxtx.com/wp-content/uploads/2025/03/file-dump-vivo-y02t-pd2236jf-1024x576.png"
+      ],
+      "createdAt": 1798109628462,
+      "description": "VIVO Y02T PD2236JF (V2254) Dump File FREE \n📌 VIVO Y02T PD2236JF (V2254) Dump File Details\nDump: 256MB\nUserpart scatter full (except userdata)\n🛠️ How to Write Dump File VIVO Y02T PD2236JF (V2254)\n🔧 Using EasyJtag Plus\n1️⃣Prepare a replacement eMMC that is supported and empty. 2️⃣Extract the dump file. 3️⃣Open the Jtag eMMC Tool Old software . 4️⃣Identify the eMMC, then enter Rom1 , Rom2 , Rom3 , and extCSD , then write. 5️⃣Move to the Write by Vendor tab , click Try to Read Table from eMMC . 6️⃣In the vendor column, select Mediatek from Scatter , then enter the scatter file from the scatter dump folder. 7️⃣Uncheck Repartition and Erase Before Writing , then click Write . 8️⃣Perform a Factory Reset . 9️⃣Reinstall the eMMC.\n\n🔧 Using UFI Box\n1️⃣Prepare a replacement eMMC that is supported and empty. 2️⃣Extract the dump file. 3️⃣Open the UFI eMMC Tool Box software . 4️⃣Identify the eMMC, then enter:\n\nRom1 in Userarea\nRom2 in Boot1\nRom3 in Boot2\nextCSD and write. 5️⃣Move to the Userarea Part tab , enter the userparts one by one (except userdata) , and then write. 6️⃣Run Special Task: Factory Reset . 7️⃣Reinstall the eMMC.",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798109628462,
+      "link": "https://drive.google.com/file/d/1yEVq49Ii3JG0FxrghWOUQMxzie_hwhkg/view",
+      "links": [
+        {
+          "label": "VIVO Y02T PD2236JF (V2254) Dump File",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1yEVq49Ii3JG0FxrghWOUQMxzie_hwhkg/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "VIVO Y02T PD2236JF (V2254) Dump File",
+      "password": "",
+      "publishUrl": "vivo-y02t-pd2236jf-v2254-dump-file",
+      "published": true,
+      "size": "3.6G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1ghagg_ex7cr83ox": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/04/vivo-x80-pd2183bf-dump-1024x600.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/04/vivo-x80-pd2183bf-dump-1024x600.jpg",
+        "https://therxtx.com/wp-content/uploads/2025/04/vivo-x80-pd2183bf-dump-file-rxtx-576x1024.jpg"
+      ],
+      "createdAt": 1798110356272,
+      "description": "Download VIVO X80 PD2183BF Dump File – Fix Bootloop & Restore Fast\n\nVIVO X80 Brief Specifications\nChipset : MediaTek Dimensity 9000\nRAM : 8GB / 12GB\nStorage : 128GB / 256GB / 512GB (UFS 3.1)\nScreen : 6.78-inch AMOLED, 120Hz\nMain Camera : 50MP + 12MP + 12MP\nBattery : 4500mAh, Fast Charging 80W\n\nHow to Write VIVO X80 PD2183BF Dump File\n🔥 Method 1: Write with JCID (Recommended!)\n1️⃣ Backup NV (Mandatory!) – Avoid the risk of losing IMEI.\n2️⃣ Erase All LUNs – Wipe the partition completely empty.\n3️⃣ Extract the dump file to an easily accessible folder.\n4️⃣ Write the dump file using JCID .\n5️⃣ Write all LUNs , from LUN 0 to LUN 2. 6️⃣\n6️⃣ the previously backed up NV.\n7️⃣ Factory reset and erase FRP .\n8️⃣ Reinstall UFS .\n\n✅ Instantly back ON! Tested and successful.\n\n💡 Method 2: Write with Easy JTAG Plus\n1️⃣ Open Easy JTAG Plus .\n2️⃣ Backup NVData and NVRAM . Backup default\n3️⃣ c onfig . Reset UFS . Restore previously backed up C onfig . Enter LUN 0 to LUN 2, then write . Restore NV backup . Factory reset and erase FRP . Reinstall UFS .\n4️⃣\n5️⃣\n6️⃣\n7️⃣\n8️⃣\n9️⃣\n\n🔧 Method 3: Write with MipiTester\n🔹 The write method is the same as the JCID and Easy Jtag Plus methods\n\n1️⃣ Backup NV – Avoid the risk of losing IMEI.\n2️⃣ Erase All LUNs – Wipe the partition completely empty.\n3️⃣ Extract the dump file to an easily accessible folder.\n4️⃣ Write the dump file using MipiTester .\n5️⃣ Write all LUNs , from LUN 0 to LUN 2. 6️⃣\n6️⃣ the previously backed up NV.\n7️⃣ Factory reset and erase FRP .\n8️⃣ Reinstall UFS .",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798110356272,
+      "link": "https://drive.google.com/file/d/1iF8p4K5ruTeONUK_nhGAyqfpU0T_WdJb/view",
+      "links": [
+        {
+          "label": "VIVO X80 PD2183BF Dump File",
+          "urls": [
+            {
+              "password": "",
+              "url": "https://drive.google.com/file/d/1iF8p4K5ruTeONUK_nhGAyqfpU0T_WdJb/view"
+            },
+            {
+              "password": "",
+              "url": "https://drive.google.com/file/d/1iF8p4K5ruTeONUK_nhGAyqfpU0T_WdJb/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "VIVO X80 PD2183BF Dump File",
+      "password": "",
+      "publishUrl": "vivo-x80-pd2183bf-dump-file",
+      "published": true,
+      "size": "6.5G",
+      "unrarPassword": ""
+    },
+    "f_my1glfap_zfvimgrsw": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/05/file-scatter-vivo-y30-pd1987f-rxtx-542x1024.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/05/file-scatter-vivo-y30-pd1987f-rxtx-542x1024.jpg"
+      ],
+      "createdAt": 1798110549169,
+      "description": "Vivo Y30 PD1987F Scatter File Tested for Flashing & eMMC\n🔧How to Use Vivo Y30 Scatter Backup Files\n✅Preparation Before Flashing\nBefore carrying out the flashing process, make sure you back up your NV to keep your IMEI data safe.\n\n⚡eMMC Replacement Steps\n1️⃣ Write Preloader Only using the selected tool\n2️⃣Remove and install the appropriate new eMMC\n3️⃣Open the flashing tool, activate the Format + Repartition\n4️⃣ option Check all partitions on the scatter, then click Flash\n5️⃣ If after flashing the phone bootloop, repeat flashing using Pandora Tool\n6️⃣ After success, the device will enter the main menu\n\n📌 If you don't have an NV backup, don't worry... this file already includes the IMEI, so there's no need to re-enter it manually.",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798110549169,
+      "link": "https://drive.google.com/file/d/1M7paxDLS5X_LAyOyRxd8d_7P9tqpbkVL/view",
+      "links": [
+        {
+          "label": "Vivo Y30 PD1987F Scatter File Tested",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1M7paxDLS5X_LAyOyRxd8d_7P9tqpbkVL/view"
+            }
+          ]
+        },
+        {
+          "label": "Vivo Y30 PD1987 Dump File – Backup via UFI Box",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1yYmVuKKFNCqA17GFCTKuDnkUTD56i3V6/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y30 PD1987F Scatter File Tested",
+      "password": "",
+      "publishUrl": "vivo-y30-pd1987f-scatter-file-tested",
+      "published": true,
+      "size": "2.6G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1goeht_68g62dggz": {
+      "coverUrl": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1569318650446/111c4d0fab8e99412895f2d50e875584.png",
+      "covers": [
+        "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1569318650446/111c4d0fab8e99412895f2d50e875584.png"
+      ],
+      "createdAt": 1798110688097,
+      "description": "Full Dump XML Vivo V17 Pro PD1931F– Easy JTAG Plus Results",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798110688097,
+      "link": "https://drive.google.com/file/d/1yIy7U804oc7C4zAlEqLBR8GR2QBjZuUj/view",
+      "links": [
+        {
+          "label": "Vivo V17 Pro PD1931F Full Dump XML",
+          "urls": [
+            {
+              "password": "",
+              "url": "https://drive.google.com/file/d/1yIy7U804oc7C4zAlEqLBR8GR2QBjZuUj/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo V17 Pro PD1931F Full Dump XML",
+      "password": "",
+      "publishUrl": "vivo-v17-pro-pd1931f-full-dump-xml",
+      "published": true,
+      "size": "3.3G",
+      "unrarPassword": ""
+    },
+    "f_my1h4bki_0u3lhf5j5": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/07/dump-vivo-y27s-pd2280rf-rxtx-1024x576.png",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/07/dump-vivo-y27s-pd2280rf-rxtx-1024x576.png"
+      ],
+      "createdAt": 1798111430802,
+      "description": "Full Dump Vivo Y27s PD2280RF Qualcomm (XML) – Complete MipiTester Backup\n📱 Vivo Y27s PD2280RF Brief Specifications\nDisplay: 6.64″ IPS LCD, 1080 x 2388 pixels\nChipset: Snapdragon 680 4G (6nm)\nCPU: Octa-core Kryo 265\nRAM: 8 GB\nROM: 128 GB, 128 GB + microSD\nRear Camera: 50 MP + 2 MP\nFront Camera: 8 MP\nBattery: 5000 mAh, 44W fast charging\nOS: Android 13, Funtouch OS 13\nStorage: UFS 2.2 BGA153\n\n🛠 How to Flash Dump Vivo Y27s PD2280RF via MipiTester\n🔧 Steps:\nConnect UFS storage to MipiTester Gear 2\nEnter Factory Mode\nSelect the XML backup dump result\nCheck all partitions you want to write.\nClick WRITE and wait for the process to complete\nAfter flashing is complete → do Factory Reset and Erase FRP\n💡 If the UFS capacity is not exactly the same, please adjust the table (Fix Table) before using it on the device.\n\nVideo Write Full Dump VIVO Y27S PD2280RF using Easy Jtag Plus",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798111454306,
+      "link": "https://drive.google.com/file/d/1xwn-p0xBwlfsAISgZ4oMubFRpmXIbT62/view",
+      "links": [
+        {
+          "label": "Vivo Y27s PD2280RF Qualcomm (XML) Full Dump",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1xwn-p0xBwlfsAISgZ4oMubFRpmXIbT62/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y27s PD2280RF Qualcomm (XML) Full Dump",
+      "password": "",
+      "publishUrl": "vivo-y27s-pd2280rf-qualcomm-xml-full-dump",
+      "published": true,
+      "size": "6.9G",
+      "unrarPassword": ""
+    },
+    "f_my1h89so_syudm3gvj": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/07/file-backup-vivo-y12s-pd2036f-v2026-770x1024.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/07/file-backup-vivo-y12s-pd2036f-v2026-770x1024.jpg"
+      ],
+      "createdAt": 1798111615128,
+      "description": "Download Backup File Vivo Y12s PD2036F Tested & Free OTA Update!\n📁Vivo Y12s PD2036F Backup File Information:\n🔸 Type : EMMC File / Backup Scatter\n🔸 Status : Tested – Can Write EMMC & Update OTA\n🔸 Password: ❌None, can be used directly\n🔸 Format : Scatter-based (MTK)\n🔧Tools & Files Required:\n✅Vivo Y12s Backup / Dump File (recommended to use EMMC Clean)\n✅Flashing Tool: Unlocktool, Pandora, Android Multi Tool, etc.\n✅eMMC Box: Easy Jtag Plus, Ufi box, Flash64, etc.\n\n🛠️Tutorial for Writing Backup Files Vivo Y12s PD2036F via Easy JTAG Plus\nUse EMMC Clean file to get free OTA updates\nOpen Easy JTAG EMMC Tool (old version)\nGo to the “Write by Vendor” tab\nSelect Vendor: MediaTek\nClick “Scatter” , select the scatter file from the backup folder\nCheck all partitions includinguserdata\nEnable the “Partition” and “Erase Before Writing” options.\nClick Flash , wait for the process to complete 100%\nAfter it finishes:\nOpen Easy JTAG Classic\nUse the Fix Table feature\nInstall EMMC into the device\nThe device will automatically turn on and enter the menu.\nLive with Registered IMEI\n🔧Steps for Flashing Vivo Y12s PD2036F Backup File via UnlockTool:\n1️⃣ Open UnlockTool , go to the MediaTek tab , then check the Format & Repartition Enter the scatter file , then check all available partitions, then click Flash Connect the device to the PC while pressing the Volume Up + Down buttons simultaneously until it is detected as an MTK USB Port flashing process to complete – the device will restart automatically and enter the main menu\n2️⃣\n3️⃣\n4️⃣Wait for the process",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798111615128,
+      "link": "http://drive.usercontent.google.com/download?id=1Up8ogbo1jXC6rt8PzV6a1u2FgdDB2n3g&export=download&authuser=0",
+      "links": [
+        {
+          "label": "Vivo Y12s PD2036F Tested",
+          "urls": [
+            {
+              "password": "",
+              "url": "http://drive.usercontent.google.com/download?id=1Up8ogbo1jXC6rt8PzV6a1u2FgdDB2n3g&export=download&authuser=0"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y12s PD2036F Tested",
+      "password": "",
+      "publishUrl": "vivo-y12s-pd2036f-tested",
+      "published": true,
+      "size": "2.4G",
+      "unrarPassword": ""
+    },
+    "f_my1hbd54_cz4324b0d": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/08/scatter-vivo-y01-pd2140f-rxtx-771x1024.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/08/scatter-vivo-y01-pd2140f-rxtx-771x1024.jpg"
+      ],
+      "createdAt": 1798111759432,
+      "description": "Vivo Y01 PD2140F (32GB) Scatter Readback FREE\nVivo Y01 PD2140F Scatter File Information\nFile Type : Readback Scatter (MediaTek)\nDevice : Vivo Y01\nModel : PD2140F\nInternal Capacity : 32GB\nBackup Tool : UnlockTool\nStatus : Tested\nSecurity Patch : October 1, 2024\nFlash Tool Compatibility : UnlockTool, Easy JTAG Plus, UFI Box\nAdditional Functions : Suitable for EMMC replacement ( eMMC replacement )\n\nVivo Y01 PD2140F Scatter File Usage\nOvercoming bootloop problems, total death, or stuck logo.\nRestore the device's original firmware.\nBackup before software repair.\nFlashing after EMMC replacement to get the device back to life.\nFlashing Tutorial via UnlockTool\nOpen UnlockTool on your PC/Laptop.\nSelect the MediaTek chipset according to your device.\nLoad the downloaded scatter file.\nCheck all required partitions (full recommended).\nConnect the phone in the off state while pressing Volume Up + Down .\nClick Start/Flash and wait for the process to complete.\nThe device will restart automatically.\n🛠️ Tutorial on Writing File Backup via Easy JTAG Plus\nUse EMMC Clean to avoid OTA updates.\n\nOpen Easy JTAG EMMC Tool (old version).\nGo to the “Write by Vendor” tab .\nSelect Vendor: MediaTek .\nClick “Scatter” , then select the scatter file from the backup folder.\nCheck all partitions including userdata .\nEnable the “Partition” and “Erase Before Writing” options .\nClick Flash and wait for the process to complete 100%.\nAfter it finishes:\nOpen Easy JTAG Classic .\nUse the Fix Table feature .\nInstall EMMC into the device.\nThe device will automatically turn on and enter the menu.\nIMEI is registered and the device is ready to use.\n🛠️ Tutorial on Writing Backup Files via UFI Box\nOpen UFI EMMC ToolBox .\nGo to the Factory Image tab .\nSelect the MediaTek vendor .\nInsert the scatter file from the backup folder.\nCheck all available partitions.\nIf the Repartition option appears , check it too.\nClick Write and wait until the process is 100% complete.\nOnce done, do a Factory Reset .\nIf you use EMMC above 32GB, don't forget to Resize so that the partition size is appropriate.",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798111759432,
+      "link": "https://drive.google.com/file/d/1uutHYvBtaWqOBOJKF4RukiRY2mmKRf0p/view",
+      "links": [
+        {
+          "label": "Vivo Y01 PD2140F (32GB) Scatter Readback",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1uutHYvBtaWqOBOJKF4RukiRY2mmKRf0p/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y01 PD2140F (32GB) Scatter Readback",
+      "password": "",
+      "publishUrl": "vivo-y01-pd2140f-32gb-scatter-readback",
+      "published": true,
+      "size": "2.1G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1hfe3y_dc03cti6i": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/08/vivo-v40-lite-5g-pd2418f-dump-full-rxtx-771x1024.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/08/vivo-v40-lite-5g-pd2418f-dump-full-rxtx-771x1024.jpg",
+        "https://therxtx.com/wp-content/uploads/2025/08/vivo-v40-lite-5g-pd2418f-dump-full-1024x576.png"
+      ],
+      "createdAt": 1798111947310,
+      "description": "Dump Vivo V40 Lite 5G PD2418F – Tested, Fix Bootloop\n\nVivo V40 Lite 5G PD2418F Quick Specifications\nDisplay: – (6.6 inches) AMOLED\nChipset: – Snapdragon 4 Gen 2\nRAM: – 8 and 12GB / LPDDR4X\nROM/Storage: 256 and 512 GB (UFS 2.2)\nOS: – (Android 14, Android 15, FuntouchOS)",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798111947310,
+      "link": "https://drive.google.com/file/d/12wXO1MwnmhjAytIDRb88L6vHDwP39iEx/view",
+      "links": [
+        {
+          "label": "Vivo V40 Lite 5G PD2418F Dump File",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/12wXO1MwnmhjAytIDRb88L6vHDwP39iEx/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo V40 Lite 5G PD2418F Dump File",
+      "password": "",
+      "publishUrl": "vivo-v40-lite-5g-pd2418f-dump-file",
+      "published": true,
+      "size": "6.9G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1hipud_huyrzqlru": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/08/dump-xml-vivo-v30-5g-pd2323f-rxtx-768x1024.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/08/dump-xml-vivo-v30-5g-pd2323f-rxtx-768x1024.jpg"
+      ],
+      "createdAt": 1798112102485,
+      "description": "Dump XML Vivo V30 5G PD2323F – Tested on Normal Device \nDevice\tVivo V30 5G\nSource Condition\tNormal / No Problem , direct backup from healthy unit\nBackup Method\tBox F64\nFile Type\tFull Dump (XML) – rawprogram.xml, patch0.xml,\nInternal Source\t256GB\nStatus\tTested – Verified Boot\nCompression\t.rar /zip\n\nVivo V30 5G Quick Specifications\nScreen: 6.78-inch AMOLED\nChipset: Qualcomm Snapdragon 7 Gen 3\nRAM: 8GB / 12GB LPDDR4X\nROM/Storage: 256GB (UFS 2.2)\nOS: Android 14 /15, FuntouchOS 14",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798112102485,
+      "link": "https://drive.usercontent.google.com/download?id=1c9JypepYRJdBV_367_zXOcEoYVioQ7zy&export=download&authuser=0",
+      "links": [
+        {
+          "label": "Vivo V30 5G PD2323F Dump XML",
+          "urls": [
+            {
+              "password": "",
+              "url": "https://drive.usercontent.google.com/download?id=1c9JypepYRJdBV_367_zXOcEoYVioQ7zy&export=download&authuser=0"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo V30 5G PD2323F Dump XML",
+      "password": "",
+      "publishUrl": "vivo-v30-5g-pd2323f-dump-xml",
+      "published": true,
+      "size": "8GB",
+      "unrarPassword": ""
+    },
+    "f_my1ho28t_mecar8zcb": {
+      "coverUrl": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1659699927864/9f29f9303b7808271646d01342a3db6c.png",
+      "covers": [
+        "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1659699927864/9f29f9303b7808271646d01342a3db6c.png"
+      ],
+      "createdAt": 1798112351837,
+      "description": "Vivo Y16 Tested XML Dump File – Backup MipiTester Gear 2 (Security Patch March 2025)\nHow to Write Vivo Y16 XML Dump File\nHere are the steps to flash using Vivo Y16 XML Dump :\n\neMMC Identification\nConnect the device to the MipiTester tool/box.\nPerform Identify eMMC to ensure the device is detected correctly.\nGo to the Factory Image Tab\nIn the software, select the Factory Image menu .\nClick the Load XML option .\nSelect Vivo Y16 XML Dump Folder\nNavigate to the folder where the XML Dump file is stored.\nMake sure the file .xmlis readable in the tool.\nCheck All Partitions\nMake sure all partitions are checked (boot, system, vendor, userdata, etc.).\nDon't miss any important partitions.\nStart Flashing\nClick the Flash button .\nWait for the process to complete 100%.\nIf successful, the device will return to normal/ON .",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798112351837,
+      "link": "https://drive.google.com/file/d/1EhLINFGlhPOALowNsnSEAVZ7vdEFHP0M/view",
+      "links": [
+        {
+          "label": "Vivo Y16 Tested XML Dump File",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1EhLINFGlhPOALowNsnSEAVZ7vdEFHP0M/view"
+            },
+            {
+              "password": "jani1306",
+              "url": "https://www.mediafire.com/file/xfkaln5c8h74xl7/(therxtx.com)+Dump+XML+Vivo+Y16+Maret+32gb+ALL+BOX_joan.rar/file?action=check"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y16 Tested XML Dump File",
+      "password": "",
+      "publishUrl": "vivo-y16-tested-xml-dump-file",
+      "published": true,
+      "size": "3.59GB",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1hrqoq_yejl3ti05": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/08/scatter-vivo-y21a-pd2139jf-rxtx-461x1024.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/08/scatter-vivo-y21a-pd2139jf-rxtx-461x1024.jpg"
+      ],
+      "createdAt": 1798112523482,
+      "description": "Full Scatter Vivo Y21A PD2139JF (64GB) – Tested, Fix Bootloop & Directly ON!\n🎯Vivo Y21A PD2139JF Scatter File Usage\nOvercoming bootloop , stuck logo , or total dead condition\nRestore the device to its original firmware\nBackup as a precaution before software repair\nFlashing after EMMC replacement so that the device turns back on\nMakes it easy to restore system partitions without losing important data.\n🛠️Flashing Tutorial via UnlockTool\nRun UnlockTool on PC/Laptop\nSelect the MediaTek chipset according to your device\nLoad scatter file backup scatter file\nCheck all partitions (full recommended)\nConnect the cellphone when it is off , press Volume Up + Down\nClick Start/Flash , wait for the process to complete\nThe device will automatically restart\n🛠️Tutorial on Writing Backup Files via Easy JTAG Plus\nOpen Easy JTAG EMMC Tool\nGo to the “Write by Vendor” tab\nSelect MediaTek Vendor\nClick Scatter , select the scatter file from the backup\nCheck all partitions including userdata\nEnable the “Partition” and “Erase Before Writing” options.\nClick Flash , wait until it is 100% complete\n🛠️Tutorial on Writing File Backup via UFI Box\nOpen UFI EMMC ToolBox\nSelect the Factory Image tab\nSelect MediaTek Vendor\nLoad scatter file from backup\nCheck all partitions; enable the Repartition option if it appears.\nClick Write , wait until it's finished\nDo Factory Reset after flashing\nIf using EMMC >32 GB, resize the partition to fit.",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798112523482,
+      "link": "https://drive.google.com/file/d/1yxWsqLJWaQXrEkAQDaT1vORXxk-CuPyc/view",
+      "links": [
+        {
+          "label": "Vivo Y21A PD2139JF (64GB) Full Scatter",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1yxWsqLJWaQXrEkAQDaT1vORXxk-CuPyc/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y21A PD2139JF (64GB) Full Scatter",
+      "password": "",
+      "publishUrl": "vivo-y21a-pd2139jf-64gb-full-scatter",
+      "published": true,
+      "size": "3.1G",
+      "unrarPassword": ""
+    },
+    "f_my1hvba9_fjqdcw5i8": {
+      "coverUrl": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1747661613402/676bd1a3c03a0f8477c87dcead1c45d6.png",
+      "covers": [
+        "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1747661613402/676bd1a3c03a0f8477c87dcead1c45d6.png"
+      ],
+      "createdAt": 1798112690145,
+      "description": "Vivo Y19s PD2420F Dump File (Unisoc)\nFile Information:\nModel: Vivo Y19s PD2420F\nDevice: V2419\nChipset: Unisoc Tiger T606\nPlatform: UMS9230\nFormat: Full Userpart Dump\nBackup Contents: Userarea, Boot1, Boot2, EXT_CSD\nUserdata: Not included\nBrand\tVivo\nModel\tVivo Y19s PD2420F\nDevice / Product\tV2419\nPlatform\tUMS9230\nChipset\tUnisoc Tiger T606\nAndroid Version\tAndroid 16\nSDK Version\t36\nOperating System\tOriginOS 6\nSecurity Patch\t2026-08-01\nBuild ID\tBP2A.250605.031.A3\nFirmware Version\tPD2420F_EX_A_16.2.7.12.W20\nCPU ABI\tarm64-v8a\nBuild Type\tuser / release-keys",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798112690145,
+      "link": "https://drive.google.com/file/d/1id_E7DqRHTkzmdU9I1R5zS9BzYCcYDLr/view",
+      "links": [
+        {
+          "label": "Vivo Y19s PD2420F Dump File (Unisoc)",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1id_E7DqRHTkzmdU9I1R5zS9BzYCcYDLr/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y19s PD2420F Dump File (Unisoc)",
+      "password": "",
+      "publishUrl": "vivo-y19s-pd2420f-dump-file-unisoc",
+      "published": true,
+      "size": "6.4G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1hxsyc_zy6fxdsic": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/08/dump-vivo-y51a-pd2050f-1024x576.png",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/08/dump-vivo-y51a-pd2050f-1024x576.png"
+      ],
+      "createdAt": 1798112806356,
+      "description": "Latest Vivo Y51A PD2050F Dump File – Full XML Tested Backup 128GB\n\nVivo Y51A Brief Specifications\nAs a reminder, here are the basic specifications of the Vivo Y51A PD2050F:\n\nScreen: 6.58 inch IPS LCD, Full HD+ resolution\nChipset: Qualcomm Snapdragon 662\nRAM & Storage: 8GB RAM + 128GB internal\nRear Camera: 48MP (main) + 8MP (ultrawide) + 2MP (macro)\nFront Camera: 16MP\nBattery: 5000 mAh with 18W Fast Charging\nOS: Android 11, Funtouch OS 11\nWith these specifications, the Vivo Y51A is quite reliable in its mid-range class. However, if you encounter software issues, this dump file can be a quick fix.\n\nVivo Y51A PD2050F Dump File Information\nDevice: Vivo Y51A\nModel: PD2050F\nInternal Storage: 128GB\nFile Format: XML (full partition, except userdata)\nFile Size: ±3GB\nCompatible Tools: MipiTester, Easy JTAG Plus / Flash F64",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798112806356,
+      "link": "https://drive.usercontent.google.com/download?id=1QtC-zm8tIERmDF3G7bm1NWtDXd5Qfuyf&export=download&authuser=0",
+      "links": [
+        {
+          "label": "Vivo Y51A PD2050F Dump File",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.usercontent.google.com/download?id=1QtC-zm8tIERmDF3G7bm1NWtDXd5Qfuyf&export=download&authuser=0"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y51A PD2050F Dump File",
+      "password": "",
+      "publishUrl": "vivo-y51a-pd2050f-dump-file",
+      "published": true,
+      "size": "3.1G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1hzfog_sdzejan1f": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/09/backup-scatter-vivo-y21-2021-pd2139f-v2111-rxtx-771x1024.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/09/backup-scatter-vivo-y21-2021-pd2139f-v2111-rxtx-771x1024.jpg"
+      ],
+      "createdAt": 1798112882464,
+      "description": "Vivo Y21 2021 PD2139F/V2111 Scatter Backup File (64GB) – Completely Tested\n\nVivo Y21 2021 PD2139F Scatter Backup File This backup file is very useful for the following purposes:\n\nOvercoming bootloop problems\nUnbrick after wrong flashing\nRestore important partitions on Vivo Y21\nAs backup material before flashing experiments\neMMC Replacement\n📌 Vivo Y21 2021 PD2139F Scatter Backup File Description :\n\nModel: Vivo Y21 2021\nCode: PD2139F / V2111\nInternal: 64GB\nFile Type: Backup Scatter File\nBackup Tool: UnlockTool\nStatus: Tested (100% Working)\n\n🔧How to Remove Exception Notifications & Disable Automatic Updates on Vivo\nIf after flashing or restoring an exception or automatic update notification appears, please follow these steps:\n\nEnable USB Debugging on your Vivo Y21 phone.\nConnect the device to the PC.\nOpen Command Prompt (CMD) on your computer.\nType the following command to remove the exception notification : adb shell service call package 134 s16 com.vivo.daemonService i32 0 132 0then press Enter .\nTo disable automatic updates , type the following command: adb shell service call package 134 s16 com.bbk.updater i32 0 132 0and then press Enter .\n✅After this step, the exception notification and automatic updates will disappear.",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798112882464,
+      "link": "https://drive.usercontent.google.com/download?id=1a2-Ipxl41E3N_OrlY3Uicz7YRRz_nXwo&export=download&authuser=0",
+      "links": [
+        {
+          "label": "Vivo Y21 2021 PD2139F/V2111 Scatter Backup File",
+          "urls": [
+            {
+              "password": "",
+              "url": "https://drive.usercontent.google.com/download?id=1a2-Ipxl41E3N_OrlY3Uicz7YRRz_nXwo&export=download&authuser=0"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y21 2021 PD2139F/V2111 Scatter Backup File",
+      "password": "",
+      "publishUrl": "vivo-y21-2021-pd2139fv2111-scatter-backup-file",
+      "published": true,
+      "size": "2.9G",
+      "unrarPassword": ""
+    },
+    "f_my1i2irl_b1cermn8h": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/11/dump-ufi-vivo-y16-v2204-pd2216f-1024x576.png",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/11/dump-ufi-vivo-y16-v2204-pd2216f-1024x576.png"
+      ],
+      "createdAt": 1798113026433,
+      "description": "Vivo Y16 V2204 PD2216F UFI Dump – 32GB Internal Backup for eMMC Replacement\n\nDevice: Vivo Y16\nModel: V2204 / PD2216F\nInternal: 32GB\nDump File Size: 3.68GB\nBackup Tool: UFI Box\nStatus: Tested\nSecurity Patch: March 2025\n\n⚙️How to Write Dump UFI Vivo Y16 V2204 PD2216F\nIdentify eMMC\nPerform Erase & Factory Erase\nClean old structures so there are no conflicts.\nEnter the Factory Image Tab\nIn Vendor select Qualcomm\nEnter rawprogram0\nCheck all WRITE partitions\nEnter and Write Boot1 and Boot2 Files (According to eMMC Clean/Not Clean)\nSet Config MEDIATEK 0x48\nResize (if using eMMC above 32gb)\nEnter Special Task\n✅Factory Reset\n✅Erase FRP\nInstall eMMC to Board\nDo a final test and check Wifi, Baseband/IMEI.\n🔧Dump Main Function\nDead boot repair\nPartition restore\nSystem recovery\nFix no baseband\nFull eMMC replacement",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798113057630,
+      "link": "https://drive.google.com/file/d/1EhLINFGlhPOALowNsnSEAVZ7vdEFHP0M/view",
+      "links": [
+        {
+          "label": "Vivo Y16 V2204 PD2216F UFI Dump 32GB",
+          "urls": [
+            {
+              "password": "",
+              "url": "https://drive.google.com/file/d/1EhLINFGlhPOALowNsnSEAVZ7vdEFHP0M/view"
+            },
+            {
+              "password": "jani1306",
+              "url": "https://www.mediafire.com/file/xfkaln5c8h74xl7/%28therxtx.com%29+Dump+XML+Vivo+Y16+Maret+32gb+ALL+BOX_joan.rar/file?action=check"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y16 V2204 PD2216F UFI Dump 32GB",
+      "password": "",
+      "publishUrl": "vivo-y16-v2204-pd2216f-ufi-dump-32gb",
+      "published": true,
+      "size": "3.59GB",
+      "unrarPassword": ""
+    },
+    "f_my1i4x2l_3kh0tlajx": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2025/11/dump-vivo-v29e-5g-pd2325f-rxtx-768x1024.jpg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2025/11/dump-vivo-v29e-5g-pd2325f-rxtx-768x1024.jpg"
+      ],
+      "createdAt": 1798113138286,
+      "description": "Dump Vivo V29e 5G PD2325F – Backup F64 LUN Format – Tested\nVivo V29e 5G PD2325F Dump Usage\nThis dump file is perfect for:\n\n🔧 Bootloop / stuck logo repair\n⚡ Overcoming total death (deadboot) due to incorrect flashing\n♻️ Restore corrupted important partitions\n🧪 Advanced research & repair requirements (advance flashing)\n📌Vivo V29e 5G PD2325F Dump File Details\nModel: Vivo V29e 5G\nModel Code: PD2325F\nFile Format: LUN\nBackup from: Vivo V29e F64 unit (normal, no damage)\nFile Status: Tested, Safe to use\nDump Type: Full LUN Partition\nThis LUN format is very useful for technicians because:\n\nPartition structure remains intact\nMinimize the risk of mapping errors\nAccurate to restore damaged partitions on other devices\nCompatible with many flashing boxes & utilities",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798113138286,
+      "link": "https://drive.usercontent.google.com/download?id=11hfHnQQc0yLj9bprc0qmzdpecSMPLvTB&export=download&authuser=0",
+      "links": [
+        {
+          "label": "Vivo V29e 5G PD2325F Dump File",
+          "urls": [
+            {
+              "password": "",
+              "url": "https://drive.usercontent.google.com/download?id=11hfHnQQc0yLj9bprc0qmzdpecSMPLvTB&export=download&authuser=0"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo V29e 5G PD2325F Dump File",
+      "password": "",
+      "publishUrl": "vivo-v29e-5g-pd2325f-dump-file",
+      "published": true,
+      "size": "4.9G",
+      "unrarPassword": ""
+    },
+    "f_my1i9j0u_cztux510e": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2026/03/vivo-y18-pd2327f-dump-xml-1024x576.png",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2026/03/vivo-y18-pd2327f-dump-xml-1024x576.png"
+      ],
+      "createdAt": 1798113353358,
+      "description": "Vivo Y18 PD2327F Dump File – Full Backup\n📁 File Details:\nDevice: Vivo Y18\nModel: PD2327F\nChipset: MTK\nFile Type: Dump File\nFormat: XML & USERAREA\nBackup Tool: Easy JTAG Plus + MipiTester\nSecurity Patch: 2026\nStatus: Tested (Easy JTAG Plus)\nCondition: Backup from normal device",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798113353358,
+      "link": "https://drive.google.com/file/d/1FQt-NmUPyiFF1Q_52P_tU7EDv16UYM-_/view",
+      "links": [
+        {
+          "label": "Vivo Y18 PD2327F Dump File – Full Backup  F64, MIPITESTER",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1FQt-NmUPyiFF1Q_52P_tU7EDv16UYM-_/view"
+            }
+          ]
+        },
+        {
+          "label": "Vivo Y18 PD2327F Dump File – Full Backup  Easy Jtag Plus",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1hOqc83GOS9ZtoXz6MQqUtPHM5hx4n80k/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y18 PD2327F Dump File – Full Backup",
+      "password": "",
+      "publishUrl": "vivo-y18-pd2327f-dump-file-full-backup",
+      "published": true,
+      "size": "4.3G",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1idtnv_u7xhcr4d4": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2026/04/Vivo-Y02-PD2236F-Dump-XML-1024x576.png",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2026/04/Vivo-Y02-PD2236F-Dump-XML-1024x576.png"
+      ],
+      "createdAt": 1798113553771,
+      "description": "Vivo Y02 PD2236F Dump XML – Fix Phone Exception\nVivo Y02 PD2236F Device Information\nHere are the brief details of the device:\n\nModel: Vivo Y02\nType: PD2236F\nChipset: MediaTek Helio P22\nRAM: 2GB / 3GB\nStorage: 32GB\nOS: Android 12 (Funtouch OS)\nSecurity Patch: May 2025\nDump Advantage: Fix Phone Exception",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798113553771,
+      "link": "https://www.mediafire.com/file/1r8qlpz0d3mpyfh/(therxtx.com)+Dump+Vivo+Y02+PD2236F+Fix+Pengecualian+Telepon+(Security+Patch+Mei+2025).rar/file?action=check",
+      "links": [
+        {
+          "label": "Vivo Y02 PD2236F Dump XML",
+          "urls": [
+            {
+              "password": "",
+              "url": "https://www.mediafire.com/file/1r8qlpz0d3mpyfh/(therxtx.com)+Dump+Vivo+Y02+PD2236F+Fix+Pengecualian+Telepon+(Security+Patch+Mei+2025).rar/file?action=check"
+            },
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/1gpE8Z5fn-mOqTj7eysH23utgXM6V_zKV/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "Vivo Y02 PD2236F Dump XML",
+      "password": "",
+      "publishUrl": "vivo-y02-pd2236f-dump-xml",
+      "published": true,
+      "size": "2.23GB",
+      "unrarPassword": "jani1306"
+    },
+    "f_my1ihdw7_yijr49lf4": {
+      "coverUrl": "https://therxtx.com/wp-content/uploads/2026/05/Vivo-Y28-PD2365-Dump-XML-576x1024.jpeg",
+      "covers": [
+        "https://therxtx.com/wp-content/uploads/2026/05/Vivo-Y28-PD2365-Dump-XML-576x1024.jpeg"
+      ],
+      "createdAt": 1798113719959,
+      "description": "VIVO Y28 PD2365 Dump XML – Mipitester Gear 2 Backup\n\nFile Details\nDevice: VIVO Y28\nModel: PD2365\nType: Dump XML Backup\nTool: Mipitester Gear 2\nStorage: 128GB\nFormat: XML Backup\nStatus: Tested\nChipset: MediaTek\nXML Dump File Function\nThis XML backup file can be used for:\n\nRestore important partitions\nBackup security\nRepair corrupt system\nOvercoming mild deadboot\nNormalize device after failed flashing\nBackup important partition data",
+      "downloads": 0,
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "isLink": false,
+      "lastModified": 1798113719959,
+      "link": "https://drive.google.com/file/d/10N99i8EOdQYPmimaCKqCEKfrswf4MdoS/view",
+      "links": [
+        {
+          "label": "VIVO Y28 PD2365 Dump XML",
+          "urls": [
+            {
+              "password": "jani1306",
+              "url": "https://drive.google.com/file/d/10N99i8EOdQYPmimaCKqCEKfrswf4MdoS/view"
+            }
+          ]
+        }
+      ],
+      "loginPassword": "",
+      "loginUsername": "",
+      "name": "VIVO Y28 PD2365 Dump XML",
+      "password": "",
+      "publishUrl": "vivo-y28-pd2365-dump-xml",
+      "published": true,
+      "size": "4.4G",
+      "unrarPassword": ""
+    },
+    "f_my1ike1j_1vdvylyvb": {
+      "name": "VIVO Y100 5G PD2341F Dump File (XML)",
+      "folderId": "f_my15ix6h_pyzen2b76",
+      "size": "6.6GB",
+      "coverUrl": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1705654216508/9e94d5ee837bbb2e8d7984065da748de.png",
+      "covers": [
+        "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1705654216508/9e94d5ee837bbb2e8d7984065da748de.png"
+      ],
+      "password": "",
+      "unrarPassword": "",
+      "loginUsername": "",
+      "loginPassword": "",
+      "publishUrl": "vivo-y100-5g-pd2341f-dump-file-xml",
+      "description": "VIVO Y100 5G PD2341F Dump File (XML) Compatible with Y200e 5G\nDevice Information\nInformation\tDetail\nModel\tVIVO Y100 5G\n“This model is also known as Vivo Y200e 5G in some countries (India).”\nModel Number\tPD2341F\nChipset\tQualcomm Snapdragon 4 Gen 2\nStorage\t128GB / 256GB (Depending on Version)\nFormat\tXML Dump File\nStatus\tTested\nSupport\tMipiTester, EasyJTAG Plus, F64, JCID, etc\nDump File Function\nVIVO Y100 5G PD2341F Dump File can be used to solve various problems such as:\n\nBootloop\nStuck Vivo Logo\nDead After Flash\nBrick / Hard Brick\nSystem Corrupt\nInvalid Partition\nForgot Pattern (Certain Method)\nUFS Corrupt\nUpdate Failed\nError While Flashing\nRestore Partition\nHow to Write\nConnect ISP or remove IC as needed.\nBack up important data first.\nLoad Dump Folder\nClick Write .\nOnce done, Restore Backupan\nPerform a Factory Reset and Erase FRP if necessary.\nReinstall the device and then test it.",
+      "downloads": 0,
+      "link": "https://www.mediafire.com/file/ihnpssi50hp4puw/%2528therxtx.com%2529_Dump_VIVO_Y100_5G_PD2341F__joan.rar/file?action=check",
+      "isLink": false,
+      "published": true,
+      "links": [
+        {
+          "label": "VIVO Y100 5G PD2341F Dump File (XML)",
+          "urls": [
+            {
+              "url": "https://www.mediafire.com/file/ihnpssi50hp4puw/%2528therxtx.com%2529_Dump_VIVO_Y100_5G_PD2341F__joan.rar/file?action=check",
+              "password": "jani1306"
+            }
+          ]
+        }
+      ],
+      "createdAt": 1798113860119,
+      "lastModified": 1798113860119
     }
   },
   "images": {
@@ -53201,7 +54568,7 @@
   },
   "_meta": {
     "label": "",
-    "createdAt": "2026-12-08T12:34:21.150Z",
+    "createdAt": "2026-12-24T12:04:38.938Z",
     "version": "2.0",
     "sections": 4
   }
